@@ -5,10 +5,37 @@
     <link>https://rcaden.github.io/sports-rss/science-fiction.xml</link>
     <description>Science fiction and fantasy fandom news, publishing, conventions, and history.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:09:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:59:00 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/science-fiction.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
-      <item>
+    <item>
+      <title>FANAC opens another deep tranche of fanzine history</title>
+      <link>https://fanac.org/sitehistory-recent.html</link>
+      <description>FANAC&apos;s November 28, 2026 archive update added a striking cross-section of fan publishing: Gordon L. Black&apos;s Blacklist issues from January and October 1952; Bruce Henstell&apos;s newly archived Esoterique 4-6 from 1961; Marion Zimmer Bradley&apos;s Catch Trap 95; and five Portuguese-language Nebulosa publications from the 1980s. The same update includes FAPA, SAPS and SFPA material, new issues of A Different Drummer, and a current CyberCozen. The date peg is the archive update itself, not the original publication dates. For fandom historians, the value lies in preserving small-circulation artifacts that document clubs, amateur press associations, editors and international fan networks rarely represented in conventional publishing histories.</description>
+      <category>Fandom</category>
+      <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tag:rcaden.github.io,2026-11-30:sf-fanac-november-28-archive</guid>
+      <source url="https://fanac.org/">FANAC Fan History Project</source>
+    </item>
+    <item>
+      <title>The Red Winter wins the British Audio Award for science fiction and fantasy</title>
+      <link>https://www.thebookseller.com/british-audio-awards/best-audiobook-science-fiction-fantasy-shortlist</link>
+      <description>At the second British Audio Awards on November 23, 2026, The Red Winter by Cameron Sullivan won Best Audiobook: Science Fiction &amp; Fantasy. Pan Macmillan and Tor produced the 17-hour historical fantasy, narrated by Rory Barnett and Imogen Church, which retells the Beast of Gévaudan legend through immortal monster-slayer Sebastian Grave. The shortlist also included Jacek Dukaj&apos;s Ice, qntm&apos;s There Is No Antimemetics Division, Sam Beckbessinger&apos;s Femme Feral, Clare Sager&apos;s King of Ravens and Venetia Constantine&apos;s The Last Starborn Seer. The award is a useful snapshot of how genre audio is being judged as adaptation and production, not merely as a reading of a printed text.</description>
+      <category>Awards</category>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tag:rcaden.github.io,2026-11-30:sf-red-winter-speakies</guid>
+      <source url="https://www.thebookseller.com/british-audio-awards">The British Audio Awards</source>
+    </item>
+    <item>
+      <title>Montréal 2027 posts its Worldcon hotel lineup and rates</title>
+      <link>https://www.montreal2027.ca/en/convention-hotels</link>
+      <description>By November 25, 2026, Montréal 2027&apos;s official site had posted six convention hotels and their rates, giving members an early look at the practical shape of the 85th Worldcon. The Westin, headquarters and party hotel, lists rooms at C$325; the DoubleTree, with the largest block, starts at C$295; and the Travelodge is the least expensive option at C$229. Rates are before 18.475 percent in combined federal, provincial and city lodging taxes. The page also identifies walking distances, parking and accessibility resources, while party-suite information is deferred until spring 2027. For experienced congoers, those details matter as much as programming: they determine affordability, late-night fan activity and how the convention&apos;s social geography will work.</description>
+      <category>Conventions</category>
+      <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tag:rcaden.github.io,2026-11-30:sf-montreal-worldcon-hotels</guid>
+      <source url="https://www.montreal2027.ca/">Montréal 2027 Worldcon</source>
+    </item>
+<item>
       <title>Michael Moorcock concludes the Eternal Champion sequence after 69 years</title>
       <link>https://store.gollancz.co.uk/products/the-wounds-of-albion</link>
       <description>Gollancz published Michael Moorcock&apos;s The Wounds of Albion on November 19, 2026, calling it the final part of his fictional autobiography and the unexpected conclusion to the Eternal Champion sequence he began in 1957 at age 17. The novel moves between Moorcock&apos;s real and fantastic lives, including the launch of New Worlds, the British New Wave, his music career and encounters with figures ranging from J. G. Ballard to Jim Morrison. That 69-year span gives the release unusual historical weight: a foundational writer is closing a multiverse that linked postwar magazine culture, counterculture and modern fantasy across most of his career.</description>
@@ -17,7 +44,7 @@
       <guid isPermaLink="false">tag:rcaden.github.io,2026-11-29:sf-moorcock-wounds-albion</guid>
       <source url="https://store.gollancz.co.uk/">Gollancz</source>
     </item>
-    <item>
+<item>
       <title>Baffling Magazine wins the inaugural Inkmark Award</title>
       <link>https://inkfoundry.net/inkmark-2026/</link>
       <description>Inkfoundry announced the first Inkmark Award winners on November 25, 2026, naming Baffling Magazine the winning speculative short-fiction publication. The community-funded prize was designed for small and midsize magazines, each represented by five stories, and also honors the authors and individual stories submitted across the field. Finalists included Flash Fiction Online, Haven Spec and Seize the Press. The debut matters beyond a single trophy: it creates a new recognition and funding mechanism for the short-fiction venues that discover writers, preserve experimental forms and sustain a large part of science fiction and fantasy&apos;s professional ecosystem without requiring a giant corporate sponsor.</description>
@@ -26,7 +53,7 @@
       <guid isPermaLink="false">tag:rcaden.github.io,2026-11-29:sf-baffling-inkmark-award</guid>
       <source url="https://inkfoundry.net/">Inkfoundry</source>
     </item>
-    <item>
+<item>
       <title>eFanzines adds a 1962 Sporadic and a new home for The Drop</title>
       <link>https://efanzines.com/</link>
       <description>On November 23, 2026, eFanzines expanded its online record of fan publishing with several additions, including Bill Plott&apos;s Sporadic number 4 from 1962 and a new page for The Drop, edited by Tommy Ferguson, Doug Bell and Dave Hodson. The update also added Letters from Ted on Trufen and current issues of Captain Flashback, CyberCozen, BEAM and other fanzines. The 1962 scan supplies the strongest historical peg: it places a 64-year-old artifact back into circulation alongside living fan publishing. For readers interested in fandom&apos;s institutional memory, the update demonstrates how archives can connect mimeograph-era conversations with today&apos;s continuing zine culture.</description>
@@ -35,7 +62,7 @@
       <guid isPermaLink="false">tag:rcaden.github.io,2026-11-29:sf-efanzines-sporadic-drop</guid>
       <source url="https://efanzines.com/">eFanzines.com</source>
     </item>
-    <item>
+<item>
           <title>Amazing Stories marks its centenary and remembers Steve Davidson</title>
           <link>https://amazingstories.com/2026/11/amazing-stories-fall-2026-issue-marks-100-years-of-science-fiction/</link>
           <description>On November 18, 2026, Amazing Stories announced its Fall 2026 issue, volume 78, number 3 and whole number 623, as part of the magazine&apos;s centennial year. The issue also became a memorial to publisher Steve Davidson, who died on November 4 after helping restore the title to print in 2018. Its contents include new fiction by David Gerrold, Tom Easton and Dave Creek, alongside essays and art reflecting the magazine&apos;s long institutional history. For fandom historians, the conjunction is unusually pointed: the first science-fiction magazine is observing 100 years while documenting the loss of a steward responsible for its latest revival.</description>
@@ -44,7 +71,7 @@
           <guid isPermaLink="false">tag:rcaden.github.io,2026-11-28:sf-amazing-stories-centenary-davidson</guid>
           <source url="https://amazingstories.com/">Amazing Stories</source>
         </item>
-    <item>
+<item>
           <title>Prime Video confirms a fourth season of The Rings of Power</title>
           <link>https://www.aboutamazon.com/news/entertainment/lord-of-the-rings-rings-of-power-season-4-prime-video</link>
           <description>On November 24, 2026, Prime Video confirmed that The Lord of the Rings: The Rings of Power will return for a fourth season. The production is in pre-production at Shepperton Studios in the United Kingdom, with filming scheduled to begin in spring 2027; no release date or cast list has been announced. The renewal arrived as the final two episodes of season three became available, culminating in Sauron forging the One Ring. Amazon says all 24 episodes from the first three seasons are now streaming. The announcement settles the immediate future of one of fantasy television&apos;s largest adaptations while leaving its next creative team and timetable open.</description>
@@ -53,7 +80,7 @@
           <guid isPermaLink="false">tag:rcaden.github.io,2026-11-28:sf-rings-of-power-season-4</guid>
           <source url="https://www.aboutamazon.com/">About Amazon</source>
         </item>
-    <item>
+<item>
           <title>Sarah Perry turns 47, a milestone for a modern Gothic fantasist</title>
           <link>https://sf-encyclopedia.com/entry/perry_sarah</link>
           <description>November 28, 2026, marks the 47th birthday of British novelist Sarah Perry, born in Chelmsford on November 28, 1979. The Encyclopedia of Science Fiction entry, last updated November 10, 2025, predates this birthday peg but provides the relevant career record. Perry moved from the uncanny family history of After Me Comes the Flood through the historical and folkloric textures of The Essex Serpent, Melmoth and Enlightenment. Her fiction repeatedly tests faith, reason, haunting and social constraint without settling comfortably into one genre shelf. The date offers a useful occasion to revisit a writer whose work has helped return Gothic modes to the center of contemporary British literary fantasy.</description>
@@ -62,7 +89,7 @@
           <guid isPermaLink="false">tag:rcaden.github.io,2026-11-28:sf-sarah-perry-47</guid>
           <source url="https://sf-encyclopedia.com/">The Encyclopedia of Science Fiction</source>
         </item>
-    <item>
+<item>
               <title>Audible sets December 31 deadline for new royalty agreements</title>
               <link>https://www.thebookseller.com/news/audible-asks-rights-holders-to-sign-new-royalty-agreements-to-retain-distribution-on-platform</link>
               <description>On November 26, 2026, The Bookseller reported that Audible is requiring rights holders to accept revised royalty agreements for each title by December 31 or lose distribution on the platform. The new structure shifts payments toward listening engagement and changes terms for both exclusive and nonexclusive ACX releases. Audible says creators&apos; combined royalties rose 26 percent in the first two months of testing and that 64 percent of participants earned more, while acknowledging that results vary by title. The deadline and title-by-title acceptance requirement make this a consequential contract change for genre authors, small presses and audio producers whose backlists depend on Audible&apos;s reach.</description>
@@ -71,7 +98,7 @@
               <guid isPermaLink="false">tag:rcaden.github.io,2026-11-27:sf-audible-royalty-deadline</guid>
               <source url="https://www.thebookseller.com/">The Bookseller</source>
             </item>
-    <item>
+<item>
               <title>Kirkus names its best science fiction and fantasy books of 2026</title>
               <link>https://www.kirkusreviews.com/book-lists/best-science-fiction-and-fantasy-2026/</link>
               <description>Kirkus Reviews&apos; 2026 best science fiction and fantasy list, released as part of its November 15 Best Books issue and highlighted again on November 26, names eleven titles spanning major and independent voices. Selections include Dead Beat by Leigh Bardugo, The Faith of Beasts by James S. A. Corey, Mazywood by Tananarive Due, A Wall Is Also a Road by Annalee Newitz, What We Are Seeking by Cameron Reed, Green City Wars by Adrian Tchaikovsky and All the Hidden Places by Cadwell Turnbull. The mix offers fandom a compact snapshot of what one influential reviewing institution considered the year&apos;s strongest speculative fiction, with space opera, hard science fiction, urban fantasy and formally adventurous work all represented.</description>
@@ -80,7 +107,7 @@
               <guid isPermaLink="false">tag:rcaden.github.io,2026-11-27:sf-kirkus-best-2026</guid>
               <source url="https://www.kirkusreviews.com/">Kirkus Reviews</source>
             </item>
-    <item>
+<item>
               <title>Scrooge reaches its 75th anniversary with Belfast screening</title>
               <link>https://belfastfilmfestival.org/event/75th-anniversary-screening-of-brian-desmond-hursts-scrooge-a-christmas-carol</link>
               <description>The Belfast Film Festival is marking the 75th anniversary of Brian Desmond Hurst&apos;s Scrooge, released in Britain on November 30, 1951, with a December 9, 2026 screening at Queen&apos;s University Belfast. The current festival listing reconnects the enduring Charles Dickens adaptation to Hurst&apos;s Belfast origins and describes Alastair Sim&apos;s performance as Ebenezer Scrooge as era-defining. The anniversary is more than seasonal programming: Hurst, born in east Belfast in 1895, learned filmmaking alongside John Ford and became one of Northern Ireland&apos;s most prolific directors. AFI records the film&apos;s original British title as Scrooge and its American release as A Christmas Carol, making the screening a well-pegged celebration of fantasy-film history.</description>
@@ -89,7 +116,7 @@
               <guid isPermaLink="false">tag:rcaden.github.io,2026-11-27:sf-scrooge-75th-anniversary</guid>
               <source url="https://belfastfilmfestival.org/">Belfast Film Festival</source>
             </item>
-    <item>
+<item>
               <title>Titan Books acquires two RR Khashman fantasy novels</title>
               <link>https://www.thebookseller.com/rights/titan-books-snaps-up-venetian-inspired-epic-fantasy-debut-by-rr-khashman</link>
               <description>On November 25, 2026, The Bookseller reported that Titan Books acquired world English-language rights to two novels by Future Worlds Prize-shortlisted author Rakan Khashman, writing as RR Khashman. Commissioning editor Daniel Carpenter bought the rights from James McGowan at BookEnds Literary Agency; Penguin Random House Audio separately acquired audio rights. The debut, With Death and Dance, is scheduled for July 2028. Set in a Venetian-inspired city, it follows two cursed thieves whose attempted robbery becomes a murder mystery after their intended victim is found dead. The deal is notable both as a two-book commitment to a debut writer and as another example of Titan’s continued investment in secondary-world fantasy with a strong crime-story engine.</description>
@@ -98,7 +125,7 @@
               <guid isPermaLink="false">tag:rcaden.github.io,2026-11-26:sf-khashman-titan-deal</guid>
               <source url="https://www.thebookseller.com/">The Bookseller</source>
             </item>
-    <item>
+<item>
               <title>Inaugural Children’s Booker names its ‘Great Eight’ shortlist</title>
               <link>https://thebookerprizes.com/media-centre/press-releases/childrens-booker-prize-2027-announced</link>
               <description>The Booker Prize Foundation announced the inaugural Children’s Booker Prize shortlist on November 24, 2026. The eight books, spanning novels, graphic novels and illustrated stories for readers ages eight to 12, include work by Guy Bass, Catherine Bruton, Eoin Colfer and Andrew Donkin, Iqbal Hussain, Liz Hyder, Mikey Please, Jessica Scott-Whyte and Shaun Tan. Four child judges chosen from more than 4,000 applicants will join the adult panel in selecting the winner, to be announced February 2, 2027. Each shortlisted book receives £2,500, while the winner receives £50,000. For genre readers, the list’s mix of fantasy, time travel, monsters and otherworldly visitors makes the new institution worth watching from its first year.</description>
@@ -107,7 +134,7 @@
               <guid isPermaLink="false">tag:rcaden.github.io,2026-11-26:sf-childrens-booker-shortlist</guid>
               <source url="https://thebookerprizes.com/">The Booker Prizes</source>
             </item>
-    <item>
+<item>
               <title>Former Dragon Con co-founder Edward Kramer sentenced to prison</title>
               <link>https://www.gwinnettcounty.com/-/news-events/news-releases/news-details/dracon-con-co-founder-jailed-for-child-molestation-case</link>
               <description>Gwinnett County announced on November 17, 2026, that Edward Kramer was sentenced to 40 years, with the first five in prison, after a judge revoked his first-offender status for probation violations. Kramer had entered a 2013 plea on three child-molestation counts stemming from his 2000 arrest. Prosecutors said the violations included photographing a child, contacting young males through social media and viewing pornography involving young males. Kramer co-founded Dragon Con but has had no connection to the convention or its organization since a 2013 cash-out merger. The sentence is a consequential development in a case that shadowed Atlanta fandom and Dragon Con for years; the county’s release is the primary official account of the hearing and punishment.</description>
@@ -116,32 +143,5 @@
               <guid isPermaLink="false">tag:rcaden.github.io,2026-11-26:sf-edward-kramer-sentence</guid>
               <source url="https://www.gwinnettcounty.com/">Gwinnett County</source>
             </item>
-    <item>
-              <title>Karen Lansdale, writer and artist, dies at 74</title>
-              <link>https://locusmag.com/2026/11/karen-lansdale-1952-2026/</link>
-              <description>On November 24, 2026, Locus reported the death of writer and artist Karen Lansdale, who died November 1 at age 74 from complications of Alzheimer’s disease. Lansdale collaborated with her husband, Joe R. Lansdale, on “A Change of Lifestyle” (1984) and “Screwup” (1999), supplied the ending to the family collaboration In Waders from Mars (2012), and created the cover art for Miracles Ain’t What They Used to Be (2016). The belated public notice is the current news peg, distinct from the November 1 death date. Her record is compact but entwined with one of modern fantastic fiction’s most recognizable literary families, making the details useful to readers tracking the less-visible collaborators who shape genre careers.</description>
-              <category>People</category>
-              <pubDate>Tue, 24 Nov 2026 21:04:19 GMT</pubDate>
-              <guid isPermaLink="true">https://locusmag.com/2026/11/karen-lansdale-1952-2026/</guid>
-              <source url="https://locusmag.com/">Locus Magazine</source>
-            </item>
-    <item>
-              <title>FanFiAddict launches boutique genre imprint FFA Publishing</title>
-              <link>https://fanfiaddict.com/announcing-ffa-publishing/</link>
-              <description>FanFiAddict announced FFA Publishing on November 18, 2026, creating a boutique publishing arm devoted to fantasy, science fiction and horror anthologies financed through crowdfunding campaigns. Authors and podcasters Adrian M. Gibson and David Walters will lead the imprint, extending a network that already includes the SFF Addicts podcast, TBRCon and The Book of Spores. The announcement is the time peg; individual books, editors and contributors have not yet been disclosed, so the significance is institutional rather than a catalog launch. For fandom observers, the move is a fresh example of a review-and-podcast community converting its audience and convention experience into publishing infrastructure, with Kickstarter-style backing positioned as part of the model from the outset.</description>
-              <category>Publishing</category>
-              <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
-              <guid isPermaLink="true">https://fanfiaddict.com/announcing-ffa-publishing/</guid>
-              <source url="https://fanfiaddict.com/">FanFiAddict</source>
-            </item>
-    <item>
-              <title>Children of the Nameless enters print with a charity tie-in</title>
-              <link>https://subterraneanpress.com/newshighlighting-children-of-the-nameless-by-brandon-sanderson/</link>
-              <description>Subterranean Press highlighted the print debut of Brandon Sanderson’s Children of the Nameless on November 15, 2026, saying fewer than 10 percent of the trade-hardcover run remained and that part of the proceeds would benefit Child’s Play Charity. Sanderson originally released the Magic: The Gathering novella free through Wizards of the Coast in 2018; the new physical edition is therefore the current publishing peg, not a claim that the story itself is new. The project crosses several established fandom institutions—licensed game fiction, a major fantasy author, a specialty press and a games-oriented children’s charity—while turning a once-digital promotional work into a collectible book. That combination makes the edition more notable than a routine stock notice.</description>
-              <category>Publishing</category>
-              <pubDate>Sun, 15 Nov 2026 12:00:00 GMT</pubDate>
-              <guid isPermaLink="true">https://subterraneanpress.com/newshighlighting-children-of-the-nameless-by-brandon-sanderson/</guid>
-              <source url="https://subterraneanpress.com/">Subterranean Press</source>
-            </item>
-  </channel>
+</channel>
 </rss>

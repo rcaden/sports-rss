@@ -5,10 +5,34 @@
     <link>https://rcaden.github.io/sports-rss/light-news.xml</link>
     <description>Positive, lighthearted and unusual current news.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:08:35 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:56:00 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/light-news.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
-      <item>
+    <item>
+      <title>Former egg collectors become guardians of endangered terrapins</title>
+      <link>https://news.mongabay.com/2026/11/the-night-watchmen-guarding-malaysias-critically-endangered-river-terrapins/</link>
+      <description>Thirteen former egg collectors in Malaysia now patrol the Kemaman River at night to protect critically endangered southern river terrapins. Since 2011, their community program has incubated 13,224 eggs and released more than 8,200 young turtles, while a second generation is beginning to carry on the work.</description>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tag:rcaden.github.io,2026-11-30:light-malaysia-terrapin-guardians</guid>
+      <source url="https://news.mongabay.com/">Mongabay</source>
+    </item>
+    <item>
+      <title>Rescued steer Frank makes a bid to be Australia&apos;s tallest</title>
+      <link>https://www.abc.net.au/news/2026-11-29/tas-frank-steer-tallest-bovine-australia/107420510</link>
+      <description>Frank, a rescued Friesian steer in Tasmania, stands about 192 centimeters tall at the shoulder and may be Australia&apos;s tallest bovine. His family is seeking an official measurement after a visiting veterinarian said she had never seen a steer so large; Frank spends his days with smaller cattle and sheep.</description>
+      <pubDate>Sun, 29 Nov 2026 07:52:00 +1100</pubDate>
+      <guid isPermaLink="false">tag:rcaden.github.io,2026-11-30:light-frank-tall-steer</guid>
+      <source url="https://www.abc.net.au/news/">ABC News Australia</source>
+    </item>
+    <item>
+      <title>Astronaut captures Himalayan peaks glowing gold</title>
+      <link>https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/</link>
+      <description>An astronaut photographed the central Himalaya glowing gold while nearby valleys had already fallen into shadow. NASA says the November 13 image caught the first stage of alpenglow with the sun only two degrees above the horizon; the picture was taken from the International Space Station with a phone camera.</description>
+      <pubDate>Mon, 30 Nov 2026 05:01:00 GMT</pubDate>
+      <guid isPermaLink="false">tag:rcaden.github.io,2026-11-30:light-himalaya-alpenglow</guid>
+      <source url="https://science.nasa.gov/earth/earth-observatory/">NASA Earth Observatory</source>
+    </item>
+<item>
       <title>Mexican hairy dwarf porcupines glow under ultraviolet light</title>
       <link>https://phys.org/news/2026-11-mexican-hairy-dwarf-porcupines-uv.html</link>
       <description>Researchers examined 20 live Mexican hairy dwarf porcupines and found that every one glowed blue, green or yellow under ultraviolet light. The unexpected trait may offer a low-cost way to spot the shy, nocturnal tree dwellers during field surveys; why they glow remains unknown.</description>
@@ -16,7 +40,7 @@
       <guid isPermaLink="false">tag:rcaden.github.io,2026-11-29:light-glowing-porcupines</guid>
       <source url="https://phys.org/">Phys.org</source>
     </item>
-    <item>
+<item>
       <title>Grinch the malamute recognizes his Italian family by their voices</title>
       <link>https://www.abc.net.au/news/2026-11-26/wa-police-officer-takes-in-dog-after-crash-kills-owner/107417162</link>
       <description>After an Italian tourist died in a crash in Western Australia, police sergeant David Worcester nursed her injured service dog, Grinch McFly, through two pelvic fractures. When the woman&apos;s parents visited and began speaking Italian, Grinch immediately recognized them. Worcester plans to escort him to the airport for his December 2 trip home.</description>
@@ -24,7 +48,7 @@
       <guid isPermaLink="false">tag:rcaden.github.io,2026-11-29:light-grinch-malamute-italy</guid>
       <source url="https://www.abc.net.au/news/">ABC News</source>
     </item>
-    <item>
+<item>
       <title>Two baby meerkats make their public debut in Lima</title>
       <link>https://apnews.com/article/ab308301c1dc0861c73557ba73a88f27</link>
       <description>A private zoo in Lima introduced two baby meerkats born in Peru as part of its conservation education program. NaviFauna now has 15 meerkats, eight born locally since 2025; keepers hope the upright, watchful newcomers will help visitors connect with wildlife far beyond South America.</description>
@@ -32,7 +56,7 @@
       <guid isPermaLink="false">tag:rcaden.github.io,2026-11-29:light-lima-baby-meerkats</guid>
       <source url="https://apnews.com/">Associated Press</source>
     </item>
-    <item>
+<item>
           <title>New Antarctic worm is named for Dolly Parton</title>
           <link>https://www.nhm.ac.uk/press-office/press-releases/new-deep-sea-antarctic-worm-named-after-legendary-musician-dolly.html</link>
           <description>Scientists named a newly described deep-sea worm Bathyadmetella dollypartonae after Dolly Parton. The 14-millimeter animal, purple when collected, was found 1,020 meters below the Amundsen Sea and is only the second species added to its genus since 1967.</description>
@@ -40,7 +64,7 @@
           <guid isPermaLink="false">tag:rcaden.github.io,2026-11-28:light-dolly-parton-worm</guid>
           <source url="https://www.nhm.ac.uk/">Natural History Museum</source>
         </item>
-    <item>
+<item>
           <title>London museum gardens turn up 92 newly identified species</title>
           <link>https://www.nhm.ac.uk/press-office/press-releases/new-technologies-help-natural-history-museum-uncover-92-species-.html</link>
           <description>Sensors and old-fashioned fieldwork have identified 92 species not previously recorded in the Natural History Museum&apos;s five-acre London gardens since they reopened. New arrivals include an emperor moth and a small red-eyed damselfly; more than 3,500 species have now been logged there since 1995.</description>
@@ -48,7 +72,7 @@
           <guid isPermaLink="false">tag:rcaden.github.io,2026-11-28:light-museum-gardens-species</guid>
           <source url="https://www.nhm.ac.uk/">Natural History Museum</source>
         </item>
-    <item>
+<item>
           <title>Potatoes thrive in simulated lunar soil</title>
           <link>https://www.smithsonianmag.com/smart-news/astronauts-living-at-nasas-planned-future-lunar-base-might-one-day-snack-on-moon-grown-potatoes-180989918/</link>
           <description>Researchers grew edible, nutritious potatoes in simulated lunar regolith mixed with 30 percent vermicompost. The plants performed about as well as potatoes in ordinary soil, suggesting that future moon crews might turn local material and composted waste into a useful growing medium.</description>
@@ -56,7 +80,7 @@
           <guid isPermaLink="false">tag:rcaden.github.io,2026-11-28:light-moon-potatoes</guid>
           <source url="https://www.smithsonianmag.com/">Smithsonian Magazine</source>
         </item>
-    <item>
+<item>
               <title>Virginia&apos;s network of Bee Cities grows to 21</title>
               <link>https://www.goodnewsgoodvibes.com/en/article/virginia-21-bee-cities-second-most-in-us-lynchburg-pollinators</link>
               <description>Virginia now has 21 certified Bee Cities, the second-highest state total in the country. Participating communities commit to planting native flowers, reducing pesticide use and teaching residents how to support bees and other pollinators; Lynchburg is among the latest to join.</description>
@@ -64,7 +88,7 @@
               <guid isPermaLink="false">tag:rcaden.github.io,2026-11-27:light-virginia-bee-cities</guid>
               <source url="https://www.goodnewsgoodvibes.com/">Good News Good Vibes</source>
             </item>
-    <item>
+<item>
               <title>One-in-a-million yellow burbot turns up in New York harbor</title>
               <link>https://www.smithsonianmag.com/smart-news/biologists-discovere-a-one-in-a-million-bright-yellow-burbot-fish-in-new-yorks-oswego-harbor-180989928/</link>
               <description>Biologists surveying Lake Ontario&apos;s Oswego Harbor found a burbot with vivid yellow-orange coloring caused by xanthochromism, a rare pigment condition estimated at roughly one in a million. The striking fish gave researchers an unusually visible example of a phenomenon seldom documented in the species.</description>
@@ -72,7 +96,7 @@
               <guid isPermaLink="false">tag:rcaden.github.io,2026-11-27:light-yellow-burbot-oswego</guid>
               <source url="https://www.smithsonianmag.com/">Smithsonian Magazine</source>
             </item>
-    <item>
+<item>
               <title>Coyotes are already using California&apos;s giant wildlife crossing</title>
               <link>https://apnews.com/article/af2a0788528d85d6624c5b78b0fe427c</link>
               <description>Wildlife cameras have recorded coyotes crossing the nearly completed Wallis Annenberg Wildlife Crossing over U.S. 101 near Los Angeles. The landscaped bridge, billed as the world&apos;s largest wildlife crossing, is designed to reconnect habitat split by the freeway and is due to open December 2.</description>
@@ -80,7 +104,7 @@
               <guid isPermaLink="false">tag:rcaden.github.io,2026-11-27:light-wildlife-crossing-coyotes</guid>
               <source url="https://apnews.com/">Associated Press</source>
             </item>
-    <item>
+<item>
               <title>Medieval chain mail surfaces from a 1495 royal shipwreck</title>
               <link>https://www.smithsonianmag.com/smart-news/while-exploring-a-500-year-old-shipwreck-off-the-coast-of-sweden-underwater-archaeologists-discovered-medieval-chain-mail-that-may-have-belonged-to-german-mercenaries-180989944/</link>
               <description>Divers exploring Denmark’s royal flagship Gribshunden, which sank in 1495 off Sweden, recovered fragments of copper-alloy chain mail. Researchers think the armor may have belonged to German mercenaries traveling with King Hans, adding a tactile clue to life aboard a Renaissance warship.</description>
@@ -88,7 +112,7 @@
               <guid isPermaLink="false">tag:rcaden.github.io,2026-11-26:light-gribshunden-chain-mail</guid>
               <source url="https://www.smithsonianmag.com/">Smithsonian Magazine</source>
             </item>
-    <item>
+<item>
               <title>Teachers discover Texas’ second known buffalo jump</title>
               <link>https://www.smithsonianmag.com/smart-news/indigenous-hunters-drove-bison-off-a-cliff-for-3000-years-its-only-the-second-buffalo-jump-ever-discovered-in-texas-180989941/</link>
               <description>A group of science teachers hiking in Caprock Canyons found hundreds of bison bones below a cliff, leading archaeologists to identify only the second buffalo jump documented in Texas. Evidence suggests Indigenous hunters used the site for roughly 3,000 years.</description>
@@ -96,7 +120,7 @@
               <guid isPermaLink="false">tag:rcaden.github.io,2026-11-26:light-texas-buffalo-jump</guid>
               <source url="https://www.smithsonianmag.com/">Smithsonian Magazine</source>
             </item>
-    <item>
+<item>
               <title>New book introduces 60 of New York’s bodega cats</title>
               <link>https://www.quarto.com/books/9798317901585/bodega-cats-of-new-york</link>
               <description>Bodega Cats of New York collects portraits and stories of 60 shop cats from all five boroughs. Dan Rimada’s profiles and Gulce Kilkis’ 150 photographs turn the familiar counter-top guardians into neighborhood characters, with 240 pages devoted to cats, stores and the people who care for them.</description>
@@ -104,29 +128,5 @@
               <guid isPermaLink="false">tag:rcaden.github.io,2026-11-26:light-bodega-cats-book</guid>
               <source url="https://www.quarto.com/">Quarto</source>
             </item>
-    <item>
-              <title>Kiwi return to Wellington’s hills after more than 150 years</title>
-              <link>https://news.mongabay.com/short-article/2026/11/kiwi-return-to-wellington-hills-after-150-years-in-maori-led-conservation-milestone/</link>
-              <description>More than 250 kiwi now roam the hills around New Zealand’s capital after a Māori-led project deployed 5,300 traps across nearly 60,000 acres to control stoats. Capital Kiwi says chick survival has topped 90% under the program, restoring the flightless birds to a landscape where they had been absent for more than 150 years.</description>
-              <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
-              <guid isPermaLink="true">https://news.mongabay.com/short-article/2026/11/kiwi-return-to-wellington-hills-after-150-years-in-maori-led-conservation-milestone/</guid>
-              <source url="https://news.mongabay.com/">Mongabay</source>
-            </item>
-    <item>
-              <title>‘Retired’ parakeet pair surprise keepers with a new family</title>
-              <link>https://dxcprod.doc.govt.nz/news/media-releases/2026-media-releases/retired-bird-couple-become-parents-again/</link>
-              <description>Sophia and Prince Polo, two orange-fronted parakeets thought to be past breeding age, produced chicks at Christchurch’s Orana Wildlife Park—and Sophia laid another clutch a month later. The critically endangered New Zealand species has twice been declared extinct and numbers only about 450 birds.</description>
-              <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-              <guid isPermaLink="true">https://dxcprod.doc.govt.nz/news/media-releases/2026-media-releases/retired-bird-couple-become-parents-again/</guid>
-              <source url="https://www.doc.govt.nz/">New Zealand Department of Conservation</source>
-            </item>
-    <item>
-              <title>Volunteers turn difficult cursive letters into searchable history</title>
-              <link>https://www.goodgoodgood.co/articles/cursive-dying-art-form-volunteers-letters</link>
-              <description>Volunteers at Bowling Green State University are deciphering handwritten letters and converting them into searchable text. The project makes fragile records easier for researchers and the public to discover while giving people who still read cursive a practical way to preserve women’s history and other stories locked in archives.</description>
-              <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
-              <guid isPermaLink="true">https://www.goodgoodgood.co/articles/cursive-dying-art-form-volunteers-letters</guid>
-              <source url="https://www.goodgoodgood.co/">Good Good Good</source>
-            </item>
-  </channel>
+</channel>
 </rss>

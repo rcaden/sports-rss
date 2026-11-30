@@ -5,10 +5,34 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>Three noteworthy sports stories.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:08:35 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:55:00 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/rss.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
-      <item>
+    <item>
+      <title>Italy wins a fourth straight Davis Cup</title>
+      <link>https://www.reuters.com/sports/tennis/italy-beat-spain-win-davis-cup-fourth-successive-year-2026-11-29/</link>
+      <description>Lorenzo Musetti and Andrea Vavassori beat Carlos Alcaraz and Marcel Granollers 6-2, 7-5 in the deciding doubles to give Italy a 2-1 victory over Spain. Italy has won 17 consecutive ties and is the first nation to capture four straight Davis Cups since the United States won five from 1968 through 1972.</description>
+      <pubDate>Sun, 29 Nov 2026 22:02:41 GMT</pubDate>
+      <guid isPermaLink="false">tag:rcaden.github.io,2026-11-30:sports-italy-fourth-davis-cup</guid>
+      <source url="https://www.reuters.com/">Reuters</source>
+    </item>
+    <item>
+      <title>Mac Jones rallies 49ers past Seahawks from 14 points down</title>
+      <link>https://www.wral.com/news/ap/a9ed1-mac-jones-rallies-the-49ers-from-14-points-down-to-beat-the-seahawks-20-17/</link>
+      <description>Mac Jones threw two second-half touchdown passes in his first start of the season as San Francisco erased a 14-point halftime deficit and beat Seattle 20-17. The 49ers improved to 10-1 with their biggest comeback since rallying from 17 down in the 2023 NFC championship game.</description>
+      <pubDate>Mon, 30 Nov 2026 00:47:00 GMT</pubDate>
+      <guid isPermaLink="false">tag:rcaden.github.io,2026-11-30:sports-49ers-seahawks-comeback</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
+    <item>
+      <title>Wake Forest reaches a program-best No. 7 in AP Top 25</title>
+      <link>https://sports.yahoo.com/college-football/articles/byu-indiana-back-top-10-191602976.html</link>
+      <description>Wake Forest rose to No. 7, the highest AP ranking in program history, while BYU and Indiana returned to the top 10. Alabama fell seven places to No. 13 after losing to Auburn, which entered at No. 25; Georgia remained No. 1 ahead of Utah, Notre Dame, Miami and Texas.</description>
+      <pubDate>Sun, 29 Nov 2026 19:16:00 GMT</pubDate>
+      <guid isPermaLink="false">tag:rcaden.github.io,2026-11-30:sports-ap-poll-wake-forest-seven</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
+<item>
       <title>Blue Jays agree to record $115 million deal with Adrian Morejon</title>
       <link>https://www.sportsnet.ca/mlb/article/report-blue-jays-adrian-morejon-agree-to-historic-five-year-115m-contract/</link>
       <description>Toronto agreed to a five-year, $115 million contract with left-hander Adrian Morejon, the richest guarantee ever for a relief pitcher. Sportsnet&apos;s Ben Nicholson-Smith reported the agreement, Toronto&apos;s third major free-agent addition in five days; the deal is pending a physical.</description>
@@ -16,7 +40,7 @@
       <guid isPermaLink="false">tag:rcaden.github.io,2026-11-29:sports-morejon-blue-jays-record</guid>
       <source url="https://www.sportsnet.ca/">Sportsnet</source>
     </item>
-    <item>
+<item>
       <title>Palmeiras wins its fourth Copa Libertadores title</title>
       <link>https://www.reuters.com/sports/soccer/palmeiras-beat-estudiantes-1-0-win-fourth-copa-libertadores-title-2026-11-28/</link>
       <description>Ramon Sosa scored early in the second half as Brazil&apos;s Palmeiras beat Argentina&apos;s Estudiantes 1-0 in Montevideo. Palmeiras claimed its fourth Copa Libertadores championship and extended Brazil&apos;s run of winners in South America&apos;s premier club competition to eight straight years.</description>
@@ -24,7 +48,7 @@
       <guid isPermaLink="false">tag:rcaden.github.io,2026-11-29:sports-palmeiras-libertadores</guid>
       <source url="https://www.reuters.com/">Reuters</source>
     </item>
-    <item>
+<item>
       <title>Baylor set to hire UTSA coach Jeff Traylor</title>
       <link>https://www.cbssports.com/college-football/news/baylor-hires-jeff-traylor-utsa-coaching-carousel/</link>
       <description>Baylor is set to hire Jeff Traylor after he led UTSA into the American Conference championship game, CBS Sports&apos; Matt Zenitz reported. Traylor transformed the Roadrunners into a consistent winner after taking over in 2020 and would replace Dave Aranda in Waco.</description>
@@ -32,7 +56,7 @@
       <guid isPermaLink="false">tag:rcaden.github.io,2026-11-29:sports-baylor-jeff-traylor</guid>
       <source url="https://www.cbssports.com/">CBS Sports</source>
     </item>
-    <item>
+<item>
           <title>Columbus knocks defending champion Inter Miami out of MLS playoffs</title>
           <link>https://www.reuters.com/sports/soccer/columbus-knock-out-messis-inter-miami-with-stoppage-time-winner-2026-11-28/</link>
           <description>Santiago Rodríguez scored in the 92nd minute as Columbus beat Lionel Messi and Inter Miami 1-0, completing a two-game sweep of the defending MLS Cup champion. Miami had been seeking the league&apos;s first repeat title since the Los Angeles Galaxy in 2011-12; Columbus advances to the Eastern Conference semifinals.</description>
@@ -40,7 +64,7 @@
           <guid isPermaLink="false">tag:rcaden.github.io,2026-11-28:sports-columbus-inter-miami</guid>
           <source url="https://www.reuters.com/">Reuters</source>
         </item>
-    <item>
+<item>
           <title>Jackson Koivun wins the Skins Game with a $2 million wedge shot</title>
           <link>https://www.reuters.com/sports/golf/jackson-koivun-21-fires-2m-wedge-shot-claim-skins-game--flm-2026-11-27/</link>
           <description>Jackson Koivun, 21, claimed the revived Skins Game by hitting his final wedge closest to the pin for a $2 million skin. The PGA Tour rookie finished with $2.375 million, defeating Brooks Koepka, Justin Thomas and Wyndham Clark in the Thanksgiving event.</description>
@@ -48,7 +72,7 @@
           <guid isPermaLink="false">tag:rcaden.github.io,2026-11-28:sports-koivun-skins-game</guid>
           <source url="https://www.reuters.com/">Reuters</source>
         </item>
-    <item>
+<item>
           <title>USWNT routs El Salvador to qualify for the 2027 World Cup</title>
           <link>https://www.ussoccer.com/stories/2026/11/uswnt-vs-el-salvador-match-recap-highlights-concacaf-w-championship</link>
           <description>Ashley Sanchez scored a hat trick in less than seven minutes as the United States beat El Salvador 8-0 and secured a place at the 2027 Women&apos;s World Cup in Brazil. The Americans scored seven times before halftime and became the 20th nation to qualify for the 32-team tournament.</description>
@@ -56,7 +80,7 @@
           <guid isPermaLink="false">tag:rcaden.github.io,2026-11-28:sports-uswnt-world-cup-qualification</guid>
           <source url="https://www.ussoccer.com/">U.S. Soccer</source>
         </item>
-    <item>
+<item>
               <title>Bass&apos; 57-yard field goal gives Bills a rainy win over Chiefs</title>
               <link>https://www.reuters.com/sports/nfl-roundup-bills-bears-eagles-emerge-with-last-minute-wins--flm-2026-11-27/</link>
               <description>Tyler Bass kicked a 57-yard field goal as time expired, lifting Buffalo over Kansas City 13-10 in heavy rain. The AFC-leading Bills improved to 10-1 with their seventh straight victory; James Cook III rushed for 117 yards and a touchdown, while Patrick Mahomes was held to 174 passing yards.</description>
@@ -64,7 +88,7 @@
               <guid isPermaLink="false">tag:rcaden.github.io,2026-11-27:sports-bills-chiefs-bass</guid>
               <source url="https://www.reuters.com/">Reuters</source>
             </item>
-    <item>
+<item>
               <title>Jeff Petry retires after 1,048 NHL games</title>
               <link>https://www.reuters.com/sports/d-jeff-petry-retires-after-1048-games-with-six-teams--flm-2026-11-26/</link>
               <description>Defenseman Jeff Petry retired after 16 NHL seasons and 1,048 games with Edmonton, Montreal, Pittsburgh, Detroit, Florida and Minnesota. The 38-year-old finished with 102 goals and 394 points, reached the 2021 Stanley Cup Final with the Canadiens and represented the United States internationally.</description>
@@ -72,7 +96,7 @@
               <guid isPermaLink="false">tag:rcaden.github.io,2026-11-27:sports-jeff-petry-retires</guid>
               <source url="https://www.reuters.com/">Reuters</source>
             </item>
-    <item>
+<item>
               <title>Rams win first Thanksgiving Eve game behind Blake Corum</title>
               <link>https://www.reuters.com/sports/nfl/blake-corum-runs-184-yards-rams-dump-packers-extend-win-streak--flm-2026-11-26/</link>
               <description>Blake Corum ran for a career-high 184 yards as the Rams beat Green Bay 26-13 in the NFL&apos;s first Thanksgiving Eve game. Los Angeles won its sixth straight, moved to 9-2 and strengthened its NFC position while holding the Packers without a touchdown until the fourth quarter.</description>
@@ -80,7 +104,7 @@
               <guid isPermaLink="false">tag:rcaden.github.io,2026-11-27:sports-rams-packers-corum</guid>
               <source url="https://www.reuters.com/">Reuters</source>
             </item>
-    <item>
+<item>
               <title>Steelers release Aaron Rodgers after criticism of Mike McCarthy</title>
               <link>https://www.reuters.com/sports/rodgers-says-he-wont-return-steelers-claims-head-coach-mccarthy-fell-asleep-2026-11-25/</link>
               <description>The Steelers released Aaron Rodgers one day after benching him, a significant escalation after the quarterback said coach Mike McCarthy fell asleep during team meetings. Rodgers, 42, had led Pittsburgh to a 5-6 record in his second season with the club. Reuters reported the dispute and the team’s decision.</description>
@@ -88,7 +112,7 @@
               <guid isPermaLink="false">tag:rcaden.github.io,2026-11-26:sports-rodgers-steelers-release</guid>
               <source url="https://www.reuters.com/">Reuters</source>
             </item>
-    <item>
+<item>
               <title>MLB sues players union as December 1 lockout approaches</title>
               <link>https://frontofficesports.com/article/mlb-sues-players-union-to-counter-nuclear-option-as-lockout-looms/?_bhlid=5063d4a8784b796f4955b9a968ef41ae6afb6a93</link>
               <description>Major League Baseball asked a federal court to declare its planned December 1 lockout lawful under antitrust law, seeking to head off a possible union challenge. The unusual preemptive suit underscores how far owners and players remain apart as the collective bargaining agreement nears expiration.</description>
@@ -96,7 +120,7 @@
               <guid isPermaLink="false">tag:rcaden.github.io,2026-11-26:sports-mlb-union-lockout-lawsuit</guid>
               <source url="https://frontofficesports.com/">Front Office Sports</source>
             </item>
-    <item>
+<item>
               <title>NBA unveils €10 billion arena plan for European league</title>
               <link>https://www.nba.com/news/nba-announces-plans-for-e10-billion-initiative-supported-by-leading-global-investors-to-develop-arenas-and-entertainment-districts-across-europe</link>
               <description>The NBA announced a plan backed by global investors to commit at least €10 billion to new and renovated arenas and entertainment districts across Europe. The initiative would support the NBA-FIBA professional league ecosystem targeted for 2027, a major step toward the league’s long-discussed European expansion.</description>
@@ -104,29 +128,5 @@
               <guid isPermaLink="false">tag:rcaden.github.io,2026-11-26:sports-nba-europe-arena-plan</guid>
               <source url="https://www.nba.com/">NBA</source>
             </item>
-    <item>
-              <title>Steelers bench Aaron Rodgers and turn to Mason Rudolph</title>
-              <link>https://www.reuters.com/sports/steelers-bench-aaron-rodgers-start-mason-rudolph--flm-2026-11-25/</link>
-              <description>Pittsburgh will make Aaron Rodgers inactive and start Mason Rudolph against Denver on Friday, Reuters reported. The 6-4 Steelers remain in playoff contention, but Rodgers has completed 60.9% of his passes with an 86.6 rating. The move puts a decorated veteran on the sideline at a pivotal point in the season.</description>
-              <pubDate>Wed, 25 Nov 2026 06:08:53 GMT</pubDate>
-              <guid isPermaLink="true">https://www.reuters.com/sports/steelers-bench-aaron-rodgers-start-mason-rudolph--flm-2026-11-25/</guid>
-              <source url="https://www.reuters.com/">Reuters</source>
-            </item>
-    <item>
-              <title>Jannik Sinner faces extended layoff after knee surgery</title>
-              <link>https://www.reuters.com/sports/tennis/sinner-set-extended-spell-sidelines-after-knee-surgery-2026-11-24/</link>
-              <description>Jannik Sinner underwent surgery in Finland on the iliotibial band in his right knee and could miss up to four months, putting his Australian Open participation in doubt. The procedure followed a persistent problem that had limited the former world No. 1 and reshapes the opening stretch of the 2027 tennis season.</description>
-              <pubDate>Tue, 24 Nov 2026 17:11:22 GMT</pubDate>
-              <guid isPermaLink="true">https://www.reuters.com/sports/tennis/sinner-set-extended-spell-sidelines-after-knee-surgery-2026-11-24/</guid>
-              <source url="https://www.reuters.com/">Reuters</source>
-            </item>
-    <item>
-              <title>United States will host the 2028 Copa América</title>
-              <link>https://copaamerica.com/en/news/united-states-host-conmebol-copa-america-2028</link>
-              <description>CONMEBOL and Concacaf confirmed that the United States will stage the 2028 Copa América from June 9 through July 9. The 16-team field will include all 10 South American associations and six Concacaf qualifiers. Host cities and stadiums will be announced later.</description>
-              <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
-              <guid isPermaLink="true">https://copaamerica.com/en/news/united-states-host-conmebol-copa-america-2028</guid>
-              <source url="https://copaamerica.com/">CONMEBOL Copa América</source>
-            </item>
-  </channel>
+</channel>
 </rss>

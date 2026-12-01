@@ -5,10 +5,34 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>Three noteworthy sports stories.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 13:55:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:09:11 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/rss.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
+      <title>Ravens great Haloti Ngata dies at 42</title>
+      <link>https://www.reuters.com/sports/report-longtime-ravens-dt-haloti-ngata-dies-42--flm-2026-12-01/</link>
+      <description>Haloti Ngata, the five-time Pro Bowl defensive tackle who anchored Baltimore&apos;s 2012 championship defense, has died at 42, the Ravens announced Monday night. The two-time All-Pro entered the Ravens Ring of Honor in 2021 and the College Football Hall of Fame in 2025. No cause of death was announced.</description>
+      <pubDate>Tue, 01 Dec 2026 02:48:15 GMT</pubDate>
+      <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:sports-haloti-ngata-dies</guid>
+      <source url="https://www.reuters.com/">Reuters</source>
+    </item>
+    <item>
+      <title>Chuba Hubbard&apos;s career day gives Panthers control of NFC South</title>
+      <link>https://www.wral.com/news/ap/8d221-chuba-hubbard-runs-for-198-yards-and-3-touchdowns-leading-the-panthers-to-a-38-20-rout-of-the-bucs/</link>
+      <description>Chuba Hubbard ran for a career-high 198 yards and three touchdowns as Carolina beat Tampa Bay 38-20. Bryce Young threw for 304 yards and two scores, while Jalen Coker had 162 receiving yards. The victory put the Panthers three games ahead in the NFC South with five games remaining.</description>
+      <pubDate>Tue, 01 Dec 2026 05:40:00 GMT</pubDate>
+      <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:sports-panthers-buccaneers-hubbard</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
+    <item>
+      <title>Miami will host the 2028 NBA All-Star Game</title>
+      <link>https://pr.nba.com/miami-nba-all-star-2028/</link>
+      <description>The NBA awarded its 2028 All-Star weekend to Miami, with the game scheduled for February 20 at Kaseya Center. It will be the city&apos;s second NBA All-Star Game and its first since 1990, bringing the league&apos;s showcase back to South Florida nearly four decades later.</description>
+      <pubDate>Mon, 30 Nov 2026 17:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:sports-miami-2028-nba-all-star</guid>
+      <source url="https://pr.nba.com/">NBA Communications</source>
+    </item>
+<item>
       <title>Italy wins a fourth straight Davis Cup</title>
       <link>https://www.reuters.com/sports/tennis/italy-beat-spain-win-davis-cup-fourth-successive-year-2026-11-29/</link>
       <description>Lorenzo Musetti and Andrea Vavassori beat Carlos Alcaraz and Marcel Granollers 6-2, 7-5 in the deciding doubles to give Italy a 2-1 victory over Spain. Italy has won 17 consecutive ties and is the first nation to capture four straight Davis Cups since the United States won five from 1968 through 1972.</description>
@@ -16,7 +40,7 @@
       <guid isPermaLink="false">tag:rcaden.github.io,2026-11-30:sports-italy-fourth-davis-cup</guid>
       <source url="https://www.reuters.com/">Reuters</source>
     </item>
-    <item>
+<item>
       <title>Mac Jones rallies 49ers past Seahawks from 14 points down</title>
       <link>https://www.wral.com/news/ap/a9ed1-mac-jones-rallies-the-49ers-from-14-points-down-to-beat-the-seahawks-20-17/</link>
       <description>Mac Jones threw two second-half touchdown passes in his first start of the season as San Francisco erased a 14-point halftime deficit and beat Seattle 20-17. The 49ers improved to 10-1 with their biggest comeback since rallying from 17 down in the 2023 NFC championship game.</description>
@@ -24,7 +48,7 @@
       <guid isPermaLink="false">tag:rcaden.github.io,2026-11-30:sports-49ers-seahawks-comeback</guid>
       <source url="https://apnews.com/">Associated Press</source>
     </item>
-    <item>
+<item>
       <title>Wake Forest reaches a program-best No. 7 in AP Top 25</title>
       <link>https://sports.yahoo.com/college-football/articles/byu-indiana-back-top-10-191602976.html</link>
       <description>Wake Forest rose to No. 7, the highest AP ranking in program history, while BYU and Indiana returned to the top 10. Alabama fell seven places to No. 13 after losing to Auburn, which entered at No. 25; Georgia remained No. 1 ahead of Utah, Notre Dame, Miami and Texas.</description>
@@ -103,30 +127,6 @@
               <pubDate>Thu, 26 Nov 2026 04:54:17 GMT</pubDate>
               <guid isPermaLink="false">tag:rcaden.github.io,2026-11-27:sports-rams-packers-corum</guid>
               <source url="https://www.reuters.com/">Reuters</source>
-            </item>
-<item>
-              <title>Steelers release Aaron Rodgers after criticism of Mike McCarthy</title>
-              <link>https://www.reuters.com/sports/rodgers-says-he-wont-return-steelers-claims-head-coach-mccarthy-fell-asleep-2026-11-25/</link>
-              <description>The Steelers released Aaron Rodgers one day after benching him, a significant escalation after the quarterback said coach Mike McCarthy fell asleep during team meetings. Rodgers, 42, had led Pittsburgh to a 5-6 record in his second season with the club. Reuters reported the dispute and the team’s decision.</description>
-              <pubDate>Wed, 25 Nov 2026 20:56:18 GMT</pubDate>
-              <guid isPermaLink="false">tag:rcaden.github.io,2026-11-26:sports-rodgers-steelers-release</guid>
-              <source url="https://www.reuters.com/">Reuters</source>
-            </item>
-<item>
-              <title>MLB sues players union as December 1 lockout approaches</title>
-              <link>https://frontofficesports.com/article/mlb-sues-players-union-to-counter-nuclear-option-as-lockout-looms/?_bhlid=5063d4a8784b796f4955b9a968ef41ae6afb6a93</link>
-              <description>Major League Baseball asked a federal court to declare its planned December 1 lockout lawful under antitrust law, seeking to head off a possible union challenge. The unusual preemptive suit underscores how far owners and players remain apart as the collective bargaining agreement nears expiration.</description>
-              <pubDate>Wed, 25 Nov 2026 18:35:00 GMT</pubDate>
-              <guid isPermaLink="false">tag:rcaden.github.io,2026-11-26:sports-mlb-union-lockout-lawsuit</guid>
-              <source url="https://frontofficesports.com/">Front Office Sports</source>
-            </item>
-<item>
-              <title>NBA unveils €10 billion arena plan for European league</title>
-              <link>https://www.nba.com/news/nba-announces-plans-for-e10-billion-initiative-supported-by-leading-global-investors-to-develop-arenas-and-entertainment-districts-across-europe</link>
-              <description>The NBA announced a plan backed by global investors to commit at least €10 billion to new and renovated arenas and entertainment districts across Europe. The initiative would support the NBA-FIBA professional league ecosystem targeted for 2027, a major step toward the league’s long-discussed European expansion.</description>
-              <pubDate>Wed, 25 Nov 2026 18:24:00 GMT</pubDate>
-              <guid isPermaLink="false">tag:rcaden.github.io,2026-11-26:sports-nba-europe-arena-plan</guid>
-              <source url="https://www.nba.com/">NBA</source>
             </item>
 </channel>
 </rss>

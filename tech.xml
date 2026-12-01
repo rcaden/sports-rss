@@ -5,10 +5,34 @@
     <link>https://rcaden.github.io/sports-rss/tech.xml</link>
     <description>Articles about software, publishing and the open web.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 13:58:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:09:11 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/tech.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
+      <title>A new field guide maps the wider RSS ecosystem</title>
+      <link>https://toolbox.rss.here.now/</link>
+      <description>The RSS Universe is a practical, recently published directory of readers, podcast apps, feed generators, monitoring tools, directories and standards. It highlights account-free and self-hosted options, OPML import and export, newsletter-to-feed services, feed mixers and small utilities that help users assemble their own reading systems.</description>
+      <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:tech-rss-universe-directory</guid>
+      <source url="https://toolbox.rss.here.now/">The RSS Universe</source>
+    </item>
+    <item>
+      <title>AT Protocol experiments push toward portable private communities</title>
+      <link>https://opensource.googleblog.com/2026/11/this-week-in-open-source-nov-20.html</link>
+      <description>Google&apos;s open-source roundup surveys work on AT Protocol Spaces, including transferable community identities, narrowly scoped access credentials and exportable group repositories. It also highlights proposals for letting people choose which app opens an at:// link, a small but important step toward genuine client choice on the social web.</description>
+      <pubDate>Fri, 20 Nov 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:tech-atproto-spaces-client-choice</guid>
+      <source url="https://opensource.googleblog.com/">Google Open Source Blog</source>
+    </item>
+    <item>
+      <title>The Guardian tries editorial partnerships to rebuild direct discovery</title>
+      <link>https://www.niemanlab.org/2026/11/meet-the-first-ever-senior-editor-of-talent-partnerships-at-the-guardian-u-s/</link>
+      <description>The Guardian U.S. created a senior editor of talent partnerships role to bring readers directly to its journalism through paid collaborations and cross-promotion with independent writers. Its first month on Substack drew more than 22,000 subscribers, reviving an old web idea—audiences shared through links and relationships—for a platform-fragmented era.</description>
+      <pubDate>Mon, 30 Nov 2026 20:08:00 GMT</pubDate>
+      <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:tech-guardian-talent-partnerships</guid>
+      <source url="https://www.niemanlab.org/">Nieman Journalism Lab</source>
+    </item>
+<item>
       <title>WordPress 7.2 reaches its third release candidate</title>
       <link>https://wordpress.org/news/2026/11/wordpress-7-2-release-candidate-3/</link>
       <description>WordPress 7.2 RC3 is available for testing ahead of the December 8 final release. The build adds bug fixes, accessibility and compatibility work, including stronger email-header handling, better media processing and metadata behavior, fixes for stale navigation-menu counts, and Block Editor refinements. Production sites should wait for the final version.</description>
@@ -16,7 +40,7 @@
       <guid isPermaLink="false">tag:rcaden.github.io,2026-11-30:tech-wordpress-72-rc3</guid>
       <source url="https://wordpress.org/news/">WordPress News</source>
     </item>
-    <item>
+<item>
       <title>Entrepreneurs on Fire is acquired in a deal worth up to $9 million</title>
       <link>https://www.eofire.com/podcast/onehugeannouncement/</link>
       <description>John Lee Dumas says Pathos Communications has acquired Entrepreneurs on Fire for $3 million upfront plus up to $6 million in earnouts. After more than 5,000 episodes and 175 million listens, Dumas will remain host and leader with editorial control. The deal is a rare public valuation for a long-running independent podcast.</description>
@@ -24,7 +48,7 @@
       <guid isPermaLink="false">tag:rcaden.github.io,2026-11-30:tech-eofire-acquisition</guid>
       <source url="https://www.eofire.com/">Entrepreneurs on Fire</source>
     </item>
-    <item>
+<item>
       <title>Open-social-web grant program draws more applications than expected</title>
       <link>https://socialwebfoundation.org/2026/11/18/fediverse-multimedia-grants-update/</link>
       <description>The Social Web Foundation says its multimedia-grant program received so many applications that judges needed extra time. Research director Evan Prodromou expects finalists to be contacted for more information before decisions are made. The Interledger-backed program funds audio, video and image projects for interoperable social platforms.</description>
@@ -103,30 +127,6 @@
               <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
               <guid isPermaLink="false">tag:rcaden.github.io,2026-11-27:tech-w3c-user-agents</guid>
               <source url="https://www.w3.org/">W3C</source>
-            </item>
-<item>
-              <title>Podcast trade group backs migration safeguards and measurement standards</title>
-              <link>https://podnews.net/press-release/ppa-advocacy-2026</link>
-              <description>The Podcast Professionals Association endorsed the Podcast Migration Code of Practice and called for transparent, consistent audience measurement. It also urged player developers to weigh the economic effects of easier ad skipping while preserving listener choice—a useful attempt to put shared rules around an interoperable medium.</description>
-              <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
-              <guid isPermaLink="false">tag:rcaden.github.io,2026-11-26:tech-podcast-ppa-advocacy</guid>
-              <source url="https://podnews.net/">Podcast Professionals Association</source>
-            </item>
-<item>
-              <title>Wall Street Journal shifts to a bot whitelist</title>
-              <link>https://www.niemanlab.org/2026/11/the-wall-street-journal-joins-growing-list-of-publishers-disallowing-bots-by-default/</link>
-              <description>Dow Jones now disallows bots by default across the Wall Street Journal, Barron’s and MarketWatch, permitting selected crawlers through a whitelist. Nieman Lab reports that publishers are using robots.txt restrictions to reduce bandwidth costs, seek licensing agreements and respond to falling human referrals.</description>
-              <pubDate>Tue, 24 Nov 2026 19:27:00 GMT</pubDate>
-              <guid isPermaLink="false">tag:rcaden.github.io,2026-11-26:tech-wsj-bot-whitelist</guid>
-              <source url="https://www.niemanlab.org/">Nieman Journalism Lab</source>
-            </item>
-<item>
-              <title>W3C advances WebAssembly 3.0 candidate drafts</title>
-              <link>https://www.w3.org/standards/history/wasm-core-2/</link>
-              <description>The W3C published another Candidate Recommendation Draft of the WebAssembly core specification on November 24. The continuing 3.0 work matters to independent web developers because it strengthens a portable, open low-level code format that can run across browsers and other interoperable environments.</description>
-              <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
-              <guid isPermaLink="false">tag:rcaden.github.io,2026-11-26:tech-wasm-3-candidate-draft</guid>
-              <source url="https://www.w3.org/">World Wide Web Consortium</source>
             </item>
 </channel>
 </rss>

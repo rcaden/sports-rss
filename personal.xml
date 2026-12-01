@@ -5,10 +5,34 @@
     <link>https://rcaden.github.io/sports-rss/personal.xml</link>
     <description>Noteworthy articles from across the web.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 13:57:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:09:11 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/personal.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
+      <title>Java roundup tracks Quarkus 4.0, Hibernate Reactive 5 and JDK 28 work</title>
+      <link>https://www.infoq.com/news/2026/11/java-news-roundup-nov23-2026/</link>
+      <description>InfoQ&apos;s weekly Java roundup gathers several consequential releases in one place: Quarkus 4.0, Hibernate Reactive 5.0 and Apache Juneau 10.0 reached general availability, while the Vector API was proposed for JDK 28. It also covers Lottie4J and a new Kotlin security newsletter.</description>
+      <pubDate>Mon, 30 Nov 2026 17:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:personal-java-roundup-nov23</guid>
+      <source url="https://www.infoq.com/">InfoQ</source>
+    </item>
+    <item>
+      <title>St. Augustine erases a 21-point deficit to reach the state semifinals</title>
+      <link>https://dailystaugustine.com/fl/st-augustine/news/2026-11-30/yellow-jackets-comeback</link>
+      <description>St. Augustine High trailed Choctawhatchee 21-0 before winning the Region 1-4A final 29-28. Chance Carter scored all four Yellow Jackets touchdowns, and his two-point run with 3:18 left produced their first lead. A diving Dayron Jenkins interception sealed a place in the state semifinals.</description>
+      <pubDate>Mon, 30 Nov 2026 11:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:personal-st-augustine-comeback</guid>
+      <source url="https://dailystaugustine.com/">Daily St. Augustine</source>
+    </item>
+    <item>
+      <title>SPSFC opens its sixth competition to self-published science fiction</title>
+      <link>https://spsfc.space/2026/11/02/spsfc-6-now-accepting-entries/</link>
+      <description>The Self-Published Science Fiction Competition opened its sixth season with a November 29 entry deadline and a field capped at 300 novels. The announcement lays out eligibility, judging and disclosure rules for authors, making it a useful snapshot of how the volunteer-run contest is structuring its next cycle.</description>
+      <pubDate>Mon, 02 Nov 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:personal-spsfc-six-entries</guid>
+      <source url="https://spsfc.space/">The Self-Published Science Fiction Competition</source>
+    </item>
+<item>
       <title>Library of Congress adds a 1950s Jackie Robinson comic to its digital stacks</title>
       <link>https://blogs.loc.gov/thesignal/2026/11/new-loc-november-2026/</link>
       <description>The Library of Congress&apos;s November digital roundup notes that a 1950s Jackie Robinson comic has joined its onsite Stacks platform. The update also adds California Eagle issues from 1913-1963, three historic Georgia newspapers, searchable Atlantic Neptune map transcriptions and a new Daniel Nagrin dance collection.</description>
@@ -16,7 +40,7 @@
       <guid isPermaLink="false">tag:rcaden.github.io,2026-11-30:personal-loc-jackie-robinson-comic</guid>
       <source url="https://blogs.loc.gov/thesignal/">The Signal</source>
     </item>
-    <item>
+<item>
       <title>How to preserve WordPress URLs and metadata during a platform move</title>
       <link>https://cscode.tech/wordpress-emdash-preserve-urls-rank-math/</link>
       <description>CS Code documents a WordPress migration in practical detail: retain nested page paths, recover Rank Math metadata from post meta, map media URLs, allow editorial overrides and verify redirects before changing DNS. The checklist is useful even for moves to a different destination because it separates content transfer from preserving the public web&apos;s durable links.</description>
@@ -24,7 +48,7 @@
       <guid isPermaLink="false">tag:rcaden.github.io,2026-11-30:personal-wordpress-url-migration</guid>
       <source url="https://cscode.tech/">CS Code</source>
     </item>
-    <item>
+<item>
       <title>Jacksonville&apos;s wartime shipyard closed so 13,500 workers could vote</title>
       <link>https://jaxhistory.org/st-johns-river-shipbuilding-company-closes-to-allow-employees-can-vote/</link>
       <description>On November 7, 1944, the St. Johns River Shipbuilding Company gave its 13,500 employees a 24-hour election holiday, then scheduled Sunday work to make up the lost day. Jacksonville History Center reconstructs the decision from wartime records and places it amid a Duval County election with 64,854 qualified voters and nine proposed amendments.</description>
@@ -103,30 +127,6 @@
               <pubDate>Tue, 24 Nov 2026 15:52:00 GMT</pubDate>
               <guid isPermaLink="false">tag:rcaden.github.io,2026-11-27:personal-st-augustine-garris-mayor</guid>
               <source url="https://sjcitizen.com/">St. Johns Citizen</source>
-            </item>
-<item>
-              <title>WordPress 7.2 reaches full PHP 8.6 compatibility</title>
-              <link>https://make.wordpress.org/core/2026/11/23/wordpress-and-php-8-6/</link>
-              <description>WordPress core contributors say every known PHP 8.6 compatibility issue is resolved in WordPress 7.2 Beta 5. The developer note explains the fixes and flags changes plugin and theme authors should test, including font MIME detection, image handling and deprecated functions.</description>
-              <pubDate>Mon, 23 Nov 2026 22:25:11 GMT</pubDate>
-              <guid isPermaLink="false">tag:rcaden.github.io,2026-11-26:personal-wordpress-php-86</guid>
-              <source url="https://make.wordpress.org/core/">Make WordPress Core</source>
-            </item>
-<item>
-              <title>How two world wars made Jacksonville a Navy town</title>
-              <link>https://jaxhistory.org/a-navy-town-past-and-present/</link>
-              <description>Jacksonville History Center CEO Alan Bliss connects the city’s wartime shipbuilding booms to its modern identity. World War I drove industrial growth and migration; World War II cemented the military presence that now includes Mayport, NAS Jacksonville and nearby Kings Bay.</description>
-              <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
-              <guid isPermaLink="false">tag:rcaden.github.io,2026-11-26:personal-jacksonville-navy-town</guid>
-              <source url="https://jaxhistory.org/">Jacksonville History Center</source>
-            </item>
-<item>
-              <title>A practical guide to 2.5 million pages of vintage media history</title>
-              <link>https://casrai.org/guides/media-history-digital-library</link>
-              <description>This guide maps the Media History Digital Library’s free collection of more than 2.5 million digitized pages from film, broadcasting and recorded-sound trade papers, fan magazines and yearbooks. It explains Lantern full-text search, copyright context and the best collections for research.</description>
-              <pubDate>Sat, 14 Nov 2026 12:00:00 GMT</pubDate>
-              <guid isPermaLink="false">tag:rcaden.github.io,2026-11-26:personal-media-history-digital-library</guid>
-              <source url="https://casrai.org/">CASRAI</source>
             </item>
 </channel>
 </rss>

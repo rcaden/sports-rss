@@ -5,10 +5,34 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>Three noteworthy sports stories.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:09:11 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:00:00 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/rss.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
+      <title>MLB lockout begins after labor deal expires</title>
+      <link>https://apnews.com/article/220b246da55c482cba2f517a3cf3e371</link>
+      <description>Major League Baseball owners locked out the players after the collective bargaining agreement expired, beginning the sport&apos;s 10th work stoppage. The dispute centers on owners&apos; push for a salary cap and the union&apos;s opposition, with Opening Day on March 24 and the 2027 season now at risk.</description>
+      <pubDate>Wed, 02 Dec 2026 05:29:00 GMT</pubDate>
+      <guid isPermaLink="false">sports-2026-12-02-mlb-lockout</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
+    <item>
+      <title>Cowboys waive active sacks leader Von Miller</title>
+      <link>https://www.dallascowboys.com/news/von-miller-released-by-cowboys-ahead-of-matchup-vs-seahawks</link>
+      <description>Dallas waived veteran pass rusher Von Miller before its matchup with Seattle. The NFL&apos;s active sacks leader joined the Cowboys on a one-year deal, but the 5-7 club is turning to younger help as Malachi Lawrence returns. Miller is subject to waivers.</description>
+      <pubDate>Tue, 01 Dec 2026 20:01:00 GMT</pubDate>
+      <guid isPermaLink="false">sports-2026-12-01-cowboys-von-miller</guid>
+      <source url="https://www.dallascowboys.com/">Dallas Cowboys</source>
+    </item>
+    <item>
+      <title>Iowa rises into projected playoff field as Alabama tumbles</title>
+      <link>https://www.reuters.com/sports/cfp-rankings-iowa-alabama-out-projected-field--flm-2026-12-02/</link>
+      <description>Iowa climbed three spots to No. 10 in the College Football Playoff committee&apos;s penultimate ranking and moved into the projected field. Alabama fell seven places to No. 13 after its Iron Bowl loss. The final 12-team bracket will be unveiled Dec. 6.</description>
+      <pubDate>Wed, 02 Dec 2026 01:00:13 GMT</pubDate>
+      <guid isPermaLink="false">sports-2026-12-02-cfp-iowa-alabama</guid>
+      <source url="https://www.reuters.com/">Reuters</source>
+    </item>
+<item>
       <title>Ravens great Haloti Ngata dies at 42</title>
       <link>https://www.reuters.com/sports/report-longtime-ravens-dt-haloti-ngata-dies-42--flm-2026-12-01/</link>
       <description>Haloti Ngata, the five-time Pro Bowl defensive tackle who anchored Baltimore&apos;s 2012 championship defense, has died at 42, the Ravens announced Monday night. The two-time All-Pro entered the Ravens Ring of Honor in 2021 and the College Football Hall of Fame in 2025. No cause of death was announced.</description>
@@ -16,7 +40,7 @@
       <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:sports-haloti-ngata-dies</guid>
       <source url="https://www.reuters.com/">Reuters</source>
     </item>
-    <item>
+<item>
       <title>Chuba Hubbard&apos;s career day gives Panthers control of NFC South</title>
       <link>https://www.wral.com/news/ap/8d221-chuba-hubbard-runs-for-198-yards-and-3-touchdowns-leading-the-panthers-to-a-38-20-rout-of-the-bucs/</link>
       <description>Chuba Hubbard ran for a career-high 198 yards and three touchdowns as Carolina beat Tampa Bay 38-20. Bryce Young threw for 304 yards and two scores, while Jalen Coker had 162 receiving yards. The victory put the Panthers three games ahead in the NFC South with five games remaining.</description>
@@ -24,7 +48,7 @@
       <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:sports-panthers-buccaneers-hubbard</guid>
       <source url="https://apnews.com/">Associated Press</source>
     </item>
-    <item>
+<item>
       <title>Miami will host the 2028 NBA All-Star Game</title>
       <link>https://pr.nba.com/miami-nba-all-star-2028/</link>
       <description>The NBA awarded its 2028 All-Star weekend to Miami, with the game scheduled for February 20 at Kaseya Center. It will be the city&apos;s second NBA All-Star Game and its first since 1990, bringing the league&apos;s showcase back to South Florida nearly four decades later.</description>
@@ -104,29 +128,5 @@
           <guid isPermaLink="false">tag:rcaden.github.io,2026-11-28:sports-uswnt-world-cup-qualification</guid>
           <source url="https://www.ussoccer.com/">U.S. Soccer</source>
         </item>
-<item>
-              <title>Bass&apos; 57-yard field goal gives Bills a rainy win over Chiefs</title>
-              <link>https://www.reuters.com/sports/nfl-roundup-bills-bears-eagles-emerge-with-last-minute-wins--flm-2026-11-27/</link>
-              <description>Tyler Bass kicked a 57-yard field goal as time expired, lifting Buffalo over Kansas City 13-10 in heavy rain. The AFC-leading Bills improved to 10-1 with their seventh straight victory; James Cook III rushed for 117 yards and a touchdown, while Patrick Mahomes was held to 174 passing yards.</description>
-              <pubDate>Fri, 27 Nov 2026 05:39:00 GMT</pubDate>
-              <guid isPermaLink="false">tag:rcaden.github.io,2026-11-27:sports-bills-chiefs-bass</guid>
-              <source url="https://www.reuters.com/">Reuters</source>
-            </item>
-<item>
-              <title>Jeff Petry retires after 1,048 NHL games</title>
-              <link>https://www.reuters.com/sports/d-jeff-petry-retires-after-1048-games-with-six-teams--flm-2026-11-26/</link>
-              <description>Defenseman Jeff Petry retired after 16 NHL seasons and 1,048 games with Edmonton, Montreal, Pittsburgh, Detroit, Florida and Minnesota. The 38-year-old finished with 102 goals and 394 points, reached the 2021 Stanley Cup Final with the Canadiens and represented the United States internationally.</description>
-              <pubDate>Thu, 26 Nov 2026 18:27:57 GMT</pubDate>
-              <guid isPermaLink="false">tag:rcaden.github.io,2026-11-27:sports-jeff-petry-retires</guid>
-              <source url="https://www.reuters.com/">Reuters</source>
-            </item>
-<item>
-              <title>Rams win first Thanksgiving Eve game behind Blake Corum</title>
-              <link>https://www.reuters.com/sports/nfl/blake-corum-runs-184-yards-rams-dump-packers-extend-win-streak--flm-2026-11-26/</link>
-              <description>Blake Corum ran for a career-high 184 yards as the Rams beat Green Bay 26-13 in the NFL&apos;s first Thanksgiving Eve game. Los Angeles won its sixth straight, moved to 9-2 and strengthened its NFC position while holding the Packers without a touchdown until the fourth quarter.</description>
-              <pubDate>Thu, 26 Nov 2026 04:54:17 GMT</pubDate>
-              <guid isPermaLink="false">tag:rcaden.github.io,2026-11-27:sports-rams-packers-corum</guid>
-              <source url="https://www.reuters.com/">Reuters</source>
-            </item>
 </channel>
 </rss>

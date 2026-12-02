@@ -5,10 +5,34 @@
     <link>https://rcaden.github.io/sports-rss/tech.xml</link>
     <description>Articles about software, publishing and the open web.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:09:11 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:00:00 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/tech.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
+      <title>Acast agrees to buy Libsyn for $103 million</title>
+      <link>https://www.acast.com/en/press-room/acast-to-acquire-podcast-pioneer-libsyn-creating-the-largest-pure-play-podcasting-company-in-the-us</link>
+      <description>Acast plans to acquire podcast pioneer Libsyn at a $103 million enterprise value, creating a network of more than 200,000 podcasts and 1.5 billion quarterly listens and views. Libsyn&apos;s brand is expected to be phased out as shows move to Acast&apos;s platform over roughly 18 months.</description>
+      <pubDate>Tue, 01 Dec 2026 16:50:00 GMT</pubDate>
+      <guid isPermaLink="false">tech-2026-12-01-acast-libsyn</guid>
+      <source url="https://www.acast.com/">Acast</source>
+    </item>
+    <item>
+      <title>PodSovereign adopts a code for safer podcast migrations</title>
+      <link>https://d3181cv23ky2c4.cloudfront.net/press-release/podsovereign-migration-code-of-practice</link>
+      <description>Open-source host PodSovereign has adopted the Podcast Migration Code of Practice. It promises to honor podcast:locked, verify ownership, alert the existing host when an import begins, and withhold monetization and distribution until a redirect is confirmed—sensible protections for portable feeds.</description>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tech-2026-12-01-podsovereign-migration-code</guid>
+      <source url="https://podnews.net/">Podnews</source>
+    </item>
+    <item>
+      <title>Django Software Foundation hires its first executive director</title>
+      <link>https://www.djangoproject.com/weblog/2026/dec/01/welcome-our-executive-director/</link>
+      <description>Paola Ferrario will become the Django Software Foundation&apos;s first executive director. Six Django agencies funded the inaugural year of the role, which is meant to strengthen fundraising, organizational sustainability, and support for Fellows and contributors without changing the community-led project.</description>
+      <pubDate>Tue, 01 Dec 2026 14:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tech-2026-12-01-django-executive-director</guid>
+      <source url="https://www.djangoproject.com/">Django</source>
+    </item>
+<item>
       <title>A new field guide maps the wider RSS ecosystem</title>
       <link>https://toolbox.rss.here.now/</link>
       <description>The RSS Universe is a practical, recently published directory of readers, podcast apps, feed generators, monitoring tools, directories and standards. It highlights account-free and self-hosted options, OPML import and export, newsletter-to-feed services, feed mixers and small utilities that help users assemble their own reading systems.</description>
@@ -16,7 +40,7 @@
       <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:tech-rss-universe-directory</guid>
       <source url="https://toolbox.rss.here.now/">The RSS Universe</source>
     </item>
-    <item>
+<item>
       <title>AT Protocol experiments push toward portable private communities</title>
       <link>https://opensource.googleblog.com/2026/11/this-week-in-open-source-nov-20.html</link>
       <description>Google&apos;s open-source roundup surveys work on AT Protocol Spaces, including transferable community identities, narrowly scoped access credentials and exportable group repositories. It also highlights proposals for letting people choose which app opens an at:// link, a small but important step toward genuine client choice on the social web.</description>
@@ -24,7 +48,7 @@
       <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:tech-atproto-spaces-client-choice</guid>
       <source url="https://opensource.googleblog.com/">Google Open Source Blog</source>
     </item>
-    <item>
+<item>
       <title>The Guardian tries editorial partnerships to rebuild direct discovery</title>
       <link>https://www.niemanlab.org/2026/11/meet-the-first-ever-senior-editor-of-talent-partnerships-at-the-guardian-u-s/</link>
       <description>The Guardian U.S. created a senior editor of talent partnerships role to bring readers directly to its journalism through paid collaborations and cross-promotion with independent writers. Its first month on Substack drew more than 22,000 subscribers, reviving an old web idea—audiences shared through links and relationships—for a platform-fragmented era.</description>
@@ -104,29 +128,5 @@
           <guid isPermaLink="false">tag:rcaden.github.io,2026-11-28:tech-nudeps-import-maps</guid>
           <source url="https://lea.verou.me/">Lea Verou</source>
         </item>
-<item>
-              <title>Fake podcast interview invitations are charging would-be guests</title>
-              <link>https://podnews.net/update/fake-interviews-scam</link>
-              <description>Podnews warns of scam invitations that impersonate prominent podcast or radio hosts and then demand fees as high as $260. Bo Bennett documented repeated approaches and the checks that exposed them, offering practical defenses for independent publishers whose names and audiences make plausible bait.</description>
-              <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
-              <guid isPermaLink="false">tag:rcaden.github.io,2026-11-27:tech-podcast-interview-scams</guid>
-              <source url="https://podnews.net/">Podnews</source>
-            </item>
-<item>
-              <title>Cloudflare releases Kitesurf browser engine under Apache 2.0</title>
-              <link>https://blog.cloudflare.com/kitesurf-open-source</link>
-              <description>Cloudflare has opened Kitesurf, a stateless browser engine built to run on Workers. It parses HTML, CSS and JavaScript, can render screenshots and exposes Chrome DevTools Protocol and Puppeteer interfaces. The Apache 2.0 release lets developers inspect, modify and self-host the stack.</description>
-              <pubDate>Fri, 13 Nov 2026 12:00:00 GMT</pubDate>
-              <guid isPermaLink="false">tag:rcaden.github.io,2026-11-27:tech-cloudflare-kitesurf</guid>
-              <source url="https://blog.cloudflare.com/">Cloudflare Blog</source>
-            </item>
-<item>
-              <title>W3C says user agents owe users protection, honesty and loyalty</title>
-              <link>https://www.w3.org/blog/2026/tag-note-explained-user-agents/</link>
-              <description>A new W3C Technical Architecture Group note argues that software acting for people on the web should prioritize their interests, protect privacy, explain consequential actions and support portability. The guidance applies beyond browsers to search tools, email clients, credential managers and digital wallets.</description>
-              <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
-              <guid isPermaLink="false">tag:rcaden.github.io,2026-11-27:tech-w3c-user-agents</guid>
-              <source url="https://www.w3.org/">W3C</source>
-            </item>
 </channel>
 </rss>

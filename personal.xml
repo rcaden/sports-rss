@@ -5,10 +5,34 @@
     <link>https://rcaden.github.io/sports-rss/personal.xml</link>
     <description>Noteworthy articles from across the web.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:09:11 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:00:00 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/personal.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
+      <title>WP-CLI 3.0.1 fixes package autoloader regression</title>
+      <link>https://make.wordpress.org/cli/2026/12/01/wp-cli-v3-0-1-release-notes/</link>
+      <description>The WP-CLI team shipped a focused hotfix for a 3.0.0 regression involving autoloader precedence. The bug could break installations with older packages under ~/.wp-cli/packages/. Anyone who upgraded to 3.0.0 and uses global WP-CLI packages should move promptly to 3.0.1.</description>
+      <pubDate>Tue, 01 Dec 2026 20:44:09 GMT</pubDate>
+      <guid isPermaLink="false">personal-2026-12-01-wp-cli-3-0-1</guid>
+      <source url="https://make.wordpress.org/cli/">WP-CLI</source>
+    </item>
+    <item>
+      <title>New data maps the scale—and economics—of indie publishing</title>
+      <link>https://app.blurbbio.com/blog/state-of-indie-publishing-2026</link>
+      <description>Blurb Bio&apos;s 2026 industry review reports 3.53 million U.S. self-published ISBNs in 2025, up 38.7%. It also tracks a growing KDP Select fund, modest typical author earnings, and digital audio overtaking ebooks. The figures offer useful context for pricing, format, and backlist decisions.</description>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-2026-12-02-indie-publishing-state</guid>
+      <source url="https://app.blurbbio.com/">Blurb Bio</source>
+    </item>
+    <item>
+      <title>ServiceNow session tackles build-versus-buy application choices</title>
+      <link>https://www.servicenow.com/community/app-engine-events/servicenow-exchange-app-engine-academy-december-sessoin/ev-p/3622659</link>
+      <description>A Dec. 2 App Engine Academy session examines when to configure, extend, or build on ServiceNow. The agenda covers staying close to the platform&apos;s standard behavior, request-and-fulfillment patterns, and planning custom use cases—practical guardrails for avoiding brittle applications.</description>
+      <pubDate>Wed, 18 Nov 2026 18:01:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-2026-11-18-servicenow-build-buy</guid>
+      <source url="https://www.servicenow.com/community/">ServiceNow Community</source>
+    </item>
+<item>
       <title>Java roundup tracks Quarkus 4.0, Hibernate Reactive 5 and JDK 28 work</title>
       <link>https://www.infoq.com/news/2026/11/java-news-roundup-nov23-2026/</link>
       <description>InfoQ&apos;s weekly Java roundup gathers several consequential releases in one place: Quarkus 4.0, Hibernate Reactive 5.0 and Apache Juneau 10.0 reached general availability, while the Vector API was proposed for JDK 28. It also covers Lottie4J and a new Kotlin security newsletter.</description>
@@ -16,7 +40,7 @@
       <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:personal-java-roundup-nov23</guid>
       <source url="https://www.infoq.com/">InfoQ</source>
     </item>
-    <item>
+<item>
       <title>St. Augustine erases a 21-point deficit to reach the state semifinals</title>
       <link>https://dailystaugustine.com/fl/st-augustine/news/2026-11-30/yellow-jackets-comeback</link>
       <description>St. Augustine High trailed Choctawhatchee 21-0 before winning the Region 1-4A final 29-28. Chance Carter scored all four Yellow Jackets touchdowns, and his two-point run with 3:18 left produced their first lead. A diving Dayron Jenkins interception sealed a place in the state semifinals.</description>
@@ -24,7 +48,7 @@
       <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:personal-st-augustine-comeback</guid>
       <source url="https://dailystaugustine.com/">Daily St. Augustine</source>
     </item>
-    <item>
+<item>
       <title>SPSFC opens its sixth competition to self-published science fiction</title>
       <link>https://spsfc.space/2026/11/02/spsfc-6-now-accepting-entries/</link>
       <description>The Self-Published Science Fiction Competition opened its sixth season with a November 29 entry deadline and a field capped at 300 novels. The announcement lays out eligibility, judging and disclosure rules for authors, making it a useful snapshot of how the volunteer-run contest is structuring its next cycle.</description>
@@ -104,29 +128,5 @@
           <guid isPermaLink="false">tag:rcaden.github.io,2026-11-28:personal-wordpress-7-1-5</guid>
           <source url="https://wordpress.org/news/">WordPress News</source>
         </item>
-<item>
-              <title>The current Del Rey edition of On a Pale Horse</title>
-              <link>https://www.penguinrandomhouse.com/books/4316/on-a-pale-horse-by-piers-anthony/</link>
-              <description>Penguin Random House&apos;s catalog page confirms that Piers Anthony&apos;s On a Pale Horse remains active as a Del Rey mass-market paperback under ISBN 9780345338587, with the edition dated September 12, 1986. The listing supplies a useful primary record for tracing why this particular package has stayed in circulation.</description>
-              <pubDate>Fri, 12 Sep 1986 12:00:00 GMT</pubDate>
-              <guid isPermaLink="false">tag:rcaden.github.io,2026-11-27:personal-on-a-pale-horse-edition</guid>
-              <source url="https://www.penguinrandomhouse.com/">Penguin Random House</source>
-            </item>
-<item>
-              <title>Why publishers keep dependable backlist editions in print</title>
-              <link>https://www2.publishersweekly.com/pw/print/20170417/73335-always-in-season-backlist-backbones-2017.html</link>
-              <description>Publishers Weekly examines how steady backlist sales support publishers for years, often without a redesign. Editors describe covers that keep working in niche channels and titles whose demand continues long after launch, useful context for investigating why a decades-old paperback edition can remain the market standard.</description>
-              <pubDate>Mon, 17 Apr 2017 12:00:00 GMT</pubDate>
-              <guid isPermaLink="false">tag:rcaden.github.io,2026-11-27:personal-backlist-editions</guid>
-              <source url="https://www.publishersweekly.com/">Publishers Weekly</source>
-            </item>
-<item>
-              <title>St. Augustine prepares to swear in its first Black mayor</title>
-              <link>https://sjcitizen.com/history-in-the-making-st-augustines-first-black-mayor-to-be-sworn-in-at-lightner-museum/</link>
-              <description>Cynthia Garris will become St. Augustine&apos;s first Black mayor on December 7. Anticipated attendance moved the ceremony to the Lightner Museum&apos;s Historic Pool. Garris, elected as the city&apos;s first Black woman commissioner in 2022, succeeds Nancy Sikes-Kline after 18 years in elected office.</description>
-              <pubDate>Tue, 24 Nov 2026 15:52:00 GMT</pubDate>
-              <guid isPermaLink="false">tag:rcaden.github.io,2026-11-27:personal-st-augustine-garris-mayor</guid>
-              <source url="https://sjcitizen.com/">St. Johns Citizen</source>
-            </item>
 </channel>
 </rss>

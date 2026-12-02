@@ -5,10 +5,34 @@
     <link>https://rcaden.github.io/sports-rss/light-news.xml</link>
     <description>Positive, lighthearted and unusual current news.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:09:11 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:00:00 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/light-news.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
+      <title>Two more gene-edited &apos;dire wolves&apos; join Colossal&apos;s pack</title>
+      <link>https://www.reuters.com/science/de-extinction-company-announces-birth-two-more-dire-wolves-2026-12-01/</link>
+      <description>Colossal Biosciences announced two more genetically engineered wolf pups, Baer and Ghost, bringing its closely watched pack to five. Born to surrogate domestic dogs, the newcomers came from a second gray-wolf donor intended to broaden the group&apos;s genetic diversity.</description>
+      <pubDate>Tue, 01 Dec 2026 13:04:46 GMT</pubDate>
+      <guid isPermaLink="false">light-2026-12-01-dire-wolf-pups</guid>
+      <source url="https://www.reuters.com/">Reuters</source>
+    </item>
+    <item>
+      <title>Muddy new spider species named for a Japanese ghost</title>
+      <link>https://www.popsci.com/environment/spider-named-after-japanese-ghost/</link>
+      <description>Scientists identified Cryptothele dorotabo, a mud-camouflaged spider from Thailand and the country&apos;s first recorded member of its genus. Its name honors Dorotabō, the one-eyed mud ghost of Japanese folklore—a fitting match for an animal that nearly vanishes into wet earth.</description>
+      <pubDate>Tue, 01 Dec 2026 17:01:00 GMT</pubDate>
+      <guid isPermaLink="false">light-2026-12-01-dorotabo-spider</guid>
+      <source url="https://www.popsci.com/">Popular Science</source>
+    </item>
+    <item>
+      <title>Missing grandfather found safe—and playing piano</title>
+      <link>https://www.nbcphiladelphia.com/news/local/exclusive-man-with-alzheimers-travels-100-miles-to-philly-and-finds-right-tune/4502212/</link>
+      <description>A 78-year-old Maryland man with Alzheimer&apos;s drove more than 100 miles to Philadelphia before a stranger found him playing piano. An invoice in his car helped the good Samaritan reach his daughter, and the impromptu musician made it home safely.</description>
+      <pubDate>Mon, 23 Nov 2026 17:00:00 GMT</pubDate>
+      <guid isPermaLink="false">light-2026-11-23-missing-pianist-found</guid>
+      <source url="https://www.nbcphiladelphia.com/">NBC10 Philadelphia</source>
+    </item>
+<item>
       <title>Southern bell frogs return to the Lower Murray after two decades</title>
       <link>https://www.abc.net.au/news/2026-12-01/southern-bell-frog-returns-to-lower-murray/107401024</link>
       <description>About 40 threatened southern bell frogs have been released near Currency Creek, their first return to the Lower Murray since the early-2000s Millennium Drought. Students, conservationists and Indigenous community leaders restored the former jet-sprint track into a wetland, with more frogs and tadpoles planned.</description>
@@ -16,7 +40,7 @@
       <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:light-southern-bell-frogs-return</guid>
       <source url="https://www.abc.net.au/news/">ABC News</source>
     </item>
-    <item>
+<item>
       <title>Assistance dog McGee earns a ceremonial &apos;Dogtorate&apos;</title>
       <link>https://www.yorksj.ac.uk/news/2026/graduation-2026/</link>
       <description>York St John University honored black lurcher McGee with a special Dogtor of Education certificate alongside owner Jan Hanson&apos;s doctorate. The assistance dog attended supervision meetings, conferences and writing retreats, and alerted Hanson to sounds she might otherwise miss because of her hearing impairment.</description>
@@ -24,7 +48,7 @@
       <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:light-mcgee-dogtorate</guid>
       <source url="https://www.yorksj.ac.uk/">York St John University</source>
     </item>
-    <item>
+<item>
       <title>Buenos Aires film festival rolls out the red carpet for dogs</title>
       <link>https://www.euronews.com/2026/11/30/lights-camera-woof-buenos-aires-festival-puts-dogs-in-the-spotlight</link>
       <description>Dogs joined filmmakers and movie lovers for outdoor screenings and a canine red carpet at the fourth Festival de Canes in Buenos Aires. Ten shorts selected from 439 entries competed at the free event, and Leandro Visconti&apos;s Sin Querer won the Palm Dog.</description>
@@ -104,29 +128,5 @@
           <guid isPermaLink="false">tag:rcaden.github.io,2026-11-28:light-moon-potatoes</guid>
           <source url="https://www.smithsonianmag.com/">Smithsonian Magazine</source>
         </item>
-<item>
-              <title>Virginia&apos;s network of Bee Cities grows to 21</title>
-              <link>https://www.goodnewsgoodvibes.com/en/article/virginia-21-bee-cities-second-most-in-us-lynchburg-pollinators</link>
-              <description>Virginia now has 21 certified Bee Cities, the second-highest state total in the country. Participating communities commit to planting native flowers, reducing pesticide use and teaching residents how to support bees and other pollinators; Lynchburg is among the latest to join.</description>
-              <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
-              <guid isPermaLink="false">tag:rcaden.github.io,2026-11-27:light-virginia-bee-cities</guid>
-              <source url="https://www.goodnewsgoodvibes.com/">Good News Good Vibes</source>
-            </item>
-<item>
-              <title>One-in-a-million yellow burbot turns up in New York harbor</title>
-              <link>https://www.smithsonianmag.com/smart-news/biologists-discovere-a-one-in-a-million-bright-yellow-burbot-fish-in-new-yorks-oswego-harbor-180989928/</link>
-              <description>Biologists surveying Lake Ontario&apos;s Oswego Harbor found a burbot with vivid yellow-orange coloring caused by xanthochromism, a rare pigment condition estimated at roughly one in a million. The striking fish gave researchers an unusually visible example of a phenomenon seldom documented in the species.</description>
-              <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
-              <guid isPermaLink="false">tag:rcaden.github.io,2026-11-27:light-yellow-burbot-oswego</guid>
-              <source url="https://www.smithsonianmag.com/">Smithsonian Magazine</source>
-            </item>
-<item>
-              <title>Coyotes are already using California&apos;s giant wildlife crossing</title>
-              <link>https://apnews.com/article/af2a0788528d85d6624c5b78b0fe427c</link>
-              <description>Wildlife cameras have recorded coyotes crossing the nearly completed Wallis Annenberg Wildlife Crossing over U.S. 101 near Los Angeles. The landscaped bridge, billed as the world&apos;s largest wildlife crossing, is designed to reconnect habitat split by the freeway and is due to open December 2.</description>
-              <pubDate>Wed, 18 Nov 2026 09:09:04 GMT</pubDate>
-              <guid isPermaLink="false">tag:rcaden.github.io,2026-11-27:light-wildlife-crossing-coyotes</guid>
-              <source url="https://apnews.com/">Associated Press</source>
-            </item>
 </channel>
 </rss>

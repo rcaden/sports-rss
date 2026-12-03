@@ -5,10 +5,34 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>Three noteworthy sports stories.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 16:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 13:24:00 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/rss.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
+      <title>Joe Louis receives a posthumous pardon for tax offenses</title>
+      <link>https://www.theguardian.com/sport/2026/dec/02/trump-pardons-joe-louis</link>
+      <description>President Donald Trump posthumously pardoned Joe Louis for federal tax offenses that burdened the heavyweight champion late in life. Louis, who went 66-3 with 52 knockouts, held the world heavyweight title from 1937 to 1949 and served in the Army during World War II.</description>
+      <pubDate>Thu, 03 Dec 2026 02:57:00 GMT</pubDate>
+      <guid isPermaLink="false">sports-2026-12-03-joe-louis-pardon</guid>
+      <source url="https://www.theguardian.com/">The Guardian</source>
+    </item>
+    <item>
+      <title>Erling Haaland scores his 100th goal at the Etihad</title>
+      <link>https://www.reuters.com/sports/soccer/haaland-makes-history-manchester-city-win-over-leeds-2026-12-02/</link>
+      <description>Erling Haaland scored his 100th goal at Manchester City&apos;s home stadium in a 2-0 Premier League victory over Leeds United. The win ended City&apos;s five-match league drought at the Etihad, and Haaland&apos;s 178th goal for the club moved him alone into second place on its career scoring list.</description>
+      <pubDate>Wed, 02 Dec 2026 23:32:00 GMT</pubDate>
+      <guid isPermaLink="false">sports-2026-12-02-haaland-100-etihad</guid>
+      <source url="https://www.reuters.com/">Reuters</source>
+    </item>
+    <item>
+      <title>Colorado State fires athletic director John Weber for cause</title>
+      <link>https://newsmediarelations.colostate.edu/2026/12/02/colorado-state-university-terminates-director-of-athletics-john-weber/</link>
+      <description>Colorado State fired athletic director John Weber for cause, one day after dismissing football coach Jim Mora. The university said Weber failed to protect independent medical decision-making and properly manage personnel; two other senior athletics administrators also were dismissed.</description>
+      <pubDate>Thu, 03 Dec 2026 01:09:00 GMT</pubDate>
+      <guid isPermaLink="false">sports-2026-12-03-csu-weber-fired</guid>
+      <source url="https://newsmediarelations.colostate.edu/">Colorado State University</source>
+    </item>
+<item>
       <title>MLB lockout begins after labor deal expires</title>
       <link>https://apnews.com/article/220b246da55c482cba2f517a3cf3e371</link>
       <description>Major League Baseball owners locked out the players after the collective bargaining agreement expired, beginning the sport&apos;s 10th work stoppage. The dispute centers on owners&apos; push for a salary cap and the union&apos;s opposition, with Opening Day on March 24 and the 2027 season now at risk.</description>
@@ -16,7 +40,7 @@
       <guid isPermaLink="false">sports-2026-12-02-mlb-lockout</guid>
       <source url="https://apnews.com/">Associated Press</source>
     </item>
-    <item>
+<item>
       <title>Cowboys waive active sacks leader Von Miller</title>
       <link>https://www.dallascowboys.com/news/von-miller-released-by-cowboys-ahead-of-matchup-vs-seahawks</link>
       <description>Dallas waived veteran pass rusher Von Miller before its matchup with Seattle. The NFL&apos;s active sacks leader joined the Cowboys on a one-year deal, but the 5-7 club is turning to younger help as Malachi Lawrence returns. Miller is subject to waivers.</description>
@@ -24,7 +48,7 @@
       <guid isPermaLink="false">sports-2026-12-01-cowboys-von-miller</guid>
       <source url="https://www.dallascowboys.com/">Dallas Cowboys</source>
     </item>
-    <item>
+<item>
       <title>Iowa rises into projected playoff field as Alabama tumbles</title>
       <link>https://www.reuters.com/sports/cfp-rankings-iowa-alabama-out-projected-field--flm-2026-12-02/</link>
       <description>Iowa climbed three spots to No. 10 in the College Football Playoff committee&apos;s penultimate ranking and moved into the projected field. Alabama fell seven places to No. 13 after its Iron Bowl loss. The final 12-team bracket will be unveiled Dec. 6.</description>
@@ -104,29 +128,5 @@
       <guid isPermaLink="false">tag:rcaden.github.io,2026-11-29:sports-baylor-jeff-traylor</guid>
       <source url="https://www.cbssports.com/">CBS Sports</source>
     </item>
-<item>
-          <title>Columbus knocks defending champion Inter Miami out of MLS playoffs</title>
-          <link>https://www.reuters.com/sports/soccer/columbus-knock-out-messis-inter-miami-with-stoppage-time-winner-2026-11-28/</link>
-          <description>Santiago Rodríguez scored in the 92nd minute as Columbus beat Lionel Messi and Inter Miami 1-0, completing a two-game sweep of the defending MLS Cup champion. Miami had been seeking the league&apos;s first repeat title since the Los Angeles Galaxy in 2011-12; Columbus advances to the Eastern Conference semifinals.</description>
-          <pubDate>Sat, 28 Nov 2026 03:43:49 GMT</pubDate>
-          <guid isPermaLink="false">tag:rcaden.github.io,2026-11-28:sports-columbus-inter-miami</guid>
-          <source url="https://www.reuters.com/">Reuters</source>
-        </item>
-<item>
-          <title>Jackson Koivun wins the Skins Game with a $2 million wedge shot</title>
-          <link>https://www.reuters.com/sports/golf/jackson-koivun-21-fires-2m-wedge-shot-claim-skins-game--flm-2026-11-27/</link>
-          <description>Jackson Koivun, 21, claimed the revived Skins Game by hitting his final wedge closest to the pin for a $2 million skin. The PGA Tour rookie finished with $2.375 million, defeating Brooks Koepka, Justin Thomas and Wyndham Clark in the Thanksgiving event.</description>
-          <pubDate>Fri, 27 Nov 2026 23:32:34 GMT</pubDate>
-          <guid isPermaLink="false">tag:rcaden.github.io,2026-11-28:sports-koivun-skins-game</guid>
-          <source url="https://www.reuters.com/">Reuters</source>
-        </item>
-<item>
-          <title>USWNT routs El Salvador to qualify for the 2027 World Cup</title>
-          <link>https://www.ussoccer.com/stories/2026/11/uswnt-vs-el-salvador-match-recap-highlights-concacaf-w-championship</link>
-          <description>Ashley Sanchez scored a hat trick in less than seven minutes as the United States beat El Salvador 8-0 and secured a place at the 2027 Women&apos;s World Cup in Brazil. The Americans scored seven times before halftime and became the 20th nation to qualify for the 32-team tournament.</description>
-          <pubDate>Sat, 28 Nov 2026 03:42:00 GMT</pubDate>
-          <guid isPermaLink="false">tag:rcaden.github.io,2026-11-28:sports-uswnt-world-cup-qualification</guid>
-          <source url="https://www.ussoccer.com/">U.S. Soccer</source>
-        </item>
 </channel>
 </rss>

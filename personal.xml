@@ -5,10 +5,34 @@
     <link>https://rcaden.github.io/sports-rss/personal.xml</link>
     <description>Noteworthy articles from across the web.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 16:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 13:24:00 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/personal.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
+      <title>Turn a Google Sheet into a custom web page with Apps Script</title>
+      <link>https://developers.google.com/apps-script/guides/html/</link>
+      <description>Google&apos;s HTML Service guide shows how a Sheet-bound Apps Script can serve an HTML5 page or deploy a standalone web app. A doGet function returns HtmlOutput, while template scriptlets can transform spreadsheet rows into readable field-and-value sections—a practical route for sharing structured contest data.</description>
+      <pubDate>Thu, 03 Sep 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-2026-09-03-sheets-html-service</guid>
+      <source url="https://developers.google.com/">Google for Developers</source>
+    </item>
+    <item>
+      <title>ServiceNow&apos;s developer roadmap highlights source control and isolated sandboxes</title>
+      <link>https://www.servicenow.com/community/now-dev-blog/the-servicenow-developer-roadmap-top-announcements-from-now-dev/ba-p/3617213</link>
+      <description>ServiceNow&apos;s post-now[dev] roadmap separates features available now from early-access and planned work. Current tools include Source Control 2.0 inside Studio, developer sandboxes, flow comparison and resume-from-failure debugging, SDK-based development, and the Lux interface framework. It is a useful checklist for evaluating a Zurich-to-Brazil path.</description>
+      <pubDate>Thu, 05 Nov 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-2026-11-05-servicenow-developer-roadmap</guid>
+      <source url="https://www.servicenow.com/community/">ServiceNow Community</source>
+    </item>
+    <item>
+      <title>Jacksonville library opens three searchable local newspaper archives</title>
+      <link>https://jaxpubliclibrary.org/blog/bring-local-history-life-search-historical-newspapers-online</link>
+      <description>Jacksonville Public Library cardholders can search the Florida Times-Union from 1883 to the present, the Beaches Leader from 1963, and the Jacksonville Journal from 1901 through 1988. Full-page scans preserve photographs, cartoons, advertisements and original layouts—valuable primary sources for genealogy and city history.</description>
+      <pubDate>Fri, 07 Aug 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-2026-08-07-jacksonville-newspaper-archives</guid>
+      <source url="https://jaxpubliclibrary.org/">Jacksonville Public Library</source>
+    </item>
+<item>
       <title>WP-CLI 3.0.1 fixes package autoloader regression</title>
       <link>https://make.wordpress.org/cli/2026/12/01/wp-cli-v3-0-1-release-notes/</link>
       <description>The WP-CLI team shipped a focused hotfix for a 3.0.0 regression involving autoloader precedence. The bug could break installations with older packages under ~/.wp-cli/packages/. Anyone who upgraded to 3.0.0 and uses global WP-CLI packages should move promptly to 3.0.1.</description>
@@ -16,7 +40,7 @@
       <guid isPermaLink="false">personal-2026-12-01-wp-cli-3-0-1</guid>
       <source url="https://make.wordpress.org/cli/">WP-CLI</source>
     </item>
-    <item>
+<item>
       <title>New data maps the scale—and economics—of indie publishing</title>
       <link>https://app.blurbbio.com/blog/state-of-indie-publishing-2026</link>
       <description>Blurb Bio&apos;s 2026 industry review reports 3.53 million U.S. self-published ISBNs in 2025, up 38.7%. It also tracks a growing KDP Select fund, modest typical author earnings, and digital audio overtaking ebooks. The figures offer useful context for pricing, format, and backlist decisions.</description>
@@ -24,7 +48,7 @@
       <guid isPermaLink="false">personal-2026-12-02-indie-publishing-state</guid>
       <source url="https://app.blurbbio.com/">Blurb Bio</source>
     </item>
-    <item>
+<item>
       <title>ServiceNow session tackles build-versus-buy application choices</title>
       <link>https://www.servicenow.com/community/app-engine-events/servicenow-exchange-app-engine-academy-december-sessoin/ev-p/3622659</link>
       <description>A Dec. 2 App Engine Academy session examines when to configure, extend, or build on ServiceNow. The agenda covers staying close to the platform&apos;s standard behavior, request-and-fulfillment patterns, and planning custom use cases—practical guardrails for avoiding brittle applications.</description>
@@ -104,29 +128,5 @@
       <guid isPermaLink="false">tag:rcaden.github.io,2026-11-29:personal-unt-1977-final-rankings</guid>
       <source url="https://meangreensports.com/">North Texas Athletics</source>
     </item>
-<item>
-          <title>CBS publishes live fantasy-football roster trends</title>
-          <link>https://www.cbssports.com/fantasy/football/trends/added/all/</link>
-          <description>CBS Sports provides a public, league-wide view of fantasy-football roster movement, including prior-week and current-week ownership percentages and the size of each change. The sortable most-added list offers a direct way to compare broad CBS manager behavior without joining a league.</description>
-          <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
-          <guid isPermaLink="false">tag:rcaden.github.io,2026-11-28:personal-cbs-roster-trends</guid>
-          <source url="https://www.cbssports.com/">CBS Sports</source>
-        </item>
-<item>
-          <title>A first look at books, films and music entering the public domain in 2027</title>
-          <link>https://www.mentalfloss.com/entertainment/books-movies-music-entering-public-domain-2027</link>
-          <description>Mental Floss surveys U.S. works from 1931 scheduled to enter the public domain on January 1, 2027. The roundup includes Charlie Chaplin&apos;s City Lights, Pearl S. Buck&apos;s The Good Earth, the song As Time Goes By and Cab Calloway&apos;s Minnie the Moocher, with context on the underlying copyright dates.</description>
-          <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
-          <guid isPermaLink="false">tag:rcaden.github.io,2026-11-28:personal-public-domain-2027</guid>
-          <source url="https://www.mentalfloss.com/">Mental Floss</source>
-        </item>
-<item>
-          <title>WordPress 7.1.5 fixes a multisite privilege-escalation flaw</title>
-          <link>https://wordpress.org/news/2026/11/wordpress-7-1-5-release/</link>
-          <description>WordPress 7.1.5 is a security release that fixes multiple issues, including a multisite flaw that could let a site Administrator take over a Super Admin account through Customizer menu previews. WordPress recommends updating immediately; the release also hardens JSON media-type matching.</description>
-          <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
-          <guid isPermaLink="false">tag:rcaden.github.io,2026-11-28:personal-wordpress-7-1-5</guid>
-          <source url="https://wordpress.org/news/">WordPress News</source>
-        </item>
 </channel>
 </rss>

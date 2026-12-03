@@ -5,10 +5,34 @@
     <link>https://rcaden.github.io/sports-rss/tech.xml</link>
     <description>Articles about software, publishing and the open web.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 16:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 13:24:00 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/tech.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
+      <title>Business Insider cuts about a quarter of its staff</title>
+      <link>https://www.businessinsider.com/the-next-chapter-of-business-insider</link>
+      <description>Business Insider is cutting roughly 25% of its workforce in another major restructuring as referral traffic declines. CEO Christian Baesler says the publisher will organize around “Depth and Reach,” combining a central news operation with franchise writers who may share in the business they generate.</description>
+      <pubDate>Wed, 02 Dec 2026 13:50:02 GMT</pubDate>
+      <guid isPermaLink="false">tech-2026-12-02-business-insider-cuts</guid>
+      <source url="https://www.businessinsider.com/">Business Insider</source>
+    </item>
+    <item>
+      <title>A survey finds working RSS feeds on 942 of 1,000 heavily followed sites</title>
+      <link>https://feeder.co/knowledge-base/rss-basics/is-rss-dead/</link>
+      <description>Feeder&apos;s latest survey found that 942 of the 1,000 websites most followed by its users still publish a working RSS feed. More than 300,000 followed feeds posted during a recent 30-day period. The report also notes a notable loss: Reddit ended its feeds in November.</description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tech-2026-11-23-feeder-rss-survey</guid>
+      <source url="https://feeder.co/">Feeder</source>
+    </item>
+    <item>
+      <title>Podcast Hall of Fame launches an online archive of its inductees</title>
+      <link>https://d3181cv23ky2c4.cloudfront.net/press-release/podcast-hall-of-fame-website</link>
+      <description>The Podcast Hall of Fame has opened a redesigned site collecting biographies, photographs and available ceremony recordings for its inductees. The project gives podcasting&apos;s short institutional history a more durable public home and makes figures from the medium&apos;s independent and commercial eras easier to explore.</description>
+      <pubDate>Mon, 30 Nov 2026 07:16:00 GMT</pubDate>
+      <guid isPermaLink="false">tech-2026-11-30-podcast-hall-archive</guid>
+      <source url="https://podcasthof.com/">Podcast Hall of Fame</source>
+    </item>
+<item>
       <title>Acast agrees to buy Libsyn for $103 million</title>
       <link>https://www.acast.com/en/press-room/acast-to-acquire-podcast-pioneer-libsyn-creating-the-largest-pure-play-podcasting-company-in-the-us</link>
       <description>Acast plans to acquire podcast pioneer Libsyn at a $103 million enterprise value, creating a network of more than 200,000 podcasts and 1.5 billion quarterly listens and views. Libsyn&apos;s brand is expected to be phased out as shows move to Acast&apos;s platform over roughly 18 months.</description>
@@ -16,7 +40,7 @@
       <guid isPermaLink="false">tech-2026-12-01-acast-libsyn</guid>
       <source url="https://www.acast.com/">Acast</source>
     </item>
-    <item>
+<item>
       <title>PodSovereign adopts a code for safer podcast migrations</title>
       <link>https://d3181cv23ky2c4.cloudfront.net/press-release/podsovereign-migration-code-of-practice</link>
       <description>Open-source host PodSovereign has adopted the Podcast Migration Code of Practice. It promises to honor podcast:locked, verify ownership, alert the existing host when an import begins, and withhold monetization and distribution until a redirect is confirmed—sensible protections for portable feeds.</description>
@@ -24,7 +48,7 @@
       <guid isPermaLink="false">tech-2026-12-01-podsovereign-migration-code</guid>
       <source url="https://podnews.net/">Podnews</source>
     </item>
-    <item>
+<item>
       <title>Django Software Foundation hires its first executive director</title>
       <link>https://www.djangoproject.com/weblog/2026/dec/01/welcome-our-executive-director/</link>
       <description>Paola Ferrario will become the Django Software Foundation&apos;s first executive director. Six Django agencies funded the inaugural year of the role, which is meant to strengthen fundraising, organizational sustainability, and support for Fellows and contributors without changing the community-led project.</description>
@@ -104,29 +128,5 @@
       <guid isPermaLink="false">tag:rcaden.github.io,2026-11-29:tech-gmail-send-as-ending</guid>
       <source url="https://emailfa.st/">EmailFast</source>
     </item>
-<item>
-          <title>Podcast ad targeting is losing city-level IP precision</title>
-          <link>https://podnews.net/update/ip-addresses-targeting</link>
-          <description>Podnews reports that only 6.5 percent of U.S. IP addresses can now be placed at city level, roughly half the share a year ago; in Europe, 56 percent resolve only to a country. The erosion matters for local podcast advertising and exposes the limits of location claims built on listener IP data.</description>
-          <pubDate>Fri, 27 Nov 2026 07:45:00 GMT</pubDate>
-          <guid isPermaLink="false">tag:rcaden.github.io,2026-11-28:tech-podcast-ip-targeting</guid>
-          <source url="https://podnews.net/">Podnews</source>
-        </item>
-<item>
-          <title>W3C adds a practical societal-impact check for web standards</title>
-          <link>https://www.w3.org/blog/2026/tag-note-explained-user-agents-2/</link>
-          <description>A new W3C note gives standards authors, reviewers and implementers a compact set of questions about who a technology serves or excludes, how it might be misused, and its effects on privacy, well-being, power and the environment. The goal is to surface consequences early enough to change a design.</description>
-          <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
-          <guid isPermaLink="false">tag:rcaden.github.io,2026-11-28:tech-w3c-societal-impact</guid>
-          <source url="https://www.w3.org/">W3C</source>
-        </item>
-<item>
-          <title>Nudeps brings bare npm imports to the browser without a bundler</title>
-          <link>https://lea.verou.me/blog/2026/nudeps/</link>
-          <description>Lea Verou introduces Nudeps, a lightweight tool that keeps npm for dependency management, vendors packages locally and generates import maps so browser code can use bare package names. It preserves a build-free development loop while avoiding remote CDN imports and a traditional bundling pipeline.</description>
-          <pubDate>Thu, 19 Nov 2026 12:00:00 GMT</pubDate>
-          <guid isPermaLink="false">tag:rcaden.github.io,2026-11-28:tech-nudeps-import-maps</guid>
-          <source url="https://lea.verou.me/">Lea Verou</source>
-        </item>
 </channel>
 </rss>

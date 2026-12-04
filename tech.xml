@@ -5,128 +5,128 @@
     <link>https://rcaden.github.io/sports-rss/tech.xml</link>
     <description>Articles about software, publishing and the open web.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 13:24:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 13:16:00 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/tech.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
-      <title>Business Insider cuts about a quarter of its staff</title>
-      <link>https://www.businessinsider.com/the-next-chapter-of-business-insider</link>
-      <description>Business Insider is cutting roughly 25% of its workforce in another major restructuring as referral traffic declines. CEO Christian Baesler says the publisher will organize around “Depth and Reach,” combining a central news operation with franchise writers who may share in the business they generate.</description>
-      <pubDate>Wed, 02 Dec 2026 13:50:02 GMT</pubDate>
-      <guid isPermaLink="false">tech-2026-12-02-business-insider-cuts</guid>
-      <source url="https://www.businessinsider.com/">Business Insider</source>
+      <title>Miniflux 2.3.6 strengthens API-key storage and entry sharing</title>
+      <link>https://miniflux.app/releases/2.3.6.html</link>
+      <description>The self-hosted RSS reader now stores API and Fever keys as SHA-256 digests instead of plaintext, so database backups cannot be used to call the service. Version 2.3.6 also adds API endpoints for sharing entries, expands entry-ID filters and ships a FreeBSD ARM64 build.</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tech-2026-11-29-miniflux-2-3-6</guid>
+      <source url="https://miniflux.app/">Miniflux</source>
     </item>
     <item>
-      <title>A survey finds working RSS feeds on 942 of 1,000 heavily followed sites</title>
-      <link>https://feeder.co/knowledge-base/rss-basics/is-rss-dead/</link>
-      <description>Feeder&apos;s latest survey found that 942 of the 1,000 websites most followed by its users still publish a working RSS feed. More than 300,000 followed feeds posted during a recent 30-day period. The report also notes a notable loss: Reddit ended its feeds in November.</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-2026-11-23-feeder-rss-survey</guid>
-      <source url="https://feeder.co/">Feeder</source>
+      <title>Judge blocks FCC’s early review of ABC station licenses</title>
+      <link>https://apnews.com/article/f04f6b2b1a17fc10f2da11e4fd83a9df</link>
+      <description>A federal judge barred the FCC from continuing an unusual early review of eight ABC-owned stations, finding that the network is likely to succeed on its First Amendment retaliation claim. The preliminary injunction treats the threat to broadcast licenses as a chilling pressure on editorial judgment.</description>
+      <pubDate>Thu, 26 Nov 2026 01:30:54 GMT</pubDate>
+      <guid isPermaLink="false">tech-2026-11-26-abc-fcc-license-injunction</guid>
+      <source url="https://apnews.com/">Associated Press</source>
     </item>
     <item>
-      <title>Podcast Hall of Fame launches an online archive of its inductees</title>
-      <link>https://d3181cv23ky2c4.cloudfront.net/press-release/podcast-hall-of-fame-website</link>
-      <description>The Podcast Hall of Fame has opened a redesigned site collecting biographies, photographs and available ceremony recordings for its inductees. The project gives podcasting&apos;s short institutional history a more durable public home and makes figures from the medium&apos;s independent and commercial eras easier to explore.</description>
-      <pubDate>Mon, 30 Nov 2026 07:16:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-2026-11-30-podcast-hall-archive</guid>
-      <source url="https://podcasthof.com/">Podcast Hall of Fame</source>
+      <title>Digital archivists seek better ways to preserve complex objects</title>
+      <link>https://www.dpconline.org/news/dpc-invites-proposals-for-atw-event-on-preserving-complex-objects</link>
+      <description>The Digital Preservation Coalition is organizing a February conference on material that cannot be saved as one familiar file: email collections, web archives, games, software, research data, digital art and legacy media. Its call for proposals asks practitioners to share migration, emulation and format-identification methods.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tech-2026-12-02-preserving-complex-digital-objects</guid>
+      <source url="https://www.dpconline.org/">Digital Preservation Coalition</source>
     </item>
-<item>
-      <title>Acast agrees to buy Libsyn for $103 million</title>
-      <link>https://www.acast.com/en/press-room/acast-to-acquire-podcast-pioneer-libsyn-creating-the-largest-pure-play-podcasting-company-in-the-us</link>
-      <description>Acast plans to acquire podcast pioneer Libsyn at a $103 million enterprise value, creating a network of more than 200,000 podcasts and 1.5 billion quarterly listens and views. Libsyn&apos;s brand is expected to be phased out as shows move to Acast&apos;s platform over roughly 18 months.</description>
-      <pubDate>Tue, 01 Dec 2026 16:50:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-2026-12-01-acast-libsyn</guid>
-      <source url="https://www.acast.com/">Acast</source>
-    </item>
-<item>
-      <title>PodSovereign adopts a code for safer podcast migrations</title>
-      <link>https://d3181cv23ky2c4.cloudfront.net/press-release/podsovereign-migration-code-of-practice</link>
-      <description>Open-source host PodSovereign has adopted the Podcast Migration Code of Practice. It promises to honor podcast:locked, verify ownership, alert the existing host when an import begins, and withhold monetization and distribution until a redirect is confirmed—sensible protections for portable feeds.</description>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-2026-12-01-podsovereign-migration-code</guid>
-      <source url="https://podnews.net/">Podnews</source>
-    </item>
-<item>
-      <title>Django Software Foundation hires its first executive director</title>
-      <link>https://www.djangoproject.com/weblog/2026/dec/01/welcome-our-executive-director/</link>
-      <description>Paola Ferrario will become the Django Software Foundation&apos;s first executive director. Six Django agencies funded the inaugural year of the role, which is meant to strengthen fundraising, organizational sustainability, and support for Fellows and contributors without changing the community-led project.</description>
-      <pubDate>Tue, 01 Dec 2026 14:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-2026-12-01-django-executive-director</guid>
-      <source url="https://www.djangoproject.com/">Django</source>
-    </item>
-<item>
-      <title>A new field guide maps the wider RSS ecosystem</title>
-      <link>https://toolbox.rss.here.now/</link>
-      <description>The RSS Universe is a practical, recently published directory of readers, podcast apps, feed generators, monitoring tools, directories and standards. It highlights account-free and self-hosted options, OPML import and export, newsletter-to-feed services, feed mixers and small utilities that help users assemble their own reading systems.</description>
-      <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:tech-rss-universe-directory</guid>
-      <source url="https://toolbox.rss.here.now/">The RSS Universe</source>
-    </item>
-<item>
-      <title>AT Protocol experiments push toward portable private communities</title>
-      <link>https://opensource.googleblog.com/2026/11/this-week-in-open-source-nov-20.html</link>
-      <description>Google&apos;s open-source roundup surveys work on AT Protocol Spaces, including transferable community identities, narrowly scoped access credentials and exportable group repositories. It also highlights proposals for letting people choose which app opens an at:// link, a small but important step toward genuine client choice on the social web.</description>
-      <pubDate>Fri, 20 Nov 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:tech-atproto-spaces-client-choice</guid>
-      <source url="https://opensource.googleblog.com/">Google Open Source Blog</source>
-    </item>
-<item>
-      <title>The Guardian tries editorial partnerships to rebuild direct discovery</title>
-      <link>https://www.niemanlab.org/2026/11/meet-the-first-ever-senior-editor-of-talent-partnerships-at-the-guardian-u-s/</link>
-      <description>The Guardian U.S. created a senior editor of talent partnerships role to bring readers directly to its journalism through paid collaborations and cross-promotion with independent writers. Its first month on Substack drew more than 22,000 subscribers, reviving an old web idea—audiences shared through links and relationships—for a platform-fragmented era.</description>
-      <pubDate>Mon, 30 Nov 2026 20:08:00 GMT</pubDate>
-      <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:tech-guardian-talent-partnerships</guid>
-      <source url="https://www.niemanlab.org/">Nieman Journalism Lab</source>
-    </item>
-<item>
-      <title>WordPress 7.2 reaches its third release candidate</title>
-      <link>https://wordpress.org/news/2026/11/wordpress-7-2-release-candidate-3/</link>
-      <description>WordPress 7.2 RC3 is available for testing ahead of the December 8 final release. The build adds bug fixes, accessibility and compatibility work, including stronger email-header handling, better media processing and metadata behavior, fixes for stale navigation-menu counts, and Block Editor refinements. Production sites should wait for the final version.</description>
-      <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tag:rcaden.github.io,2026-11-30:tech-wordpress-72-rc3</guid>
-      <source url="https://wordpress.org/news/">WordPress News</source>
-    </item>
-<item>
-      <title>Entrepreneurs on Fire is acquired in a deal worth up to $9 million</title>
-      <link>https://www.eofire.com/podcast/onehugeannouncement/</link>
-      <description>John Lee Dumas says Pathos Communications has acquired Entrepreneurs on Fire for $3 million upfront plus up to $6 million in earnouts. After more than 5,000 episodes and 175 million listens, Dumas will remain host and leader with editorial control. The deal is a rare public valuation for a long-running independent podcast.</description>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tag:rcaden.github.io,2026-11-30:tech-eofire-acquisition</guid>
-      <source url="https://www.eofire.com/">Entrepreneurs on Fire</source>
-    </item>
-<item>
-      <title>Open-social-web grant program draws more applications than expected</title>
-      <link>https://socialwebfoundation.org/2026/11/18/fediverse-multimedia-grants-update/</link>
-      <description>The Social Web Foundation says its multimedia-grant program received so many applications that judges needed extra time. Research director Evan Prodromou expects finalists to be contacted for more information before decisions are made. The Interledger-backed program funds audio, video and image projects for interoperable social platforms.</description>
-      <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tag:rcaden.github.io,2026-11-30:tech-fediverse-multimedia-grants</guid>
-      <source url="https://socialwebfoundation.org/">Social Web Foundation</source>
-    </item>
-<item>
-      <title>OPMLMan checks which subscriptions are still alive</title>
-      <link>https://thechels.uk/opmlman-app-launched</link>
-      <description>A new iPhone, iPad and Mac utility opens OPML exports from feed readers and podcast apps, then classifies subscriptions as active, slowing, dormant, moved, missing or failing. It checks only when asked, detects duplicate and redirected feeds, and offers an unusually practical maintenance tool for long-lived reading lists.</description>
-      <pubDate>Fri, 20 Nov 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tag:rcaden.github.io,2026-11-29:tech-opmlman-launch</guid>
-      <source url="https://thechels.uk/">Weak Notes</source>
-    </item>
-<item>
-      <title>PocketBase leaves GitHub for an independent forge</title>
-      <link>https://theterminal.space/software/pocketbase-leaves-github-v0-40-6-last-release</link>
-      <description>PocketBase archived its GitHub repository and moved development exclusively to maintainer Gani Georgiev&apos;s own BugStage forge. The current report notes that v0.40.6 was the last GitHub release and that release watchers and deployment scripts must follow the new host, a concrete test of software independence from a dominant platform.</description>
-      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tag:rcaden.github.io,2026-11-29:tech-pocketbase-leaves-github</guid>
-      <source url="https://theterminal.space/">The Terminal Space</source>
-    </item>
-<item>
-      <title>Gmail&apos;s custom-domain Send as feature ends in January</title>
-      <link>https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing</link>
-      <description>Google&apos;s January 2027 change will stop free Gmail accounts from sending through addresses hosted elsewhere, including custom domains forwarded by Cloudflare Email Routing. EmailFast explains the boundary and alternatives, showing how a centralized convenience can quietly make independent domains less useful.</description>
-      <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tag:rcaden.github.io,2026-11-29:tech-gmail-send-as-ending</guid>
-      <source url="https://emailfa.st/">EmailFast</source>
-    </item>
-</channel>
+    <item>
+          <title>Business Insider cuts about a quarter of its staff</title>
+          <link>https://www.businessinsider.com/the-next-chapter-of-business-insider</link>
+          <description>Business Insider is cutting roughly 25% of its workforce in another major restructuring as referral traffic declines. CEO Christian Baesler says the publisher will organize around “Depth and Reach,” combining a central news operation with franchise writers who may share in the business they generate.</description>
+          <pubDate>Wed, 02 Dec 2026 13:50:02 GMT</pubDate>
+          <guid isPermaLink="false">tech-2026-12-02-business-insider-cuts</guid>
+          <source url="https://www.businessinsider.com/">Business Insider</source>
+        </item>
+    <item>
+          <title>A survey finds working RSS feeds on 942 of 1,000 heavily followed sites</title>
+          <link>https://feeder.co/knowledge-base/rss-basics/is-rss-dead/</link>
+          <description>Feeder&apos;s latest survey found that 942 of the 1,000 websites most followed by its users still publish a working RSS feed. More than 300,000 followed feeds posted during a recent 30-day period. The report also notes a notable loss: Reddit ended its feeds in November.</description>
+          <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+          <guid isPermaLink="false">tech-2026-11-23-feeder-rss-survey</guid>
+          <source url="https://feeder.co/">Feeder</source>
+        </item>
+    <item>
+          <title>Podcast Hall of Fame launches an online archive of its inductees</title>
+          <link>https://d3181cv23ky2c4.cloudfront.net/press-release/podcast-hall-of-fame-website</link>
+          <description>The Podcast Hall of Fame has opened a redesigned site collecting biographies, photographs and available ceremony recordings for its inductees. The project gives podcasting&apos;s short institutional history a more durable public home and makes figures from the medium&apos;s independent and commercial eras easier to explore.</description>
+          <pubDate>Mon, 30 Nov 2026 07:16:00 GMT</pubDate>
+          <guid isPermaLink="false">tech-2026-11-30-podcast-hall-archive</guid>
+          <source url="https://podcasthof.com/">Podcast Hall of Fame</source>
+        </item>
+    <item>
+          <title>Acast agrees to buy Libsyn for $103 million</title>
+          <link>https://www.acast.com/en/press-room/acast-to-acquire-podcast-pioneer-libsyn-creating-the-largest-pure-play-podcasting-company-in-the-us</link>
+          <description>Acast plans to acquire podcast pioneer Libsyn at a $103 million enterprise value, creating a network of more than 200,000 podcasts and 1.5 billion quarterly listens and views. Libsyn&apos;s brand is expected to be phased out as shows move to Acast&apos;s platform over roughly 18 months.</description>
+          <pubDate>Tue, 01 Dec 2026 16:50:00 GMT</pubDate>
+          <guid isPermaLink="false">tech-2026-12-01-acast-libsyn</guid>
+          <source url="https://www.acast.com/">Acast</source>
+        </item>
+    <item>
+          <title>PodSovereign adopts a code for safer podcast migrations</title>
+          <link>https://d3181cv23ky2c4.cloudfront.net/press-release/podsovereign-migration-code-of-practice</link>
+          <description>Open-source host PodSovereign has adopted the Podcast Migration Code of Practice. It promises to honor podcast:locked, verify ownership, alert the existing host when an import begins, and withhold monetization and distribution until a redirect is confirmed—sensible protections for portable feeds.</description>
+          <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+          <guid isPermaLink="false">tech-2026-12-01-podsovereign-migration-code</guid>
+          <source url="https://podnews.net/">Podnews</source>
+        </item>
+    <item>
+          <title>Django Software Foundation hires its first executive director</title>
+          <link>https://www.djangoproject.com/weblog/2026/dec/01/welcome-our-executive-director/</link>
+          <description>Paola Ferrario will become the Django Software Foundation&apos;s first executive director. Six Django agencies funded the inaugural year of the role, which is meant to strengthen fundraising, organizational sustainability, and support for Fellows and contributors without changing the community-led project.</description>
+          <pubDate>Tue, 01 Dec 2026 14:00:00 GMT</pubDate>
+          <guid isPermaLink="false">tech-2026-12-01-django-executive-director</guid>
+          <source url="https://www.djangoproject.com/">Django</source>
+        </item>
+    <item>
+          <title>A new field guide maps the wider RSS ecosystem</title>
+          <link>https://toolbox.rss.here.now/</link>
+          <description>The RSS Universe is a practical, recently published directory of readers, podcast apps, feed generators, monitoring tools, directories and standards. It highlights account-free and self-hosted options, OPML import and export, newsletter-to-feed services, feed mixers and small utilities that help users assemble their own reading systems.</description>
+          <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
+          <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:tech-rss-universe-directory</guid>
+          <source url="https://toolbox.rss.here.now/">The RSS Universe</source>
+        </item>
+    <item>
+          <title>AT Protocol experiments push toward portable private communities</title>
+          <link>https://opensource.googleblog.com/2026/11/this-week-in-open-source-nov-20.html</link>
+          <description>Google&apos;s open-source roundup surveys work on AT Protocol Spaces, including transferable community identities, narrowly scoped access credentials and exportable group repositories. It also highlights proposals for letting people choose which app opens an at:// link, a small but important step toward genuine client choice on the social web.</description>
+          <pubDate>Fri, 20 Nov 2026 12:00:00 GMT</pubDate>
+          <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:tech-atproto-spaces-client-choice</guid>
+          <source url="https://opensource.googleblog.com/">Google Open Source Blog</source>
+        </item>
+    <item>
+          <title>The Guardian tries editorial partnerships to rebuild direct discovery</title>
+          <link>https://www.niemanlab.org/2026/11/meet-the-first-ever-senior-editor-of-talent-partnerships-at-the-guardian-u-s/</link>
+          <description>The Guardian U.S. created a senior editor of talent partnerships role to bring readers directly to its journalism through paid collaborations and cross-promotion with independent writers. Its first month on Substack drew more than 22,000 subscribers, reviving an old web idea—audiences shared through links and relationships—for a platform-fragmented era.</description>
+          <pubDate>Mon, 30 Nov 2026 20:08:00 GMT</pubDate>
+          <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:tech-guardian-talent-partnerships</guid>
+          <source url="https://www.niemanlab.org/">Nieman Journalism Lab</source>
+        </item>
+    <item>
+          <title>WordPress 7.2 reaches its third release candidate</title>
+          <link>https://wordpress.org/news/2026/11/wordpress-7-2-release-candidate-3/</link>
+          <description>WordPress 7.2 RC3 is available for testing ahead of the December 8 final release. The build adds bug fixes, accessibility and compatibility work, including stronger email-header handling, better media processing and metadata behavior, fixes for stale navigation-menu counts, and Block Editor refinements. Production sites should wait for the final version.</description>
+          <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
+          <guid isPermaLink="false">tag:rcaden.github.io,2026-11-30:tech-wordpress-72-rc3</guid>
+          <source url="https://wordpress.org/news/">WordPress News</source>
+        </item>
+    <item>
+          <title>Entrepreneurs on Fire is acquired in a deal worth up to $9 million</title>
+          <link>https://www.eofire.com/podcast/onehugeannouncement/</link>
+          <description>John Lee Dumas says Pathos Communications has acquired Entrepreneurs on Fire for $3 million upfront plus up to $6 million in earnouts. After more than 5,000 episodes and 175 million listens, Dumas will remain host and leader with editorial control. The deal is a rare public valuation for a long-running independent podcast.</description>
+          <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
+          <guid isPermaLink="false">tag:rcaden.github.io,2026-11-30:tech-eofire-acquisition</guid>
+          <source url="https://www.eofire.com/">Entrepreneurs on Fire</source>
+        </item>
+    <item>
+          <title>Open-social-web grant program draws more applications than expected</title>
+          <link>https://socialwebfoundation.org/2026/11/18/fediverse-multimedia-grants-update/</link>
+          <description>The Social Web Foundation says its multimedia-grant program received so many applications that judges needed extra time. Research director Evan Prodromou expects finalists to be contacted for more information before decisions are made. The Interledger-backed program funds audio, video and image projects for interoperable social platforms.</description>
+          <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
+          <guid isPermaLink="false">tag:rcaden.github.io,2026-11-30:tech-fediverse-multimedia-grants</guid>
+          <source url="https://socialwebfoundation.org/">Social Web Foundation</source>
+        </item>
+  </channel>
 </rss>

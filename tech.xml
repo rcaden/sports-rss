@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/tech.xml</link>
     <description>Articles about software, publishing and the open web.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 13:16:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 13:18:40 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/tech.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>IndieWebCamp San Diego invites personal-web builders next weekend</title>
+      <link>https://artlung.com/blog/2026/12/04/2026-indieweb-camp-san-diego/</link>
+      <description>IndieWebCamp San Diego will meet December 12–13 for two days of personal publishing, HTML, CSS, POSSE, PESOS, toolmaking and site experiments. Admission is free, and the organizers plan remote participation for people who cannot reach the Rio Vista venue.</description>
+      <pubDate>Fri, 04 Dec 2026 18:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tech-2026-12-04-indiewebcamp-san-diego</guid>
+      <source url="https://artlung.com/">ArtLung</source>
+    </item>
+    <item>
+      <title>Reddit’s former RSS endpoints now return no posts</title>
+      <link>https://feeder.co/knowledge-base/rss-feed-creation/reddit-rss/</link>
+      <description>Feeder tested subreddit, user, comment and search feeds after Reddit ended RSS support in November and found every type inactive by November 21. Its workaround reads Reddit through a signed-in browser extension, underscoring what was lost when an open subscription interface disappeared.</description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tech-2026-11-24-reddit-rss-shutdown-tested</guid>
+      <source url="https://feeder.co/">Feeder</source>
+    </item>
+    <item>
+      <title>Newsroom report finds fewer Times stories brought more readers</title>
+      <link>https://vps.inma.org/blogs/main/post.cfm/new-inma-report-identifies-8-trends-defining-newsroom-innovation-in-the-ai-era</link>
+      <description>An INMA report says The Times of London reduced story volume by 25% while pageviews increased. The case supports a “less content, more value” strategy built around distinctive reporting, stronger audience loyalty and editorial effort aimed at stories readers consider worth their time.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tech-2026-12-03-inma-times-fewer-stories</guid>
+      <source url="https://www.inma.org/">International News Media Association</source>
+    </item>
     <item>
       <title>Miniflux 2.3.6 strengthens API-key storage and entry sharing</title>
       <link>https://miniflux.app/releases/2.3.6.html</link>
@@ -103,30 +127,6 @@
           <pubDate>Mon, 30 Nov 2026 20:08:00 GMT</pubDate>
           <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:tech-guardian-talent-partnerships</guid>
           <source url="https://www.niemanlab.org/">Nieman Journalism Lab</source>
-        </item>
-    <item>
-          <title>WordPress 7.2 reaches its third release candidate</title>
-          <link>https://wordpress.org/news/2026/11/wordpress-7-2-release-candidate-3/</link>
-          <description>WordPress 7.2 RC3 is available for testing ahead of the December 8 final release. The build adds bug fixes, accessibility and compatibility work, including stronger email-header handling, better media processing and metadata behavior, fixes for stale navigation-menu counts, and Block Editor refinements. Production sites should wait for the final version.</description>
-          <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
-          <guid isPermaLink="false">tag:rcaden.github.io,2026-11-30:tech-wordpress-72-rc3</guid>
-          <source url="https://wordpress.org/news/">WordPress News</source>
-        </item>
-    <item>
-          <title>Entrepreneurs on Fire is acquired in a deal worth up to $9 million</title>
-          <link>https://www.eofire.com/podcast/onehugeannouncement/</link>
-          <description>John Lee Dumas says Pathos Communications has acquired Entrepreneurs on Fire for $3 million upfront plus up to $6 million in earnouts. After more than 5,000 episodes and 175 million listens, Dumas will remain host and leader with editorial control. The deal is a rare public valuation for a long-running independent podcast.</description>
-          <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
-          <guid isPermaLink="false">tag:rcaden.github.io,2026-11-30:tech-eofire-acquisition</guid>
-          <source url="https://www.eofire.com/">Entrepreneurs on Fire</source>
-        </item>
-    <item>
-          <title>Open-social-web grant program draws more applications than expected</title>
-          <link>https://socialwebfoundation.org/2026/11/18/fediverse-multimedia-grants-update/</link>
-          <description>The Social Web Foundation says its multimedia-grant program received so many applications that judges needed extra time. Research director Evan Prodromou expects finalists to be contacted for more information before decisions are made. The Interledger-backed program funds audio, video and image projects for interoperable social platforms.</description>
-          <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
-          <guid isPermaLink="false">tag:rcaden.github.io,2026-11-30:tech-fediverse-multimedia-grants</guid>
-          <source url="https://socialwebfoundation.org/">Social Web Foundation</source>
         </item>
   </channel>
 </rss>

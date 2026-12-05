@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/personal.xml</link>
     <description>Noteworthy articles from across the web.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 13:16:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 13:18:40 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/personal.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Pro Football Reference extends NFL transactions back to 1984</title>
+      <link>https://www.sports-reference.com/blog/2026/12/</link>
+      <description>Pro Football Reference added transaction records for the 1984 NFL season, completing another step in its historical-data expansion. The year’s most notable move was Earl Campbell’s October trade from Houston to New Orleans. Researcher Pete Palmer supplied the data.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-2026-12-04-pfr-nfl-transactions-1984</guid>
+      <source url="https://www.sports-reference.com/">Sports Reference</source>
+    </item>
+    <item>
+      <title>Audible sets a December 31 deadline for its new royalty model</title>
+      <link>https://selfpublishingadvice.org/audible-requires-new-royalty-model/</link>
+      <description>ACX rights holders must enroll titles in Audible’s new royalty model by December 31 or face removal from regular distribution. The terms pay 50% for exclusive titles and 30% for nonexclusive titles, based on each book’s share of Audible’s member-value pool.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-2026-12-01-audible-royalty-deadline</guid>
+      <source url="https://selfpublishingadvice.org/">Self-Publishing Advice Center</source>
+    </item>
+    <item>
+      <title>Amazon begins accepting identifiers that distinguish authors with similar names</title>
+      <link>https://selfpublishingadvice.org/amazon-begins-accepting-isnis/</link>
+      <description>Amazon now accepts International Standard Name Identifiers through selected publishing services and ONIX metadata. ISNIs can connect editions and pen names while separating contributors who share a name, improving author pages, attribution, rights management and discoverability.</description>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-2026-11-26-amazon-isni-authors</guid>
+      <source url="https://selfpublishingadvice.org/">Self-Publishing Advice Center</source>
+    </item>
     <item>
       <title>A daily countdown previews the works entering the public domain in 2027</title>
       <link>https://publicdomainreview.org/features/entering-the-public-domain/2027/</link>
@@ -103,30 +127,6 @@
           <pubDate>Mon, 02 Nov 2026 12:00:00 GMT</pubDate>
           <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:personal-spsfc-six-entries</guid>
           <source url="https://spsfc.space/">The Self-Published Science Fiction Competition</source>
-        </item>
-    <item>
-          <title>Library of Congress adds a 1950s Jackie Robinson comic to its digital stacks</title>
-          <link>https://blogs.loc.gov/thesignal/2026/11/new-loc-november-2026/</link>
-          <description>The Library of Congress&apos;s November digital roundup notes that a 1950s Jackie Robinson comic has joined its onsite Stacks platform. The update also adds California Eagle issues from 1913-1963, three historic Georgia newspapers, searchable Atlantic Neptune map transcriptions and a new Daniel Nagrin dance collection.</description>
-          <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
-          <guid isPermaLink="false">tag:rcaden.github.io,2026-11-30:personal-loc-jackie-robinson-comic</guid>
-          <source url="https://blogs.loc.gov/thesignal/">The Signal</source>
-        </item>
-    <item>
-          <title>How to preserve WordPress URLs and metadata during a platform move</title>
-          <link>https://cscode.tech/wordpress-emdash-preserve-urls-rank-math/</link>
-          <description>CS Code documents a WordPress migration in practical detail: retain nested page paths, recover Rank Math metadata from post meta, map media URLs, allow editorial overrides and verify redirects before changing DNS. The checklist is useful even for moves to a different destination because it separates content transfer from preserving the public web&apos;s durable links.</description>
-          <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
-          <guid isPermaLink="false">tag:rcaden.github.io,2026-11-30:personal-wordpress-url-migration</guid>
-          <source url="https://cscode.tech/">CS Code</source>
-        </item>
-    <item>
-          <title>Jacksonville&apos;s wartime shipyard closed so 13,500 workers could vote</title>
-          <link>https://jaxhistory.org/st-johns-river-shipbuilding-company-closes-to-allow-employees-can-vote/</link>
-          <description>On November 7, 1944, the St. Johns River Shipbuilding Company gave its 13,500 employees a 24-hour election holiday, then scheduled Sunday work to make up the lost day. Jacksonville History Center reconstructs the decision from wartime records and places it amid a Duval County election with 64,854 qualified voters and nine proposed amendments.</description>
-          <pubDate>Tue, 03 Nov 2026 12:00:00 GMT</pubDate>
-          <guid isPermaLink="false">tag:rcaden.github.io,2026-11-30:personal-jacksonville-shipyard-election</guid>
-          <source url="https://jaxhistory.org/">Jacksonville History Center</source>
         </item>
   </channel>
 </rss>

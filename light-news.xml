@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/light-news.xml</link>
     <description>Positive, lighthearted and unusual current news.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 13:18:40 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 13:25:51 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/light-news.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>World’s largest wildlife crossing opens above a California freeway</title>
+      <link>https://www.gov.ca.gov/2026/12/03/california-opens-worlds-largest-wildlife-crossing-delivering-on-governor-newsoms-promise-to-build-more-faster/</link>
+      <description>The Wallis Annenberg Wildlife Crossing now spans 10 lanes of Highway 101 near Los Angeles, reconnecting habitat divided by the freeway. The planted bridge gives mountain lions, bobcats, coyotes, deer and other animals a safer route through the Santa Monica Mountains.</description>
+      <pubDate>Thu, 03 Dec 2026 17:00:00 GMT</pubDate>
+      <guid isPermaLink="false">light-2026-12-03-annenberg-wildlife-crossing-opens</guid>
+      <source url="https://www.gov.ca.gov/">Governor of California</source>
+    </item>
+    <item>
+      <title>China collects its first asteroid sample</title>
+      <link>https://www.cnsa.gov.cn/english/n6465652/n6465653/c10820726/content.html</link>
+      <description>China’s Tianwen-2 probe touched asteroid 2016 HO3 on Dec. 5 and successfully gathered material with a brush-and-gas device before lifting off. The feat makes China the third nation, after Japan and the United States, to retrieve samples from an asteroid.</description>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 GMT</pubDate>
+      <guid isPermaLink="false">light-2026-12-05-tianwen-2-asteroid-sample</guid>
+      <source url="https://www.cnsa.gov.cn/">China National Space Administration</source>
+    </item>
+    <item>
+      <title>Farmer saves motorcyclist from train, then recognizes an old friend</title>
+      <link>https://www.abc.net.au/news/2026-12-04/vietnam-motorcyclist-rescued-from-railway-tracks-one-second/107464266</link>
+      <description>Vietnamese farmer Than Nhon dragged an unconscious motorcyclist off railway tracks about one second before a passenger train swept past. Only after the rescue did he realize the injured man was a longtime friend; the rider is recovering from head and ankle injuries.</description>
+      <pubDate>Fri, 04 Dec 2026 09:08:00 GMT</pubDate>
+      <guid isPermaLink="false">light-2026-12-04-vietnam-train-rescue-old-friend</guid>
+      <source url="https://www.abc.net.au/news/">ABC News Australia</source>
+    </item>
     <item>
       <title>Rare polar bear triplets arrive at a Danish wildlife park</title>
       <link>https://www.dw.com/en/polar-bear-triplets-born-at-danish-wildlife-park/a-80144391</link>
@@ -103,30 +127,6 @@
           <pubDate>Mon, 23 Nov 2026 17:00:00 GMT</pubDate>
           <guid isPermaLink="false">light-2026-11-23-missing-pianist-found</guid>
           <source url="https://www.nbcphiladelphia.com/">NBC10 Philadelphia</source>
-        </item>
-    <item>
-          <title>Southern bell frogs return to the Lower Murray after two decades</title>
-          <link>https://www.abc.net.au/news/2026-12-01/southern-bell-frog-returns-to-lower-murray/107401024</link>
-          <description>About 40 threatened southern bell frogs have been released near Currency Creek, their first return to the Lower Murray since the early-2000s Millennium Drought. Students, conservationists and Indigenous community leaders restored the former jet-sprint track into a wetland, with more frogs and tadpoles planned.</description>
-          <pubDate>Mon, 30 Nov 2026 21:22:00 GMT</pubDate>
-          <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:light-southern-bell-frogs-return</guid>
-          <source url="https://www.abc.net.au/news/">ABC News</source>
-        </item>
-    <item>
-          <title>Assistance dog McGee earns a ceremonial &apos;Dogtorate&apos;</title>
-          <link>https://www.yorksj.ac.uk/news/2026/graduation-2026/</link>
-          <description>York St John University honored black lurcher McGee with a special Dogtor of Education certificate alongside owner Jan Hanson&apos;s doctorate. The assistance dog attended supervision meetings, conferences and writing retreats, and alerted Hanson to sounds she might otherwise miss because of her hearing impairment.</description>
-          <pubDate>Tue, 17 Nov 2026 12:00:00 GMT</pubDate>
-          <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:light-mcgee-dogtorate</guid>
-          <source url="https://www.yorksj.ac.uk/">York St John University</source>
-        </item>
-    <item>
-          <title>Buenos Aires film festival rolls out the red carpet for dogs</title>
-          <link>https://www.euronews.com/2026/11/30/lights-camera-woof-buenos-aires-festival-puts-dogs-in-the-spotlight</link>
-          <description>Dogs joined filmmakers and movie lovers for outdoor screenings and a canine red carpet at the fourth Festival de Canes in Buenos Aires. Ten shorts selected from 439 entries competed at the free event, and Leandro Visconti&apos;s Sin Querer won the Palm Dog.</description>
-          <pubDate>Mon, 30 Nov 2026 10:47:00 GMT</pubDate>
-          <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:light-buenos-aires-dog-film-festival</guid>
-          <source url="https://www.euronews.com/">Euronews</source>
         </item>
   </channel>
 </rss>

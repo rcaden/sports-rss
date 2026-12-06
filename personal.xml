@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/personal.xml</link>
     <description>Noteworthy articles from across the web.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 13:18:40 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 13:25:51 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/personal.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Public Domain Day 2027 comes with monster-sized caveats</title>
+      <link>https://copyrightlately.com/public-domain-2027/</link>
+      <description>A practical guide to the 1931 works entering the U.S. public domain on Jan. 1, including Frankenstein, Dracula, Babar and Tintin in the Congo. It flags the version-specific traps: later monster designs, translations, revised color editions and other elements may remain protected.</description>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-2026-12-05-public-domain-2027-caveats</guid>
+      <source url="https://copyrightlately.com/">Copyright Lately</source>
+    </item>
+    <item>
+      <title>Jacksonville’s wartime growth explains its identity as a Navy town</title>
+      <link>https://jaxhistory.org/a-navy-town-past-and-present/</link>
+      <description>Ahead of the Dec. 7 Pearl Harbor anniversary, historian Alan Bliss traces how two world wars transformed Jacksonville through shipbuilding, migration, housing construction and military bases. The essay connects local development to the city’s long relationship with the armed forces.</description>
+      <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-2026-11-18-jacksonville-navy-town-history</guid>
+      <source url="https://jaxhistory.org/">Jacksonville History Center</source>
+    </item>
+    <item>
+      <title>WordPress 7.2 RC4 gives developers a final pre-release test target</title>
+      <link>https://wordpress.org/news/2026/12/wordpress-7-2-release-candidate-4/</link>
+      <description>The final release candidate fixes Rich Text undo behavior, iOS cursor positioning, media previews, translation updates and permissions for Notes and reactions. Plugin and theme developers can test RC4 before WordPress 7.2 ships on Dec. 8.</description>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-2026-12-01-wordpress-7-2-rc4</guid>
+      <source url="https://wordpress.org/news/">WordPress News</source>
+    </item>
     <item>
       <title>Pro Football Reference extends NFL transactions back to 1984</title>
       <link>https://www.sports-reference.com/blog/2026/12/</link>
@@ -103,30 +127,6 @@
           <pubDate>Wed, 18 Nov 2026 18:01:00 GMT</pubDate>
           <guid isPermaLink="false">personal-2026-11-18-servicenow-build-buy</guid>
           <source url="https://www.servicenow.com/community/">ServiceNow Community</source>
-        </item>
-    <item>
-          <title>Java roundup tracks Quarkus 4.0, Hibernate Reactive 5 and JDK 28 work</title>
-          <link>https://www.infoq.com/news/2026/11/java-news-roundup-nov23-2026/</link>
-          <description>InfoQ&apos;s weekly Java roundup gathers several consequential releases in one place: Quarkus 4.0, Hibernate Reactive 5.0 and Apache Juneau 10.0 reached general availability, while the Vector API was proposed for JDK 28. It also covers Lottie4J and a new Kotlin security newsletter.</description>
-          <pubDate>Mon, 30 Nov 2026 17:00:00 GMT</pubDate>
-          <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:personal-java-roundup-nov23</guid>
-          <source url="https://www.infoq.com/">InfoQ</source>
-        </item>
-    <item>
-          <title>St. Augustine erases a 21-point deficit to reach the state semifinals</title>
-          <link>https://dailystaugustine.com/fl/st-augustine/news/2026-11-30/yellow-jackets-comeback</link>
-          <description>St. Augustine High trailed Choctawhatchee 21-0 before winning the Region 1-4A final 29-28. Chance Carter scored all four Yellow Jackets touchdowns, and his two-point run with 3:18 left produced their first lead. A diving Dayron Jenkins interception sealed a place in the state semifinals.</description>
-          <pubDate>Mon, 30 Nov 2026 11:00:00 GMT</pubDate>
-          <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:personal-st-augustine-comeback</guid>
-          <source url="https://dailystaugustine.com/">Daily St. Augustine</source>
-        </item>
-    <item>
-          <title>SPSFC opens its sixth competition to self-published science fiction</title>
-          <link>https://spsfc.space/2026/11/02/spsfc-6-now-accepting-entries/</link>
-          <description>The Self-Published Science Fiction Competition opened its sixth season with a November 29 entry deadline and a field capped at 300 novels. The announcement lays out eligibility, judging and disclosure rules for authors, making it a useful snapshot of how the volunteer-run contest is structuring its next cycle.</description>
-          <pubDate>Mon, 02 Nov 2026 12:00:00 GMT</pubDate>
-          <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:personal-spsfc-six-entries</guid>
-          <source url="https://spsfc.space/">The Self-Published Science Fiction Competition</source>
         </item>
   </channel>
 </rss>

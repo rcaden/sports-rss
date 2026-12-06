@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/tech.xml</link>
     <description>Articles about software, publishing and the open web.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 13:18:40 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 13:25:51 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/tech.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>WordPress 7.2 reaches a fifth release candidate</title>
+      <link>https://make.wordpress.org/core/2026/12/04/wordpress-7-2-release-candidate-5/</link>
+      <description>WordPress 7.2 RC5 contains 25 fixes since RC4, including editor changes and 21 core updates. Developers can test it with the beta plugin, a direct download, WP-CLI or WordPress Playground before the planned Dec. 8 final release.</description>
+      <pubDate>Fri, 04 Dec 2026 15:51:23 GMT</pubDate>
+      <guid isPermaLink="false">tech-2026-12-04-wordpress-7-2-rc5</guid>
+      <source url="https://make.wordpress.org/core/">Make WordPress Core</source>
+    </item>
+    <item>
+      <title>Journalists are urged to keep pressing Elon Musk on foreign-aid cuts</title>
+      <link>https://www.cjr.org/laurels-and-darts/the-questions-we-need-to-ask-elon-musk-again-and-again.php</link>
+      <description>Bill Grueskin argues that interviews with Elon Musk too often move past the human consequences of dismantling USAID. He says reporters should keep asking about disease, famine and deaths tied to aid cuts, even when earlier answers produced denials or evasions.</description>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tech-2026-12-04-journalists-musk-usaid-questions</guid>
+      <source url="https://www.cjr.org/">Columbia Journalism Review</source>
+    </item>
+    <item>
+      <title>Sharks’ giant digital marquees revive San Jose’s sign fight</title>
+      <link>https://sanjosespotlight.com/sharks-marquee-proposal-reignites-san-jose-sign-battles/</link>
+      <description>Sharks Sports and Entertainment proposes two 135-foot digital signs near SAP Center, designed with hockey-stick angles and a shark-fin silhouette. Supporters see civic landmarks and event promotion; critics warn of commercialization, light pollution and a precedent for more giant signs.</description>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tech-2026-12-02-sharks-digital-marquee-signs</guid>
+      <source url="https://sanjosespotlight.com/">San José Spotlight</source>
+    </item>
     <item>
       <title>IndieWebCamp San Diego invites personal-web builders next weekend</title>
       <link>https://artlung.com/blog/2026/12/04/2026-indieweb-camp-san-diego/</link>
@@ -103,30 +127,6 @@
           <pubDate>Tue, 01 Dec 2026 14:00:00 GMT</pubDate>
           <guid isPermaLink="false">tech-2026-12-01-django-executive-director</guid>
           <source url="https://www.djangoproject.com/">Django</source>
-        </item>
-    <item>
-          <title>A new field guide maps the wider RSS ecosystem</title>
-          <link>https://toolbox.rss.here.now/</link>
-          <description>The RSS Universe is a practical, recently published directory of readers, podcast apps, feed generators, monitoring tools, directories and standards. It highlights account-free and self-hosted options, OPML import and export, newsletter-to-feed services, feed mixers and small utilities that help users assemble their own reading systems.</description>
-          <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
-          <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:tech-rss-universe-directory</guid>
-          <source url="https://toolbox.rss.here.now/">The RSS Universe</source>
-        </item>
-    <item>
-          <title>AT Protocol experiments push toward portable private communities</title>
-          <link>https://opensource.googleblog.com/2026/11/this-week-in-open-source-nov-20.html</link>
-          <description>Google&apos;s open-source roundup surveys work on AT Protocol Spaces, including transferable community identities, narrowly scoped access credentials and exportable group repositories. It also highlights proposals for letting people choose which app opens an at:// link, a small but important step toward genuine client choice on the social web.</description>
-          <pubDate>Fri, 20 Nov 2026 12:00:00 GMT</pubDate>
-          <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:tech-atproto-spaces-client-choice</guid>
-          <source url="https://opensource.googleblog.com/">Google Open Source Blog</source>
-        </item>
-    <item>
-          <title>The Guardian tries editorial partnerships to rebuild direct discovery</title>
-          <link>https://www.niemanlab.org/2026/11/meet-the-first-ever-senior-editor-of-talent-partnerships-at-the-guardian-u-s/</link>
-          <description>The Guardian U.S. created a senior editor of talent partnerships role to bring readers directly to its journalism through paid collaborations and cross-promotion with independent writers. Its first month on Substack drew more than 22,000 subscribers, reviving an old web idea—audiences shared through links and relationships—for a platform-fragmented era.</description>
-          <pubDate>Mon, 30 Nov 2026 20:08:00 GMT</pubDate>
-          <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:tech-guardian-talent-partnerships</guid>
-          <source url="https://www.niemanlab.org/">Nieman Journalism Lab</source>
         </item>
   </channel>
 </rss>

@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>Three noteworthy sports stories.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 13:18:40 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 13:25:51 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/rss.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Indiana, Georgia and Wake Forest secure conference titles and playoff bids</title>
+      <link>https://apnews.com/article/86b4e21dcd4ce4789098598a59b01f34</link>
+      <description>Indiana beat UCLA 31-21 for a second straight Big Ten crown, Georgia defeated Texas 34-17 for its third consecutive SEC title, and Wake Forest edged Miami 34-31 in the ACC. All three earned automatic College Football Playoff bids, joining Friday winner Utah.</description>
+      <pubDate>Sun, 06 Dec 2026 07:24:35 GMT</pubDate>
+      <guid isPermaLink="false">sports-2026-12-06-conference-champions-playoff-bids</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
+    <item>
+      <title>Chelsea beats 10-man Liverpool 3-0 at Stamford Bridge</title>
+      <link>https://www.liverpoolfc.com/matches/mens-team/chelsea-v-liverpool-english-premier-league-20261205</link>
+      <description>Goals from Moises Caicedo, Emmanuel Emegha and Estevao gave Chelsea a convincing Premier League victory. Bradley Barcola was sent off after two bookings, and Liverpool’s five-game unbeaten run in all competitions ended.</description>
+      <pubDate>Sat, 05 Dec 2026 15:20:00 GMT</pubDate>
+      <guid isPermaLink="false">sports-2026-12-05-chelsea-liverpool-3-0</guid>
+      <source url="https://www.liverpoolfc.com/">Liverpool FC</source>
+    </item>
+    <item>
+      <title>Celtics and Grizzlies complete the NBA Cup semifinal field</title>
+      <link>https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates</link>
+      <description>Jayson Tatum scored 27 as Boston beat Detroit 117-103, while Cam Spencer had 24 in Memphis’ 102-88 win over Portland. The Celtics will face Atlanta and the Grizzlies will host San Antonio in Tuesday’s NBA Cup semifinals.</description>
+      <pubDate>Sun, 06 Dec 2026 11:01:00 GMT</pubDate>
+      <guid isPermaLink="false">sports-2026-12-06-nba-cup-semifinals-set</guid>
+      <source url="https://www.nba.com/">NBA.com</source>
+    </item>
     <item>
       <title>Ohio State opts out of a bowl game after four-loss season</title>
       <link>https://ohiostatebuckeyes.com/news/2026/12/4/football-ohio-states-victory-over-michigan-closes-2026-season</link>
@@ -103,30 +127,6 @@
           <pubDate>Wed, 02 Dec 2026 01:00:13 GMT</pubDate>
           <guid isPermaLink="false">sports-2026-12-02-cfp-iowa-alabama</guid>
           <source url="https://www.reuters.com/">Reuters</source>
-        </item>
-    <item>
-          <title>Ravens great Haloti Ngata dies at 42</title>
-          <link>https://www.reuters.com/sports/report-longtime-ravens-dt-haloti-ngata-dies-42--flm-2026-12-01/</link>
-          <description>Haloti Ngata, the five-time Pro Bowl defensive tackle who anchored Baltimore&apos;s 2012 championship defense, has died at 42, the Ravens announced Monday night. The two-time All-Pro entered the Ravens Ring of Honor in 2021 and the College Football Hall of Fame in 2025. No cause of death was announced.</description>
-          <pubDate>Tue, 01 Dec 2026 02:48:15 GMT</pubDate>
-          <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:sports-haloti-ngata-dies</guid>
-          <source url="https://www.reuters.com/">Reuters</source>
-        </item>
-    <item>
-          <title>Chuba Hubbard&apos;s career day gives Panthers control of NFC South</title>
-          <link>https://www.wral.com/news/ap/8d221-chuba-hubbard-runs-for-198-yards-and-3-touchdowns-leading-the-panthers-to-a-38-20-rout-of-the-bucs/</link>
-          <description>Chuba Hubbard ran for a career-high 198 yards and three touchdowns as Carolina beat Tampa Bay 38-20. Bryce Young threw for 304 yards and two scores, while Jalen Coker had 162 receiving yards. The victory put the Panthers three games ahead in the NFC South with five games remaining.</description>
-          <pubDate>Tue, 01 Dec 2026 05:40:00 GMT</pubDate>
-          <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:sports-panthers-buccaneers-hubbard</guid>
-          <source url="https://apnews.com/">Associated Press</source>
-        </item>
-    <item>
-          <title>Miami will host the 2028 NBA All-Star Game</title>
-          <link>https://pr.nba.com/miami-nba-all-star-2028/</link>
-          <description>The NBA awarded its 2028 All-Star weekend to Miami, with the game scheduled for February 20 at Kaseya Center. It will be the city&apos;s second NBA All-Star Game and its first since 1990, bringing the league&apos;s showcase back to South Florida nearly four decades later.</description>
-          <pubDate>Mon, 30 Nov 2026 17:00:00 GMT</pubDate>
-          <guid isPermaLink="false">tag:rcaden.github.io,2026-12-01:sports-miami-2028-nba-all-star</guid>
-          <source url="https://pr.nba.com/">NBA Communications</source>
         </item>
   </channel>
 </rss>

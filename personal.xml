@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/personal.xml</link>
     <description>Noteworthy articles from across the web.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 13:25:51 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 13:26:49 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/personal.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>UNT draws Buffalo for a nearby Frisco bowl game</title>
+      <link>https://meangreensports.com/news/2026/12/6/unt-to-play-buffalo-in-frisco-football-classic</link>
+      <description>North Texas will face Buffalo in the Frisco Football Classic at 8 p.m. Central on Dec. 15. UNT is making a fourth straight bowl appearance after Neal Brown set a school record with eight wins by a first-year coach; Buffalo arrives 9-4 behind MAC offensive player of the year Messiah Burch.</description>
+      <pubDate>Sun, 06 Dec 2026 19:52:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-2026-12-06-unt-buffalo-frisco-bowl</guid>
+      <source url="https://meangreensports.com/">North Texas Athletics</source>
+    </item>
+    <item>
+      <title>Java support calendar compares the dates that actually matter</title>
+      <link>https://foojay.io/today/java-version-support-calendar-end-of-life-dates/</link>
+      <description>A practical table compares support for Java 8, 11, 17, 21 and 25 across Temurin, Corretto, Microsoft, Red Hat, Azul and Oracle. It also supplies commands to identify the JDK vendor in servers and containers, plus framework deadlines and OpenRewrite upgrade paths.</description>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-2026-12-07-java-support-calendar</guid>
+      <source url="https://foojay.io/">Foojay.io</source>
+    </item>
+    <item>
+      <title>Small publishers are reviving overlooked newspaper adventure strips</title>
+      <link>https://panelsandprose.com/2026/11/25/reprint-roundup-redux-even-more-classic-comic-strip-finds/</link>
+      <description>A reprint roundup surveys restored editions of Connie, Ella Cinders, Jane Arden, Scorchy Smith and other strips, including work by Chester Gould assistant Ray Gotto. The projects show how print-on-demand and small specialty publishers are recovering newspaper comics that major reprint programs bypassed.</description>
+      <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-2026-11-25-classic-strip-reprint-roundup</guid>
+      <source url="https://panelsandprose.com/">Panels &amp; Prose</source>
+    </item>
     <item>
       <title>Public Domain Day 2027 comes with monster-sized caveats</title>
       <link>https://copyrightlately.com/public-domain-2027/</link>
@@ -103,30 +127,6 @@
           <pubDate>Fri, 07 Aug 2026 12:00:00 GMT</pubDate>
           <guid isPermaLink="false">personal-2026-08-07-jacksonville-newspaper-archives</guid>
           <source url="https://jaxpubliclibrary.org/">Jacksonville Public Library</source>
-        </item>
-    <item>
-          <title>WP-CLI 3.0.1 fixes package autoloader regression</title>
-          <link>https://make.wordpress.org/cli/2026/12/01/wp-cli-v3-0-1-release-notes/</link>
-          <description>The WP-CLI team shipped a focused hotfix for a 3.0.0 regression involving autoloader precedence. The bug could break installations with older packages under ~/.wp-cli/packages/. Anyone who upgraded to 3.0.0 and uses global WP-CLI packages should move promptly to 3.0.1.</description>
-          <pubDate>Tue, 01 Dec 2026 20:44:09 GMT</pubDate>
-          <guid isPermaLink="false">personal-2026-12-01-wp-cli-3-0-1</guid>
-          <source url="https://make.wordpress.org/cli/">WP-CLI</source>
-        </item>
-    <item>
-          <title>New data maps the scale—and economics—of indie publishing</title>
-          <link>https://app.blurbbio.com/blog/state-of-indie-publishing-2026</link>
-          <description>Blurb Bio&apos;s 2026 industry review reports 3.53 million U.S. self-published ISBNs in 2025, up 38.7%. It also tracks a growing KDP Select fund, modest typical author earnings, and digital audio overtaking ebooks. The figures offer useful context for pricing, format, and backlist decisions.</description>
-          <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
-          <guid isPermaLink="false">personal-2026-12-02-indie-publishing-state</guid>
-          <source url="https://app.blurbbio.com/">Blurb Bio</source>
-        </item>
-    <item>
-          <title>ServiceNow session tackles build-versus-buy application choices</title>
-          <link>https://www.servicenow.com/community/app-engine-events/servicenow-exchange-app-engine-academy-december-sessoin/ev-p/3622659</link>
-          <description>A Dec. 2 App Engine Academy session examines when to configure, extend, or build on ServiceNow. The agenda covers staying close to the platform&apos;s standard behavior, request-and-fulfillment patterns, and planning custom use cases—practical guardrails for avoiding brittle applications.</description>
-          <pubDate>Wed, 18 Nov 2026 18:01:00 GMT</pubDate>
-          <guid isPermaLink="false">personal-2026-11-18-servicenow-build-buy</guid>
-          <source url="https://www.servicenow.com/community/">ServiceNow Community</source>
         </item>
   </channel>
 </rss>

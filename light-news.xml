@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/light-news.xml</link>
     <description>Positive, lighthearted and unusual current news.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 13:25:51 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 13:26:49 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/light-news.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Santa pianist attempts a 144-hour charity marathon</title>
+      <link>https://apnews.com/article/b3edc23fdee88fde3e4300b6b79b4b58</link>
+      <description>British music teacher Alan Gregory is trying to play piano for 144 hours while dressed as Santa, surpassing the 130-hour record. At a shopping center near Manchester, he is working through 1,032 hymns, taking requests and raising money for three community groups.</description>
+      <pubDate>Sun, 06 Dec 2026 14:46:56 GMT</pubDate>
+      <guid isPermaLink="false">light-2026-12-06-santa-piano-marathon</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
+    <item>
+      <title>Christmas-jumper corgis parade past Buckingham Palace</title>
+      <link>https://apnews.com/article/61888f94beb2b04e1dbb4069a6cd31ce</link>
+      <description>About 150 corgis and their owners walked through London’s parks in the ninth annual Christmas jumper parade honoring Queen Elizabeth II. The route included Hyde Park, Green Park and Buckingham Palace, celebrating the late queen’s lifelong affection for the breed.</description>
+      <pubDate>Sat, 05 Dec 2026 16:36:26 GMT</pubDate>
+      <guid isPermaLink="false">light-2026-12-05-london-corgi-christmas-parade</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
+    <item>
+      <title>Teen’s final flare ends an eight-hour ocean ordeal</title>
+      <link>https://www.abc.net.au/news/2026-12-06/teenager-stranded-on-jetski-near-rottnest-thanks-rescuers/107467752</link>
+      <description>Leo McAuliffe, 19, lost his jet ski key off Australia’s Rottnest Island and drifted for eight hours as boats, a helicopter and a plane searched. He saved his last flare until a rescue vessel came close enough to see it, then returned safely with a sharper respect for emergency preparation.</description>
+      <pubDate>Sun, 06 Dec 2026 15:33:00 GMT</pubDate>
+      <guid isPermaLink="false">light-2026-12-06-rottnest-teen-rescue-flare</guid>
+      <source url="https://www.abc.net.au/news/">ABC News Australia</source>
+    </item>
     <item>
       <title>World’s largest wildlife crossing opens above a California freeway</title>
       <link>https://www.gov.ca.gov/2026/12/03/california-opens-worlds-largest-wildlife-crossing-delivering-on-governor-newsoms-promise-to-build-more-faster/</link>
@@ -81,14 +105,6 @@
       <source url="https://www.givingtuesday.org/">GivingTuesday</source>
     </item>
     <item>
-          <title>World&apos;s largest wildlife crossing opens above a Los Angeles freeway</title>
-          <link>https://apnews.com/article/7a71e9abf222685731503d702c48067d</link>
-          <description>The Wallis Annenberg Wildlife Crossing officially opened above 10 lanes of U.S. 101 near Los Angeles. Planted with native vegetation, the bridge reconnects habitat for mountain lions, bobcats, coyotes and other animals; a coyote explored it before the ribbon was cut.</description>
-          <pubDate>Wed, 02 Dec 2026 18:11:23 GMT</pubDate>
-          <guid isPermaLink="false">light-2026-12-02-la-wildlife-crossing</guid>
-          <source url="https://apnews.com/">Associated Press</source>
-        </item>
-    <item>
           <title>Shelter dog stages an escape and turns up at the airport</title>
           <link>https://www.wsaz.com/2026/11/30/dog-escapes-kanawha-charleston-humane-association/</link>
           <description>Mickey spent only three days at a West Virginia animal shelter before opening his cage and walking out of the building. The wandering dog was found at nearby Yeager Airport, where security kept him safe until shelter workers could bring him back.</description>
@@ -111,22 +127,6 @@
           <pubDate>Tue, 01 Dec 2026 13:04:46 GMT</pubDate>
           <guid isPermaLink="false">light-2026-12-01-dire-wolf-pups</guid>
           <source url="https://www.reuters.com/">Reuters</source>
-        </item>
-    <item>
-          <title>Muddy new spider species named for a Japanese ghost</title>
-          <link>https://www.popsci.com/environment/spider-named-after-japanese-ghost/</link>
-          <description>Scientists identified Cryptothele dorotabo, a mud-camouflaged spider from Thailand and the country&apos;s first recorded member of its genus. Its name honors Dorotabō, the one-eyed mud ghost of Japanese folklore—a fitting match for an animal that nearly vanishes into wet earth.</description>
-          <pubDate>Tue, 01 Dec 2026 17:01:00 GMT</pubDate>
-          <guid isPermaLink="false">light-2026-12-01-dorotabo-spider</guid>
-          <source url="https://www.popsci.com/">Popular Science</source>
-        </item>
-    <item>
-          <title>Missing grandfather found safe—and playing piano</title>
-          <link>https://www.nbcphiladelphia.com/news/local/exclusive-man-with-alzheimers-travels-100-miles-to-philly-and-finds-right-tune/4502212/</link>
-          <description>A 78-year-old Maryland man with Alzheimer&apos;s drove more than 100 miles to Philadelphia before a stranger found him playing piano. An invoice in his car helped the good Samaritan reach his daughter, and the impromptu musician made it home safely.</description>
-          <pubDate>Mon, 23 Nov 2026 17:00:00 GMT</pubDate>
-          <guid isPermaLink="false">light-2026-11-23-missing-pianist-found</guid>
-          <source url="https://www.nbcphiladelphia.com/">NBC10 Philadelphia</source>
         </item>
   </channel>
 </rss>

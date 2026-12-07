@@ -5,9 +5,36 @@
     <link>https://rcaden.github.io/sports-rss/science-fiction.xml</link>
     <description>Science fiction and fantasy fandom news, publishing, conventions, and history.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 13:25:51 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 13:26:49 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/science-fiction.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Frankfurt selected to host SMOFcon 44 in December 2027</title>
+      <link>https://www.smofconlisbon.org/reports</link>
+      <description>SMOFcon 43’s official reports page documented the Future Conventions and Bids session held in Lisbon on December 5, 2026, during the December 4–6 convention. The meeting selected Frankfurt, Germany, to host SMOFcon 44 on December 3–5, 2027, at the NH Hotel Frankfurt Airport West. Constanze Hofmann will chair, with Claudia Rapp leading programming and Ralf Boldt serving as treasurer. The result returns the convention-runners’ convention to Germany and gives European organizers a year to build the working sessions, reports and informal knowledge exchange that make SMOFcon an important part of fandom’s institutional memory. The source page also preserves bid reports from future Worldcon groups, making the 2026 session useful beyond the Frankfurt selection.</description>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.smofconlisbon.org/reports</guid>
+      <source url="https://www.smofconlisbon.org/">SMOFcon 43</source>
+      <category>Conventions</category>
+    </item>
+    <item>
+      <title>Missing 1994 Hugo nomination and voting statistics restored online</title>
+      <link>https://www.thehugoawards.org/2026/11/1994-hugo-nominating-and-voting-statistics-added/</link>
+      <description>On November 30, 2026, the official Hugo Awards site added the reconstructed nominating and final-ballot statistics from the 1994 Hugos at ConAdian in Winnipeg. Jo Van assembled the reports from contemporaneous records and also restored the 1994 John W. Campbell Award for Best New Writer results, which had been omitted from the site. The new data records 649 valid nominating ballots and 491 final ballots, plus category-level nomination counts and placements. For historians of awards and Worldcon administration, the material illuminates how the ballot that included Green Mars, Moving Mars, Beggars in Spain and Virtual Light was formed and resolved. This is a genuine archival correction, not a retrospective ranking: a missing piece of Hugo institutional history became publicly accessible last week.</description>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.thehugoawards.org/2026/11/1994-hugo-nominating-and-voting-statistics-added/</guid>
+      <source url="https://www.thehugoawards.org/">The Hugo Awards</source>
+      <category>History</category>
+    </item>
+    <item>
+      <title>David A. Drake Memorial Award entries close on December 10</title>
+      <link>https://www.baen.com/pr-drake-award-established</link>
+      <description>Baen Books’ July 2026 announcement has an urgent December time peg: entries for the inaugural David A. Drake Memorial Award close on December 10, 2026, the third anniversary of Drake’s death. The blind-judged contest accepts original, unpublished science fiction or fantasy stories of up to 8,000 words in which military themes are central rather than decorative. Baen created the award to find new writers working in the tradition of Drake, a Vietnam veteran and lawyer whose Hammers Slammers and RCN/Lieutenant Leary stories emphasized ordinary soldiers and the realities of military life. Finalists are due in February 2027, with the first award scheduled for Baen’s Traveling Roadshow at LibertyCon in Chattanooga in June. The date alignment gives the submission deadline unusual memorial significance.</description>
+      <pubDate>Wed, 01 Jul 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.baen.com/pr-drake-award-established</guid>
+      <source url="https://www.baen.com/">Baen Books</source>
+      <category>Awards</category>
+    </item>
     <item>
       <title>SMOFcon 43 publishes bid reports as conrunners meet in Lisbon</title>
       <link>https://www.smofconlisbon.org/reports</link>
@@ -116,32 +143,5 @@
       <category>Conventions</category>
       <source url="https://www.dragonsteelbooks.com/">Dragonsteel Books</source>
     </item>
-    <item>
-          <title>Sunburst Award expands to a $14,000 prize pool</title>
-          <link>https://locusmag.com/2026/12/10000-sunburst-award-opens-for-submissions/</link>
-          <description>On December 1, 2026, the Sunburst Award Society opened submissions for its 2027 prize and announced a major funding increase. The winner of the juried Canadian award for literature of the fantastic will receive $10,000 CAD, up from $3,000, while each of the other four shortlisted authors will receive $1,000 for the first time. The resulting $14,000 pool more than quadruples the previous funding. New support comes from the Kapalka Family Foundation, led by PopCap Games co-founder Jason Kapalka, alongside returning sponsors. Submissions remain open through February 1, 2027. Founded in 2001 and named for Phyllis Gotlieb&apos;s novel Sunburst, the award has recognized more than 225 works and 40 authors.</description>
-          <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-          <guid isPermaLink="false">sf-2026-12-01-sunburst-prize-expansion</guid>
-          <category>Awards</category>
-          <source url="https://locusmag.com/">Locus Magazine</source>
-        </item>
-    <item>
-          <title>Clarion names its 2027 instructors as applications open</title>
-          <link>https://locusmag.com/2026/12/clarion-2027-instructors/</link>
-          <description>Clarion opened its 2027 application window on December 1, 2026, after announcing a faculty of Daniel Abraham, Elizabeth Bear, Karen Joy Fowler, Scott Lynch, Silvia Park, and Cadwell Turnbull, with Jac Jemc as faculty director. The six-week workshop at UC San Diego will run June 27 through August 7, 2027; applications close February 15 at 11:59 p.m. Pacific. Fowler&apos;s return is an institutional milestone: she will become only the second writer, after Samuel R. Delany, to teach Clarion in five different decades. For fandom and publishing historians, the lineup connects one of the field&apos;s most durable training institutions—founded in 1968—with several generations of contemporary speculative-fiction writers.</description>
-          <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-          <guid isPermaLink="false">sf-2026-12-01-clarion-2027-instructors</guid>
-          <category>Publishing</category>
-          <source url="https://locusmag.com/">Locus Magazine</source>
-        </item>
-    <item>
-          <title>Conference marks 40 years of the Arthur C. Clarke Award</title>
-          <link>https://www.sf-foundation.org/fresh-about</link>
-          <description>The Science Fiction Foundation has scheduled an online conference for December 12–13, 2026, marking the 40th anniversary of the Arthur C. Clarke Award. The State of SF and of Things to Come will examine science fiction&apos;s current condition and possible futures through the award&apos;s history. Andrew M. Butler, non-voting chair of the judges, will give the keynote, and a closing roundtable brings together Clarke winners Anne Charnock, E. J. Swift, and Tade Thompson. Other sessions address four decades of winners, international science fiction, future-proofing the award, and changing awards culture. The event supplies a timely institutional-history peg for an award first presented in 1987 and long central to British genre debate.</description>
-          <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-          <guid isPermaLink="false">sf-2026-12-01-clarke-award-40-conference</guid>
-          <category>History</category>
-          <source url="https://www.sf-foundation.org/">Science Fiction Foundation</source>
-        </item>
   </channel>
 </rss>

@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/light-news.xml</link>
     <description>Positive, lighthearted and unusual current news.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 13:26:49 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:48:59 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/light-news.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Roman Space Telescope sends home its first sweeping cosmic views</title>
+      <link>https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/</link>
+      <description>NASA released seven first-light images from the Nancy Grace Roman Space Telescope, including panoramic views of the Carina Nebula, the Milky Way’s core and nearby galaxies. The largest tops 10 billion pixels. Roman’s huge field of view will let scientists—and the public—explore dark matter, dark energy and distant worlds.</description>
+      <pubDate>Mon, 07 Dec 2026 20:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/</guid>
+      <source url="https://www.nasa.gov/">NASA</source>
+    </item>
+    <item>
+      <title>Banksy turns two security cameras into Michael Caine’s eyes</title>
+      <link>https://abcnews.com/International/wireStory/banksy-sees-eyes-michael-caine-security-cameras-tribute-138731410</link>
+      <description>Banksy used two surveillance cameras as the sleepy eyes in a minimalist tribute to Michael Caine on a government building near London’s Whitehall. A painted nose and smirk complete the likeness. The cameras may even have recorded the famously anonymous artist installing a work that nods to Caine’s spy-film past.</description>
+      <pubDate>Mon, 07 Dec 2026 19:10:00 GMT</pubDate>
+      <guid isPermaLink="true">https://abcnews.com/International/wireStory/banksy-sees-eyes-michael-caine-security-cameras-tribute-138731410</guid>
+      <source url="https://abcnews.com/">ABC News</source>
+    </item>
+    <item>
+      <title>Notre Dame unveils six vivid modern stained-glass windows</title>
+      <link>https://abcnews.com/International/wireStory/notre-dame-unveils-vivid-modern-stained-glass-windows-138717880</link>
+      <description>Six contemporary stained-glass windows now illuminate chapels along Notre Dame Cathedral’s south nave. Claire Tabouret’s designs depict Pentecost in vivid reds, purples and yellows, and were made by Atelier Simon-Marq, a Reims workshop founded in 1640. The displaced 1860s windows will be displayed in museums.</description>
+      <pubDate>Mon, 07 Dec 2026 11:52:00 GMT</pubDate>
+      <guid isPermaLink="true">https://abcnews.com/International/wireStory/notre-dame-unveils-vivid-modern-stained-glass-windows-138717880</guid>
+      <source url="https://abcnews.com/">ABC News</source>
+    </item>
     <item>
       <title>Santa pianist attempts a 144-hour charity marathon</title>
       <link>https://apnews.com/article/b3edc23fdee88fde3e4300b6b79b4b58</link>
@@ -104,29 +128,5 @@
       <guid isPermaLink="false">light-2026-12-02-giving-tuesday-record</guid>
       <source url="https://www.givingtuesday.org/">GivingTuesday</source>
     </item>
-    <item>
-          <title>Shelter dog stages an escape and turns up at the airport</title>
-          <link>https://www.wsaz.com/2026/11/30/dog-escapes-kanawha-charleston-humane-association/</link>
-          <description>Mickey spent only three days at a West Virginia animal shelter before opening his cage and walking out of the building. The wandering dog was found at nearby Yeager Airport, where security kept him safe until shelter workers could bring him back.</description>
-          <pubDate>Mon, 30 Nov 2026 23:37:00 GMT</pubDate>
-          <guid isPermaLink="false">light-2026-11-30-mickey-airport</guid>
-          <source url="https://www.wsaz.com/">WSAZ</source>
-        </item>
-    <item>
-          <title>Farm worker searches three days of cow pies for missing wedding rings</title>
-          <link>https://people.com/cow-swallows-woman-wedding-rings-then-farmer-digs-through-3-days-of-poop-to-recover-them-exclusive-12291945</link>
-          <description>A Highland calf at an Ontario farm licked a visitor&apos;s engagement ring and wedding band from her finger, prompting a three-day search through manure. The happy ending was less messy than expected: the calf had apparently spat out the rings, which were recovered intact.</description>
-          <pubDate>Tue, 01 Dec 2026 18:37:26 GMT</pubDate>
-          <guid isPermaLink="false">light-2026-12-01-calf-wedding-rings</guid>
-          <source url="https://people.com/">People</source>
-        </item>
-    <item>
-          <title>Two more gene-edited &apos;dire wolves&apos; join Colossal&apos;s pack</title>
-          <link>https://www.reuters.com/science/de-extinction-company-announces-birth-two-more-dire-wolves-2026-12-01/</link>
-          <description>Colossal Biosciences announced two more genetically engineered wolf pups, Baer and Ghost, bringing its closely watched pack to five. Born to surrogate domestic dogs, the newcomers came from a second gray-wolf donor intended to broaden the group&apos;s genetic diversity.</description>
-          <pubDate>Tue, 01 Dec 2026 13:04:46 GMT</pubDate>
-          <guid isPermaLink="false">light-2026-12-01-dire-wolf-pups</guid>
-          <source url="https://www.reuters.com/">Reuters</source>
-        </item>
   </channel>
 </rss>

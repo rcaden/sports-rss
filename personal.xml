@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/personal.xml</link>
     <description>Noteworthy articles from across the web.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 13:26:49 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:48:59 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/personal.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Copyright Office puts 21.7 million historical record pages online</title>
+      <link>https://blogs.loc.gov/copyright/2026/12/over-25000-copyright-historical-record-books-are-now-available-online/</link>
+      <description>The U.S. Copyright Office has finished digitizing 25,238 bound record books from 1870 through 1977. The searchable collection covers applications, assignments, notices of use and other records, opening 21.7 million pages of copyright evidence to researchers outside Washington.</description>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-2026-12-02-copyright-record-books-online</guid>
+      <source url="https://blogs.loc.gov/copyright/">Copyright Matters</source>
+    </item>
+    <item>
+      <title>JDK 28 feature set freezes with value classes and a simple JSON API</title>
+      <link>https://inside.java/newscast/118/</link>
+      <description>With JDK 28 in ramp-down, Nicolai Parlog surveys the release’s settled features: final PEM and structured-concurrency APIs, faster ZGC startup, ahead-of-time compilation, previews of value classes and strict field initialization, plus incubating JSON and vector APIs.</description>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-2026-12-05-jdk-28-feature-freeze</guid>
+      <source url="https://inside.java/">Inside Java</source>
+    </item>
+    <item>
+      <title>eFanzines adds a fresh shelf of current fan publications</title>
+      <link>https://efanzines.com/</link>
+      <description>The Dec. 6 update adds seven new fanzine issues, including Claims Department 96, My Back Pages 35 and The Obdurate Eye 69. A Nov. 30 archive expansion also brings Bridget Wilkinson’s international-contact newsletter Fans Across the World close to complete at 127 issues.</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-2026-12-06-efanzines-current-issues</guid>
+      <source url="https://efanzines.com/">eFanzines.com</source>
+    </item>
     <item>
       <title>UNT draws Buffalo for a nearby Frisco bowl game</title>
       <link>https://meangreensports.com/news/2026/12/6/unt-to-play-buffalo-in-frisco-football-classic</link>
@@ -104,29 +128,5 @@
       <guid isPermaLink="false">personal-2026-11-08-prince-valiant-archive</guid>
       <source url="https://www.dailycartoonist.com/">The Daily Cartoonist</source>
     </item>
-    <item>
-          <title>Turn a Google Sheet into a custom web page with Apps Script</title>
-          <link>https://developers.google.com/apps-script/guides/html/</link>
-          <description>Google&apos;s HTML Service guide shows how a Sheet-bound Apps Script can serve an HTML5 page or deploy a standalone web app. A doGet function returns HtmlOutput, while template scriptlets can transform spreadsheet rows into readable field-and-value sections—a practical route for sharing structured contest data.</description>
-          <pubDate>Thu, 03 Sep 2026 00:00:00 GMT</pubDate>
-          <guid isPermaLink="false">personal-2026-09-03-sheets-html-service</guid>
-          <source url="https://developers.google.com/">Google for Developers</source>
-        </item>
-    <item>
-          <title>ServiceNow&apos;s developer roadmap highlights source control and isolated sandboxes</title>
-          <link>https://www.servicenow.com/community/now-dev-blog/the-servicenow-developer-roadmap-top-announcements-from-now-dev/ba-p/3617213</link>
-          <description>ServiceNow&apos;s post-now[dev] roadmap separates features available now from early-access and planned work. Current tools include Source Control 2.0 inside Studio, developer sandboxes, flow comparison and resume-from-failure debugging, SDK-based development, and the Lux interface framework. It is a useful checklist for evaluating a Zurich-to-Brazil path.</description>
-          <pubDate>Thu, 05 Nov 2026 12:00:00 GMT</pubDate>
-          <guid isPermaLink="false">personal-2026-11-05-servicenow-developer-roadmap</guid>
-          <source url="https://www.servicenow.com/community/">ServiceNow Community</source>
-        </item>
-    <item>
-          <title>Jacksonville library opens three searchable local newspaper archives</title>
-          <link>https://jaxpubliclibrary.org/blog/bring-local-history-life-search-historical-newspapers-online</link>
-          <description>Jacksonville Public Library cardholders can search the Florida Times-Union from 1883 to the present, the Beaches Leader from 1963, and the Jacksonville Journal from 1901 through 1988. Full-page scans preserve photographs, cartoons, advertisements and original layouts—valuable primary sources for genealogy and city history.</description>
-          <pubDate>Fri, 07 Aug 2026 12:00:00 GMT</pubDate>
-          <guid isPermaLink="false">personal-2026-08-07-jacksonville-newspaper-archives</guid>
-          <source url="https://jaxpubliclibrary.org/">Jacksonville Public Library</source>
-        </item>
   </channel>
 </rss>

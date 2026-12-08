@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>Three noteworthy sports stories.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 13:26:49 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:48:59 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/rss.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Emmanuel Clase convicted in MLB pitch-rigging case</title>
+      <link>https://apnews.com/article/8580ab93003cd45d5545e7ec89fe205c</link>
+      <description>A federal jury convicted Cleveland Guardians closer Emmanuel Clase of conspiring with gamblers to rig prop bets by intentionally throwing selected pitches outside the strike zone. Teammate Luis Ortiz was convicted of money laundering conspiracy but acquitted of the game-rigging counts. Prosecutors said bettors won at least $460,000.</description>
+      <pubDate>Mon, 07 Dec 2026 17:39:42 GMT</pubDate>
+      <guid isPermaLink="true">https://apnews.com/article/8580ab93003cd45d5545e7ec89fe205c</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
+    <item>
+      <title>Utah, Wake Forest, Miami and Ohio State stars named Heisman finalists</title>
+      <link>https://www.heisman.com/articles/dampier-lopez-mensah-smith-named-2026-heisman-finalists/</link>
+      <description>Utah quarterback Devon Dampier, Wake Forest quarterback Gio Lopez, Miami quarterback Darian Mensah and Ohio State receiver Jeremiah Smith are the four Heisman finalists. Lopez is Wake Forest’s first finalist, while Dampier led unbeaten Utah to the Big 12 title. The winner will be announced Saturday.</description>
+      <pubDate>Mon, 07 Dec 2026 23:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.heisman.com/articles/dampier-lopez-mensah-smith-named-2026-heisman-finalists/</guid>
+      <source url="https://www.heisman.com/">Heisman Trophy</source>
+    </item>
+    <item>
+      <title>Stephen Curry scores 47 in his return from a nine-game absence</title>
+      <link>https://www.nba.com/news/stephen-curry-available-to-play-for-warriors-after-9-game-absence</link>
+      <description>Stephen Curry hit nine 3-pointers and scored a season-high 47 points in his first game back from a torn oblique muscle, carrying Golden State past New Orleans 120-119. Curry made his first seven shots from long range and helped erase a seven-point deficit in the final 4:08.</description>
+      <pubDate>Tue, 08 Dec 2026 09:48:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.nba.com/news/stephen-curry-available-to-play-for-warriors-after-9-game-absence</guid>
+      <source url="https://www.nba.com/">NBA.com</source>
+    </item>
     <item>
       <title>Georgia, Utah, Notre Dame and Wake Forest earn playoff byes</title>
       <link>https://collegefootballplayoff.com/news/2026/12/6/rankings</link>
@@ -104,29 +128,5 @@
       <guid isPermaLink="false">sports-2026-12-03-tiger-woods-return-77</guid>
       <source url="https://www.local10.com/">Local 10</source>
     </item>
-    <item>
-          <title>Joe Louis receives a posthumous pardon for tax offenses</title>
-          <link>https://www.theguardian.com/sport/2026/dec/02/trump-pardons-joe-louis</link>
-          <description>President Donald Trump posthumously pardoned Joe Louis for federal tax offenses that burdened the heavyweight champion late in life. Louis, who went 66-3 with 52 knockouts, held the world heavyweight title from 1937 to 1949 and served in the Army during World War II.</description>
-          <pubDate>Thu, 03 Dec 2026 02:57:00 GMT</pubDate>
-          <guid isPermaLink="false">sports-2026-12-03-joe-louis-pardon</guid>
-          <source url="https://www.theguardian.com/">The Guardian</source>
-        </item>
-    <item>
-          <title>Erling Haaland scores his 100th goal at the Etihad</title>
-          <link>https://www.reuters.com/sports/soccer/haaland-makes-history-manchester-city-win-over-leeds-2026-12-02/</link>
-          <description>Erling Haaland scored his 100th goal at Manchester City&apos;s home stadium in a 2-0 Premier League victory over Leeds United. The win ended City&apos;s five-match league drought at the Etihad, and Haaland&apos;s 178th goal for the club moved him alone into second place on its career scoring list.</description>
-          <pubDate>Wed, 02 Dec 2026 23:32:00 GMT</pubDate>
-          <guid isPermaLink="false">sports-2026-12-02-haaland-100-etihad</guid>
-          <source url="https://www.reuters.com/">Reuters</source>
-        </item>
-    <item>
-          <title>Colorado State fires athletic director John Weber for cause</title>
-          <link>https://newsmediarelations.colostate.edu/2026/12/02/colorado-state-university-terminates-director-of-athletics-john-weber/</link>
-          <description>Colorado State fired athletic director John Weber for cause, one day after dismissing football coach Jim Mora. The university said Weber failed to protect independent medical decision-making and properly manage personnel; two other senior athletics administrators also were dismissed.</description>
-          <pubDate>Thu, 03 Dec 2026 01:09:00 GMT</pubDate>
-          <guid isPermaLink="false">sports-2026-12-03-csu-weber-fired</guid>
-          <source url="https://newsmediarelations.colostate.edu/">Colorado State University</source>
-        </item>
   </channel>
 </rss>

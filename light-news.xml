@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/light-news.xml</link>
     <description>Positive, lighthearted and unusual current news.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 13:48:59 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 13:42:51 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/light-news.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Rescuers pull nine European bison from a Polish swamp</title>
+      <link>https://apnews.com/article/750ccd87549200cb75bd400a11969755</link>
+      <description>Firefighters, foresters and conservationists used ropes and winches to free nine European bison trapped together in a boggy forest in western Poland. The three-hour rescue saved animals weighing as much as 1,980 pounds. Poland’s restored wild population now exceeds 3,000.</description>
+      <pubDate>Tue, 08 Dec 2026 12:34:58 GMT</pubDate>
+      <guid isPermaLink="true">https://apnews.com/article/750ccd87549200cb75bd400a11969755</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
+    <item>
+      <title>Cologne restaurant puts a different grandmother in charge each night</title>
+      <link>https://apnews.com/article/1054ef17ad8dcc039f136046e5ed72c9</link>
+      <description>Omagerichte—“Grandma Dishes”—serves one traditional German meal nightly at communal tables, prepared by a rotating cast of older women. Friday cook Monika Schorr, 82, offers Königsberger Klopse, second and third helpings, and pointed questions about onions left on the plate.</description>
+      <pubDate>Tue, 08 Dec 2026 05:03:04 GMT</pubDate>
+      <guid isPermaLink="true">https://apnews.com/article/1054ef17ad8dcc039f136046e5ed72c9</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
+    <item>
+      <title>Indiana museum celebrates 2,000 ingenious ways to keep cool</title>
+      <link>https://apnews.com/article/4cef26bdf7c0595e7968ad1b11f516ae</link>
+      <description>The Antique Fans Museum in Zionsville displays more than 2,000 fans from the late 1800s through the 1970s, powered by electricity, water, lamp oil, hands and feet. Its curiosities include a working replica of Benjamin Franklin’s pedal-operated fan chair.</description>
+      <pubDate>Tue, 08 Dec 2026 23:17:33 GMT</pubDate>
+      <guid isPermaLink="true">https://apnews.com/article/4cef26bdf7c0595e7968ad1b11f516ae</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
     <item>
       <title>Roman Space Telescope sends home its first sweeping cosmic views</title>
       <link>https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/</link>
@@ -103,30 +127,6 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="false">light-2026-12-02-vampire-camel-fossils</guid>
       <source url="https://www.smithsonianmag.com/">Smithsonian Magazine</source>
-    </item>
-    <item>
-      <title>Pay-what-you-can bike shops turn repairs into community lessons</title>
-      <link>https://apnews.com/article/d148fabaa38d6c1826a454822217f91b</link>
-      <description>Bikes Together in Denver gives away or sells donated bicycles on a pay-what-you-can basis and pairs riders with mechanics for 40-minute repair lessons. It is part of a nationwide network of community bike shops helping people gain transportation, skills and a place to gather.</description>
-      <pubDate>Fri, 04 Dec 2026 00:16:51 GMT</pubDate>
-      <guid isPermaLink="false">light-2026-12-04-community-bike-shops</guid>
-      <source url="https://apnews.com/">Associated Press</source>
-    </item>
-    <item>
-      <title>Europa Clipper swings past Earth for a boost toward Jupiter</title>
-      <link>https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/</link>
-      <description>NASA’s Europa Clipper completed an Earth gravity assist, using the planet’s pull to speed its 1.8-billion-mile journey to Jupiter. The spacecraft passed about 2,000 miles above Earth and remains on course to reach Europa in 2030 to study whether its buried ocean could support life.</description>
-      <pubDate>Thu, 03 Dec 2026 19:28:00 GMT</pubDate>
-      <guid isPermaLink="false">light-2026-12-03-europa-clipper-earth-flyby</guid>
-      <source url="https://science.nasa.gov/">NASA Science</source>
-    </item>
-    <item>
-      <title>GivingTuesday donations reach a record $4.4 billion</title>
-      <link>https://www.givingtuesday.org/blog/givingtuesday-2026-results/</link>
-      <description>GivingTuesday says 43 million Americans donated money, goods, time or advocacy during the 2026 event. Cash gifts reached a record $4.4 billion, up 9% from 2025, bringing estimated U.S. GivingTuesday donations since the tradition began in 2012 to more than $26.9 billion.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">light-2026-12-02-giving-tuesday-record</guid>
-      <source url="https://www.givingtuesday.org/">GivingTuesday</source>
     </item>
   </channel>
 </rss>

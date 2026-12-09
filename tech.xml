@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/tech.xml</link>
     <description>Articles about software, publishing and the open web.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 13:48:59 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 13:42:51 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/tech.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Open letter argues that interoperability begins with files users control</title>
+      <link>https://interoperable.md/</link>
+      <description>The Interoperable Context letter rejects proprietary APIs as a substitute for ownership. It argues that real portability comes from local files and open formats—plain text, Markdown, JSON, CSV and SQLite—that any tool can read offline without an account, API key or vendor permission.</description>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://interoperable.md/</guid>
+      <source url="https://interoperable.md/">Interoperable Context</source>
+    </item>
+    <item>
+      <title>Acast agrees to acquire podcast pioneer Libsyn for $103 million</title>
+      <link>https://www.acast.com/en/press-room/acast-to-acquire-podcast-pioneer-libsyn-creating-the-largest-pure-play-podcasting-company-in-the-us</link>
+      <description>Acast’s deal for the hosting company founded in 2004 would combine more than 200,000 podcasts and 1.5 billion quarterly listens and views. Libsyn hosts over 60,000 shows; its brand is expected to disappear gradually as services move to Acast’s platforms.</description>
+      <pubDate>Tue, 01 Dec 2026 08:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.acast.com/en/press-room/acast-to-acquire-podcast-pioneer-libsyn-creating-the-largest-pure-play-podcasting-company-in-the-us</guid>
+      <source url="https://www.acast.com/">Acast</source>
+    </item>
+    <item>
+      <title>Self-hosted podcast platform adopts safeguards for moving RSS feeds</title>
+      <link>https://d3181cv23ky2c4.cloudfront.net/press-release/podsovereign-migration-code-of-practice</link>
+      <description>PodSovereign now follows the Podcast Migration Code of Practice: it respects the podcast:locked tag, alerts the source feed’s owner when an import begins and withholds directory distribution and Podping until a redirect is verified. The open-source host runs on infrastructure controlled by the podcaster.</description>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://d3181cv23ky2c4.cloudfront.net/press-release/podsovereign-migration-code-of-practice</guid>
+      <source url="https://podnews.net/">Podnews</source>
+    </item>
     <item>
       <title>The Writer’s Web adds Markdown alongside HTML in RSS feeds</title>
       <link>https://bergie.iki.fi/blog/writers-web/</link>
@@ -103,30 +127,6 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="false">tech-2026-12-03-inma-times-fewer-stories</guid>
       <source url="https://www.inma.org/">International News Media Association</source>
-    </item>
-    <item>
-      <title>Miniflux 2.3.6 strengthens API-key storage and entry sharing</title>
-      <link>https://miniflux.app/releases/2.3.6.html</link>
-      <description>The self-hosted RSS reader now stores API and Fever keys as SHA-256 digests instead of plaintext, so database backups cannot be used to call the service. Version 2.3.6 also adds API endpoints for sharing entries, expands entry-ID filters and ships a FreeBSD ARM64 build.</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-2026-11-29-miniflux-2-3-6</guid>
-      <source url="https://miniflux.app/">Miniflux</source>
-    </item>
-    <item>
-      <title>Judge blocks FCC’s early review of ABC station licenses</title>
-      <link>https://apnews.com/article/f04f6b2b1a17fc10f2da11e4fd83a9df</link>
-      <description>A federal judge barred the FCC from continuing an unusual early review of eight ABC-owned stations, finding that the network is likely to succeed on its First Amendment retaliation claim. The preliminary injunction treats the threat to broadcast licenses as a chilling pressure on editorial judgment.</description>
-      <pubDate>Thu, 26 Nov 2026 01:30:54 GMT</pubDate>
-      <guid isPermaLink="false">tech-2026-11-26-abc-fcc-license-injunction</guid>
-      <source url="https://apnews.com/">Associated Press</source>
-    </item>
-    <item>
-      <title>Digital archivists seek better ways to preserve complex objects</title>
-      <link>https://www.dpconline.org/news/dpc-invites-proposals-for-atw-event-on-preserving-complex-objects</link>
-      <description>The Digital Preservation Coalition is organizing a February conference on material that cannot be saved as one familiar file: email collections, web archives, games, software, research data, digital art and legacy media. Its call for proposals asks practitioners to share migration, emulation and format-identification methods.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-2026-12-02-preserving-complex-digital-objects</guid>
-      <source url="https://www.dpconline.org/">Digital Preservation Coalition</source>
     </item>
   </channel>
 </rss>

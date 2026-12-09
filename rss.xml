@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>Three noteworthy sports stories.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 13:48:59 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 13:42:51 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/rss.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>MLB and players resume bargaining during the lockout</title>
+      <link>https://www.local10.com/sports/2026/12/08/major-league-baseball-and-union-to-resume-labor-talks-on-thursday-for-first-time-since-lockout/</link>
+      <description>Major League Baseball and its players’ union will meet Thursday for the first bargaining session since owners imposed the sport’s 10th work stoppage last week. Management insists on negotiating a salary cap and floor; players reject a cap. Another session is scheduled for Dec. 17.</description>
+      <pubDate>Tue, 08 Dec 2026 22:36:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.local10.com/sports/2026/12/08/major-league-baseball-and-union-to-resume-labor-talks-on-thursday-for-first-time-since-lockout/</guid>
+      <source url="https://www.local10.com/">Associated Press</source>
+    </item>
+    <item>
+      <title>Gronkowski, Roethlisberger and Peterson advance in Hall voting</title>
+      <link>https://www.profootballhof.com/news/25-players-advance-in-voting-process-for-pro-football-hall-of-fame-class-of-2027</link>
+      <description>Rob Gronkowski, Ben Roethlisberger, Adrian Peterson, Antonio Brown and Richard Sherman advanced in their first year of eligibility among 25 candidates for the Pro Football Hall of Fame’s 2027 class. Selectors next cut the group to 13; Bill Belichick and Robert Kraft enter later as coach and contributor nominees.</description>
+      <pubDate>Tue, 08 Dec 2026 16:57:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.profootballhof.com/news/25-players-advance-in-voting-process-for-pro-football-hall-of-fame-class-of-2027</guid>
+      <source url="https://www.profootballhof.com/">Pro Football Hall of Fame</source>
+    </item>
+    <item>
+      <title>Slavia Prague stuns Bayern 5-3 in Munich</title>
+      <link>https://www.uefa.com/uefachampionsleague/news/02ac-2242b030ab60-4f125932b336-1000--2026-27-champions-league-round-up/</link>
+      <description>Previously winless Slavia Prague earned its first Champions League proper away victory by scoring five times at Bayern Munich. Barcelona moved atop the league phase with a 2-1 win over Manchester City, while Paris Saint-Germain salvaged a late draw at Aston Villa.</description>
+      <pubDate>Tue, 08 Dec 2026 23:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.uefa.com/uefachampionsleague/news/02ac-2242b030ab60-4f125932b336-1000--2026-27-champions-league-round-up/</guid>
+      <source url="https://www.uefa.com/">UEFA</source>
+    </item>
     <item>
       <title>Emmanuel Clase convicted in MLB pitch-rigging case</title>
       <link>https://apnews.com/article/8580ab93003cd45d5545e7ec89fe205c</link>
@@ -103,30 +127,6 @@
       <pubDate>Sat, 05 Dec 2026 05:53:00 GMT</pubDate>
       <guid isPermaLink="false">sports-2026-12-05-spurs-mavericks-nba-cup</guid>
       <source url="https://abcnews.com/">ABC News</source>
-    </item>
-    <item>
-      <title>Chiefs snap Rams’ winning streak in 17-10 defensive battle</title>
-      <link>https://abcnews.com/Sports/wireStory/kenneth-walkers-4th-quarter-td-run-strong-defense-138655641</link>
-      <description>Kenneth Walker III scored the go-ahead touchdown with 10:55 left as Kansas City beat Los Angeles 17-10 and improved to 9-3. Patrick Mahomes threw for 315 yards, while the Chiefs’ defense ended the Rams’ five-game winning streak and damaged Los Angeles’ playoff position.</description>
-      <pubDate>Fri, 04 Dec 2026 04:13:00 GMT</pubDate>
-      <guid isPermaLink="false">sports-2026-12-04-chiefs-rams-17-10</guid>
-      <source url="https://abcnews.com/">ABC News</source>
-    </item>
-    <item>
-      <title>Klay Thompson passes Ray Allen for third on NBA 3-point list</title>
-      <link>https://www.nba.com/news/klay-thompson-passes-ray-allen-3-pointers-made</link>
-      <description>Klay Thompson made his 2,974th career 3-pointer against Washington, moving past Ray Allen into third place on the NBA’s all-time list. The 36-year-old Miami guard now trails only former Warriors teammate Stephen Curry and James Harden.</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">sports-2026-12-04-klay-thompson-third-three-pointers</guid>
-      <source url="https://www.nba.com/">NBA.com</source>
-    </item>
-    <item>
-      <title>Tiger Woods shoots 77 in return from 867-day layoff</title>
-      <link>https://www.local10.com/sports/2026/12/03/tiger-woods-returns-after-more-than-2-years-with-plenty-of-rust-and-his-worst-score-in-the-bahamas/</link>
-      <description>Tiger Woods returned from the longest competitive layoff of his career with a 5-over 77 at the Hero World Challenge, leaving him last in the 20-player field. It was his first tournament round in 867 days after back surgery, a ruptured Achilles tendon and recovery from a March crash.</description>
-      <pubDate>Thu, 03 Dec 2026 22:29:00 GMT</pubDate>
-      <guid isPermaLink="false">sports-2026-12-03-tiger-woods-return-77</guid>
-      <source url="https://www.local10.com/">Local 10</source>
     </item>
   </channel>
 </rss>

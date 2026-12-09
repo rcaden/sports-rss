@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/personal.xml</link>
     <description>Noteworthy articles from across the web.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 13:48:59 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 13:42:51 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/personal.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>WordPress 7.2 ships with a new theme and practical editor improvements</title>
+      <link>https://wordpress.org/news/2026/12/vince/</link>
+      <description>WordPress 7.2 “Vince” introduces the Ipsum default theme, expanded design controls, gallery grids, easier error copying and faster admin caching. Browser-side image resizing now extends to the Media Library, and the release improves keyboard navigation and high-contrast focus indicators.</description>
+      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wordpress.org/news/2026/12/vince/</guid>
+      <source url="https://wordpress.org/news/">WordPress News</source>
+    </item>
+    <item>
+      <title>St. Augustine swears in its first Black mayor</title>
+      <link>https://jaxtoday.org/2026/12/08/cynthia-garris-st-augustine/</link>
+      <description>Cynthia Garris became the first Black person to serve as mayor in St. Augustine’s 461-year history during a Dec. 7 ceremony at the Lightner Museum. The longtime city employee was joined by three generations of her family as a capacity crowd witnessed the milestone.</description>
+      <pubDate>Tue, 08 Dec 2026 15:40:00 GMT</pubDate>
+      <guid isPermaLink="true">https://jaxtoday.org/2026/12/08/cynthia-garris-st-augustine/</guid>
+      <source url="https://jaxtoday.org/">Jacksonville Today</source>
+    </item>
+    <item>
+      <title>Kindle lets authors attach commentary to passages in their books</title>
+      <link>https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes</link>
+      <description>Amazon’s Author Notes beta lets writers add behind-the-scenes commentary to specific Kindle passages through Author Central. U.S. readers can tap dotted underlines in purchased or borrowed books in the iOS app; Android support is planned next year. Existing Goodreads author annotations can also appear.</description>
+      <pubDate>Mon, 07 Dec 2026 17:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes</guid>
+      <source url="https://www.aboutamazon.com/">Amazon</source>
+    </item>
     <item>
       <title>Copyright Office puts 21.7 million historical record pages online</title>
       <link>https://blogs.loc.gov/copyright/2026/12/over-25000-copyright-historical-record-books-are-now-available-online/</link>
@@ -103,30 +127,6 @@
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="false">personal-2026-11-26-amazon-isni-authors</guid>
       <source url="https://selfpublishingadvice.org/">Self-Publishing Advice Center</source>
-    </item>
-    <item>
-      <title>A daily countdown previews the works entering the public domain in 2027</title>
-      <link>https://publicdomainreview.org/features/entering-the-public-domain/2027/</link>
-      <description>The Public Domain Review is opening one window each day in December for creators and works becoming free to reuse on January 1. U.S. highlights from 1931 include Dracula, Frankenstein, City Lights, M, The Waves and The Glass Key; the page carefully separates U.S. rules from life-plus-70 and life-plus-50 countries.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-2026-12-01-public-domain-2027-countdown</guid>
-      <source url="https://publicdomainreview.org/">The Public Domain Review</source>
-    </item>
-    <item>
-      <title>EPUBCheck 5.4 validates EPUB 3.4 and catches malformed books</title>
-      <link>https://github.com/w3c/epubcheck/releases/tag/v5.4.0</link>
-      <description>The current production release of W3C’s EPUB validator checks both EPUB 2 and EPUB 3 files and adds support for the EPUB 3.4 candidate specification, including AVIF, JPEG XL, Opus and AAC. It is available as a command-line download or the Maven artifact org.w3c:epubcheck, making it useful for diagnosing books that Calibre cannot open.</description>
-      <pubDate>Tue, 15 Sep 2026 08:42:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-2026-09-15-epubcheck-5-4</guid>
-      <source url="https://github.com/w3c/epubcheck/">W3C EPUBCheck</source>
-    </item>
-    <item>
-      <title>Comics Kingdom begins restoring gaps in its Prince Valiant archive</title>
-      <link>https://www.dailycartoonist.com/index.php/2026/11/08/the-sunday-comics-supplemental-that-was-then-this-is-now/</link>
-      <description>The Daily Cartoonist reports that Comics Kingdom has started filling major holes in its Prince Valiant archive. Pages now run from the strip’s February 1937 debut through October 1942, resume for 1950–52, and then jump to 1995. The effort is incomplete, but it creates a growing online route into Hal Foster’s long-form newspaper epic.</description>
-      <pubDate>Sun, 08 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-2026-11-08-prince-valiant-archive</guid>
-      <source url="https://www.dailycartoonist.com/">The Daily Cartoonist</source>
     </item>
   </channel>
 </rss>

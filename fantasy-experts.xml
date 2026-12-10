@@ -5,9 +5,17 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>News about fantasy sports experts, analysts, shows and outlets.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 13:25:51 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 13:39:25 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/fantasy-experts.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>IG Group completes $1.3 billion Underdog acquisition</title>
+      <link>https://www.iggroup.com/investor-relations/press-releases/2026/underdog-acquisition-closing</link>
+      <description>IG Group confirmed that its acquisition of fantasy-sports and prediction-markets operator Underdog took effect December 9. This is the closing of the deal cleared by a Delaware court last week, not a new proposal; IG said it will issue more than 24 million shares to Underdog shareholders as part of the upfront consideration.</description>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">fantasy-experts-2026-12-09-ig-underdog-acquisition-closes</guid>
+      <source url="https://www.iggroup.com/">IG Group</source>
+    </item>
     <item>
       <title>Court clears IG Group’s $1.3 billion Underdog acquisition to proceed</title>
       <link>https://sbcnews.co.uk/sportsbook/2026/12/03/underdog-ig-group-clear/</link>

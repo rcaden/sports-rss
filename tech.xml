@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/tech.xml</link>
     <description>Articles about software, publishing and the open web.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 13:42:51 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 13:39:25 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/tech.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>W3C opens a new ActivityPub draft for decentralized social publishing</title>
+      <link>https://www.w3.org/news/2026/first-public-working-draft-activitypub/</link>
+      <description>The W3C Social Web Working Group published a First Public Working Draft of ActivityPub, covering both client-to-server publishing and federated server-to-server delivery. A fresh standards-track draft gives implementers a shared place to improve the protocol behind much of the independent social web.</description>
+      <source url="https://www.w3.org/">W3C</source>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://www.w3.org/news/2026/first-public-working-draft-activitypub/#first-public-working-draft</guid>
+    </item>
+    <item>
+      <title>Podcast podroll data shows which shows creators recommend</title>
+      <link>https://podnews.net/podcasts/recommendations</link>
+      <description>Podnews published a continuously updated view of recommendations embedded in open podcast RSS. The rankings turn podroll metadata into a useful discovery map, showing which shows are most often recommended and which feeds make the most recommendations—a concrete example of creator-controlled discovery built into syndication.</description>
+      <source url="https://podnews.net/">Podnews</source>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://podnews.net/podcasts/recommendations#2026-12-10</guid>
+    </item>
+    <item>
+      <title>Bridgy Fed expands cross-network sharing to events and short videos</title>
+      <link>https://blog.anew.social/bridging-short-form-video-and-events/</link>
+      <description>A New Social says Bridgy Fed now carries event invitations, RSVPs and short-form video between AT Protocol services and the fediverse. The expansion lets builders reach audiences across incompatible networks without forcing users onto one platform, extending the bridge beyond posts and long-form articles.</description>
+      <source url="https://anew.social/">A New Social</source>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://blog.anew.social/bridging-short-form-video-and-events/#2026-12-04</guid>
+    </item>
     <item>
       <title>Open letter argues that interoperability begins with files users control</title>
       <link>https://interoperable.md/</link>
@@ -103,30 +127,6 @@
       <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="false">tech-2026-12-02-sharks-digital-marquee-signs</guid>
       <source url="https://sanjosespotlight.com/">San José Spotlight</source>
-    </item>
-    <item>
-      <title>IndieWebCamp San Diego invites personal-web builders next weekend</title>
-      <link>https://artlung.com/blog/2026/12/04/2026-indieweb-camp-san-diego/</link>
-      <description>IndieWebCamp San Diego will meet December 12–13 for two days of personal publishing, HTML, CSS, POSSE, PESOS, toolmaking and site experiments. Admission is free, and the organizers plan remote participation for people who cannot reach the Rio Vista venue.</description>
-      <pubDate>Fri, 04 Dec 2026 18:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-2026-12-04-indiewebcamp-san-diego</guid>
-      <source url="https://artlung.com/">ArtLung</source>
-    </item>
-    <item>
-      <title>Reddit’s former RSS endpoints now return no posts</title>
-      <link>https://feeder.co/knowledge-base/rss-feed-creation/reddit-rss/</link>
-      <description>Feeder tested subreddit, user, comment and search feeds after Reddit ended RSS support in November and found every type inactive by November 21. Its workaround reads Reddit through a signed-in browser extension, underscoring what was lost when an open subscription interface disappeared.</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-2026-11-24-reddit-rss-shutdown-tested</guid>
-      <source url="https://feeder.co/">Feeder</source>
-    </item>
-    <item>
-      <title>Newsroom report finds fewer Times stories brought more readers</title>
-      <link>https://vps.inma.org/blogs/main/post.cfm/new-inma-report-identifies-8-trends-defining-newsroom-innovation-in-the-ai-era</link>
-      <description>An INMA report says The Times of London reduced story volume by 25% while pageviews increased. The case supports a “less content, more value” strategy built around distinctive reporting, stronger audience loyalty and editorial effort aimed at stories readers consider worth their time.</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-2026-12-03-inma-times-fewer-stories</guid>
-      <source url="https://www.inma.org/">International News Media Association</source>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>Three noteworthy sports stories.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 13:42:51 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 13:39:25 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/rss.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>NFL suspends Tyreek Hill through the playoffs</title>
+      <link>https://central.newschannelnebraska.com/story/370535182/ap-sports-summarybrief-at-1205-am-est-1</link>
+      <description>The NFL suspended free-agent receiver Tyreek Hill for the rest of the regular season and playoffs after a civil jury found him liable for domestic violence against his estranged wife. Hill, 32, has been unsigned since Miami released him in February and cannot participate in team activities until after the Super Bowl.</description>
+      <pubDate>Thu, 10 Dec 2026 05:05:00 GMT</pubDate>
+      <guid isPermaLink="true">https://central.newschannelnebraska.com/story/370535182/ap-sports-summarybrief-at-1205-am-est-1#tyreek-hill</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
+    <item>
+      <title>Malik Beasley pleads guilty in NBA gambling case</title>
+      <link>https://apnews.com/article/eb55ea542cbcea8a399a124a01b20834</link>
+      <description>Former NBA guard Malik Beasley pleaded guilty to conspiracy to commit wire fraud, admitting he manipulated his performance in games to benefit bettors and reduce gambling debts. Federal sentencing guidelines call for roughly two to two-and-a-half years, though the judge will decide the sentence.</description>
+      <pubDate>Wed, 09 Dec 2026 01:46:33 GMT</pubDate>
+      <guid isPermaLink="true">https://apnews.com/article/eb55ea542cbcea8a399a124a01b20834</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
+    <item>
+      <title>Real Madrid clinches Champions League round-of-16 place at Arsenal</title>
+      <link>https://www.uefa.com/uefachampionsleague/news/02ac-2244b9dcbe25-4147e55a5c4c-1000--champions-league-highlights-and-round-up-real-madrid-win/</link>
+      <description>Real Madrid became the first club to secure a place in the Champions League round of 16, winning 4-2 at Arsenal to remain perfect through six league-phase matches. Kylian Mbappé scored twice and earned UEFA’s player-of-the-match award; Porto’s 2-1 victory at Liverpool was the night’s other major result.</description>
+      <pubDate>Wed, 09 Dec 2026 23:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.uefa.com/uefachampionsleague/news/02ac-2244b9dcbe25-4147e55a5c4c-1000--champions-league-highlights-and-round-up-real-madrid-win/</guid>
+      <source url="https://www.uefa.com/">UEFA</source>
+    </item>
     <item>
       <title>MLB and players resume bargaining during the lockout</title>
       <link>https://www.local10.com/sports/2026/12/08/major-league-baseball-and-union-to-resume-labor-talks-on-thursday-for-first-time-since-lockout/</link>
@@ -103,30 +127,6 @@
       <pubDate>Sun, 06 Dec 2026 11:01:00 GMT</pubDate>
       <guid isPermaLink="false">sports-2026-12-06-nba-cup-semifinals-set</guid>
       <source url="https://www.nba.com/">NBA.com</source>
-    </item>
-    <item>
-      <title>Ohio State opts out of a bowl game after four-loss season</title>
-      <link>https://ohiostatebuckeyes.com/news/2026/12/4/football-ohio-states-victory-over-michigan-closes-2026-season</link>
-      <description>No. 20 Ohio State withdrew from bowl consideration, citing player health and unusually thin depth at several positions after accounting for surgeries, NFL draft evaluations and transfer-portal plans. The Buckeyes finished 8-4 after beating Michigan.</description>
-      <pubDate>Fri, 04 Dec 2026 20:04:00 GMT</pubDate>
-      <guid isPermaLink="false">sports-2026-12-04-ohio-state-no-bowl</guid>
-      <source url="https://ohiostatebuckeyes.com/">Ohio State Athletics</source>
-    </item>
-    <item>
-      <title>Independent medical panel will review Jalen Hurts’ blood-clot diagnosis</title>
-      <link>https://www.nfl.com/news/jalen-hurts-nfl-nflpa-launch-joint-independent-review-blood-clot-diagnosis</link>
-      <description>The NFL and NFLPA appointed three independent medical experts to examine the timeline of Jalen Hurts’ calf clot, his participation in football activities and any risks associated with travel. The panel’s findings and recommendations are intended to be shared publicly.</description>
-      <pubDate>Fri, 04 Dec 2026 17:17:00 GMT</pubDate>
-      <guid isPermaLink="false">sports-2026-12-04-jalen-hurts-medical-review</guid>
-      <source url="https://www.nfl.com/">NFL.com</source>
-    </item>
-    <item>
-      <title>Wembanyama scores 40 as Spurs reach NBA Cup semifinals</title>
-      <link>https://abcnews.com/Sports/wireStory/wembanyama-scores-40-lead-spurs-129-122-win-138685687</link>
-      <description>Victor Wembanyama scored 40 points and Dylan Harper added 31 as San Antonio beat Dallas 129-122 in an NBA Cup quarterfinal. De’Aaron Fox recorded a triple-double, and the Spurs advanced to face the Memphis-Portland winner.</description>
-      <pubDate>Sat, 05 Dec 2026 05:53:00 GMT</pubDate>
-      <guid isPermaLink="false">sports-2026-12-05-spurs-mavericks-nba-cup</guid>
-      <source url="https://abcnews.com/">ABC News</source>
     </item>
   </channel>
 </rss>

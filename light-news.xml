@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/light-news.xml</link>
     <description>Positive, lighthearted and unusual current news.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 13:42:51 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 13:39:25 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/light-news.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Chimpanzee’s painting hangs in Poland’s National Museum</title>
+      <link>https://apnews.com/article/bf73192fbe1456806a4d3b06bde5889c</link>
+      <description>“Butterfly in Flight,” painted by Lucy, a 23-year-old chimpanzee at the Warsaw Zoo, is part of the National Museum’s Bestiary exhibition. Lucy began painting after watching a caretaker draw. The show explores human relationships with animals and also includes a beaver-sculpted tree trunk and bird nests made with plastic.</description>
+      <pubDate>Wed, 09 Dec 2026 03:16:38 GMT</pubDate>
+      <guid isPermaLink="true">https://apnews.com/article/bf73192fbe1456806a4d3b06bde5889c</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
+    <item>
+      <title>Willy Wonka balloon village uses nearly one million balloons</title>
+      <link>https://kids.guinnessworldrecords.com/news/2026/12/check-out-willy-wonkas-chocolate-factory-made-with-almost-one-million-balloons</link>
+      <description>A balloon maker in Zapopan, Mexico, used 945,321 balloons to build a Willy Wonka-inspired chocolate factory, setting a Guinness record for the largest balloon village based on a fictional work. The installation filled a convention space with candy-colored buildings, characters and scenery assembled by a large team of balloon artists.</description>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://kids.guinnessworldrecords.com/news/2026/12/check-out-willy-wonkas-chocolate-factory-made-with-almost-one-million-balloons</guid>
+      <source url="https://www.guinnessworldrecords.com/">Guinness World Records</source>
+    </item>
+    <item>
+      <title>Leaping squirrel startles an owl and wins comedy wildlife prize</title>
+      <link>https://www.abc.net.au/news/2026-12-10/winners-comedy-wildlife-photo-awards-2026/107482818</link>
+      <description>Kevin Lohman’s photograph of a squirrel flying toward a wide-eyed young great horned owl won the 2026 Comedy Wildlife Photography Awards. The image, taken near Santa Cruz, California, leads a gallery that also includes a tree-colliding macaque, a flower-wearing sunbird and walruses posed like a band.</description>
+      <pubDate>Thu, 10 Dec 2026 07:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.abc.net.au/news/2026-12-10/winners-comedy-wildlife-photo-awards-2026/107482818</guid>
+      <source url="https://www.abc.net.au/">ABC News Australia</source>
+    </item>
     <item>
       <title>Rescuers pull nine European bison from a Polish swamp</title>
       <link>https://apnews.com/article/750ccd87549200cb75bd400a11969755</link>
@@ -103,30 +127,6 @@
       <pubDate>Fri, 04 Dec 2026 09:08:00 GMT</pubDate>
       <guid isPermaLink="false">light-2026-12-04-vietnam-train-rescue-old-friend</guid>
       <source url="https://www.abc.net.au/news/">ABC News Australia</source>
-    </item>
-    <item>
-      <title>Rare polar bear triplets arrive at a Danish wildlife park</title>
-      <link>https://www.dw.com/en/polar-bear-triplets-born-at-danish-wildlife-park/a-80144391</link>
-      <description>Polar bear Nuno gave birth to three cubs at Scandinavian Wildlife Park on November 28, a rare event captured by a den camera. The tiny cubs are nursing and squeaking; keepers say the early days remain critical, but the births are encouraging for Europe’s breeding program.</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">light-2026-12-04-denmark-polar-bear-triplets</guid>
-      <source url="https://www.dw.com/">Deutsche Welle</source>
-    </item>
-    <item>
-      <title>A runaway gingerbread man turns into a geography lesson</title>
-      <link>https://www.goodnewsnetwork.org/after-classrooms-gingerbread-man-escapes-dozens-of-letters-arrive-showing-where-hes-been-look/</link>
-      <description>After a Missouri kindergarten class found its paper gingerbread man “missing,” letters began arriving from places including Norway, Alaska, Hersheypark and several sports teams. Students plot each reported sighting on a map, turning Jerry’s escape into daily lessons about geography and kindness.</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">light-2026-12-04-gingerbread-man-letters</guid>
-      <source url="https://www.goodnewsnetwork.org/">Good News Network</source>
-    </item>
-    <item>
-      <title>Scientists identify a 10-foot “vampire camel” from old fossils</title>
-      <link>https://www.smithsonianmag.com/smart-news/researchers-discover-a-prehistoric-vampire-camel-species-in-an-old-museum-collection-180989970/</link>
-      <description>Fossils collected decades ago in Texas, Oklahoma and Nebraska revealed a newly named camel that stood about 10 feet tall and carried large curved canine teeth. Despite its fearsome nickname, Vampyrocamelus welshi was an herbivore; males probably used the teeth in contests and defense.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">light-2026-12-02-vampire-camel-fossils</guid>
-      <source url="https://www.smithsonianmag.com/">Smithsonian Magazine</source>
     </item>
   </channel>
 </rss>

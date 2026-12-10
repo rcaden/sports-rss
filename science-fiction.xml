@@ -5,9 +5,36 @@
     <link>https://rcaden.github.io/sports-rss/science-fiction.xml</link>
     <description>Science fiction and fantasy fandom news, publishing, conventions, and history.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 13:42:51 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 13:39:25 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/science-fiction.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Long-delayed F&amp;SF issue appears months after its cover date</title>
+      <link>https://sfcrowsnest.info/magazine-of-fantasy-science-fiction-july-august-2026-issue-must-read/</link>
+      <description>A December 10 report says the long-delayed July/August 2026 issue of The Magazine of Fantasy &amp; Science Fiction has finally appeared. The issue is only the second released since Must Read acquired the 77-year-old magazine, whose history includes Daniel Keyes’s “Flowers for Algernon” and early Dark Tower stories by Stephen King. The time peg is unusually concrete: Locus reviewer Rich Horton discussed the issue on December 8, while the magazine’s own cover date is months earlier. That gap matters to readers tracking the survival of professional short-fiction markets. The arrival is encouraging evidence that F&amp;SF remains active, but the sparse schedule—two issues in more than a year under the new ownership—still leaves its publication cadence uncertain.</description>
+      <category>Publishing</category>
+      <source url="https://sfcrowsnest.info/">SFcrowsnest</source>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">science-fiction-2026-12-10-fsf-july-august-issue-arrives</guid>
+    </item>
+    <item>
+      <title>eFanzines adds seven new fan publications to its online archive</title>
+      <link>https://efanzines.com/</link>
+      <description>On December 6, eFanzines added seven current fan publications: Marc Ortlieb’s Knot a Fanzine 7, Nic Farey’s This Here 106, Leigh Edmonds’s The Chatter Box 39, Christopher J. Garcia’s Claims Department 96, Garth Spencer’s The Obdurate Eye 69, Rich Lynch’s My Back Pages 35, and Octothorpe episode 174. The update landed two days before the archive’s December 8 founding anniversary; eFanzines began in 2000 and has now spent 26 years making fan writing and artwork freely accessible. The additions are not merely a weekly upload list. Together they document an active international fanzine culture, preserve work that often circulates outside commercial channels, and give researchers and fans durable access to contemporary fan history as it is being made.</description>
+      <category>Fandom</category>
+      <source url="https://efanzines.com/">eFanzines</source>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">science-fiction-2026-12-06-efanzines-seven-additions</guid>
+    </item>
+    <item>
+      <title>Matt Dinniman and Matt Haig lead the 2026 Goodreads genre winners</title>
+      <link>https://www.goodreads.com/choiceawards/readers-favorite-science-fiction-books-2026</link>
+      <description>Goodreads announced its 2026 Choice Awards winners on December 3, giving Matt Dinniman’s A Parade of Horribles the Science Fiction prize with 141,290 votes. The book is the eighth Dungeon Crawler Carl novel and Dinniman’s first Goodreads Choice Award. Matt Haig’s The Midnight Train won Fantasy, while Rebecca Yarros’s Threshing Day took Romantasy, Rachel Harrison’s Kiss Slay Replay won Horror, and Tahereh Mafi’s Release Me led Young Adult Fantasy and Science Fiction. The results remain timely on December 10 because they offer a large-scale snapshot of reader enthusiasm: Goodreads recorded more than nine million votes across 15 categories. For genre observers, Dinniman’s win also marks the continued movement of LitRPG from online and audio readership into mainstream publishing recognition.</description>
+      <category>Awards</category>
+      <source url="https://www.goodreads.com/">Goodreads</source>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">science-fiction-2026-12-03-goodreads-choice-genre-winners</guid>
+    </item>
     <item>
       <title>Organized science-fiction fandom reaches its 97th anniversary</title>
       <link>https://reactormag.com/happy-80th-annivesary-sf-fandom/</link>
@@ -115,33 +142,6 @@
       <guid isPermaLink="false">sf-2026-11-28-fanac-fanzine-archive-update</guid>
       <category>History</category>
       <source url="https://fanac.org/">FANAC Fan History Project</source>
-    </item>
-    <item>
-      <title>Speculative films dominate the 2027 Critics Choice nominations</title>
-      <link>https://www.criticschoice.com/nominations-announced-for-the-32nd-annual-critics-choice-awards-hosted-by-janelle-james/</link>
-      <description>The Critics Choice Association announced its 2027 nominees on December 4, 2026, with speculative films occupying much of the top tier. Christopher Nolan’s The Odyssey set an awards record with 19 nominations, while Dune: Part Three and La Bola Negra received 11 each and Project Hail Mary earned nine. The Odyssey, Dune: Part Three and Project Hail Mary all made the ten-film Best Picture field; genre nominees also appear throughout acting, craft and television categories. The combined film and television ceremony is scheduled for January 3, 2027, at Santa Monica’s Barker Hangar. For genre observers, the announcement is a useful early measure of how strongly science fiction, fantasy and mythic adaptation may figure in the wider 2026–27 awards season.</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">sf-2026-12-04-critics-choice-nominations</guid>
-      <category>Awards</category>
-      <source url="https://www.criticschoice.com/">Critics Choice Association</source>
-    </item>
-    <item>
-      <title>Fans Across the World archive nears completion with 127 issues</title>
-      <link>https://efanzines.com/FAWorld/index.html</link>
-      <description>On November 30, 2026, eFanzines reported that the online archive of Fans Across the World is now almost complete after many gaps were filled. Bridget Wilkinson published the newsletter from 1990 through 2005, with a final issue in 2007, to promote international fan contact and conventions with a global scope. The site now hosts 127 issues, arranged and formatted by Dave Langford. That restoration preserves a long-running record of cross-border fandom during the years when inexpensive email and the early web were changing how fans found one another, while printed newsletters still carried much of the connective work. The November 30 update also added current and archival fanzines, but the near-completion of this sustained international project is its strongest institutional-memory news.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">sf-2026-11-30-fans-across-world-archive</guid>
-      <category>Fandom</category>
-      <source url="https://efanzines.com/">eFanzines</source>
-    </item>
-    <item>
-      <title>Asimov’s previews the opening issue of its 50th-anniversary year</title>
-      <link>https://asimovs.com/next-issue-nov-dec-2026/</link>
-      <description>Asimov’s Science Fiction published its January/February 2027 preview on November 20, 2026, giving a timely peg for the magazine’s 50th-anniversary year as the issue goes on electronic sale December 8. The issue begins the celebration with a throwback logo and fiction by Andy Dudak, Ian Creasey, Sarina Dorie, Eric Del Carlo, Cirilo dos Santos Lemos, Sydney Sackett, Amy Power Jansen, Chris Beckett and J. I. Billingham. Features include Kelly Lagor on The Andromeda Strain and Robert Silverberg recalling stories written around cover art. Editor Emily Hockaday has also announced that spot illustrations will return for one year, alongside retrospective essays, a coedited anniversary anthology and an April 2027 reading in the New York area. The preview connects a near-term release date to a major magazine milestone.</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">sf-2026-11-20-asimovs-fiftieth-preview</guid>
-      <category>Publishing</category>
-      <source url="https://asimovs.com/">Asimov’s Science Fiction</source>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/personal.xml</link>
     <description>Noteworthy articles from across the web.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 13:42:51 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 13:39:25 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/personal.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Yesterday’s Papers returns with a revived Nemo magazine</title>
+      <link>https://john-adcock.blogspot.com/2026/12/</link>
+      <description>Rick Marschall is reviving Yesterday’s Papers, the comics-history site founded by the late John Adcock, as a web companion to a new full-color edition of Nemo the Classic Comics Library. The announcement promises renewed articles, rare art, research and digital extras while preserving the site’s deep archive.</description>
+      <pubDate>Wed, 09 Dec 2026 20:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://john-adcock.blogspot.com/2026/12/#return-of-yesterdays-papers</guid>
+      <source url="https://john-adcock.blogspot.com/">Yesterday’s Papers</source>
+    </item>
+    <item>
+      <title>A tiny cup survives Jacksonville’s Great Fire and reaches the city archive</title>
+      <link>https://jaxhistory.org/great-fire-relic-tells-story-of-resilience/</link>
+      <description>The Jacksonville History Center has acquired a small ceramic cup believed to have survived the Great Fire of 1901. An archive intern traced its story through family history and contemporary records. The modest object offers a tangible link to the disaster that destroyed more than 2,300 buildings and reshaped downtown Jacksonville.</description>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://jaxhistory.org/great-fire-relic-tells-story-of-resilience/</guid>
+      <source url="https://jaxhistory.org/">Jacksonville History Center</source>
+    </item>
+    <item>
+      <title>Jacksonville library opens three searchable newspaper archives</title>
+      <link>https://jaxpubliclibrary.org/blog/bring-local-history-life-search-historical-newspapers-online</link>
+      <description>Jacksonville Public Library patrons can search the Florida Times-Union from 1883 to today, the Jacksonville Journal from 1901 through 1988 and the Beaches Leader from 1963 onward. The databases expose full pages, photographs, advertisements and local reporting that are valuable for city history, genealogy and copyright research.</description>
+      <pubDate>Fri, 07 Aug 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://jaxpubliclibrary.org/blog/bring-local-history-life-search-historical-newspapers-online</guid>
+      <source url="https://jaxpubliclibrary.org/">Jacksonville Public Library</source>
+    </item>
     <item>
       <title>WordPress 7.2 ships with a new theme and practical editor improvements</title>
       <link>https://wordpress.org/news/2026/12/vince/</link>
@@ -103,30 +127,6 @@
       <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="false">personal-2026-12-01-wordpress-7-2-rc4</guid>
       <source url="https://wordpress.org/news/">WordPress News</source>
-    </item>
-    <item>
-      <title>Pro Football Reference extends NFL transactions back to 1984</title>
-      <link>https://www.sports-reference.com/blog/2026/12/</link>
-      <description>Pro Football Reference added transaction records for the 1984 NFL season, completing another step in its historical-data expansion. The year’s most notable move was Earl Campbell’s October trade from Houston to New Orleans. Researcher Pete Palmer supplied the data.</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-2026-12-04-pfr-nfl-transactions-1984</guid>
-      <source url="https://www.sports-reference.com/">Sports Reference</source>
-    </item>
-    <item>
-      <title>Audible sets a December 31 deadline for its new royalty model</title>
-      <link>https://selfpublishingadvice.org/audible-requires-new-royalty-model/</link>
-      <description>ACX rights holders must enroll titles in Audible’s new royalty model by December 31 or face removal from regular distribution. The terms pay 50% for exclusive titles and 30% for nonexclusive titles, based on each book’s share of Audible’s member-value pool.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-2026-12-01-audible-royalty-deadline</guid>
-      <source url="https://selfpublishingadvice.org/">Self-Publishing Advice Center</source>
-    </item>
-    <item>
-      <title>Amazon begins accepting identifiers that distinguish authors with similar names</title>
-      <link>https://selfpublishingadvice.org/amazon-begins-accepting-isnis/</link>
-      <description>Amazon now accepts International Standard Name Identifiers through selected publishing services and ONIX metadata. ISNIs can connect editions and pen names while separating contributors who share a name, improving author pages, attribution, rights management and discoverability.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-2026-11-26-amazon-isni-authors</guid>
-      <source url="https://selfpublishingadvice.org/">Self-Publishing Advice Center</source>
     </item>
   </channel>
 </rss>

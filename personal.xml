@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/personal.xml</link>
     <description>Noteworthy articles from across the web.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 13:39:25 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:06:17 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/personal.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Universal’s 1931 Dracula and Frankenstein enter the public domain in 2027</title>
+      <link>https://apnews.com/article/878e8b7627450a545c1626f94b900dc5</link>
+      <description>The Bela Lugosi Dracula and Boris Karloff Frankenstein films reach the end of their 95-year U.S. copyright terms on January 1. The AP explains why those visual incarnations matter separately from the older public-domain novels, and surveys other 1931 works joining them, including The Good Earth, The Waves, Sanctuary and the first Joy of Cooking.</description>
+      <source url="https://apnews.com/">Associated Press</source>
+      <pubDate>Thu, 10 Dec 2026 19:52:22 GMT</pubDate>
+      <guid isPermaLink="true">https://apnews.com/article/878e8b7627450a545c1626f94b900dc5</guid>
+    </item>
+    <item>
+      <title>SPSFC publishes the field of books entered in its sixth competition</title>
+      <link>https://spsfc.space/books-received-for-spsfc-6/</link>
+      <description>The Self-Published Science Fiction Competition has posted the books received for SPSFC 6 after submissions closed November 29. The list gives authors, titles and Kindle Unlimited availability, and notes that organizers contacted entrants whose EPUB files had problems. It is a useful early map of this year’s independent science-fiction field.</description>
+      <source url="https://spsfc.space/">Self-Published Science Fiction Competition</source>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://spsfc.space/books-received-for-spsfc-6/</guid>
+    </item>
+    <item>
+      <title>ServiceNow documents a built-in route from table queries to RSS</title>
+      <link>https://www.servicenow.com/docs/r/api-reference/web-services/c_RSSFeedGenerator.html</link>
+      <description>ServiceNow’s RSS feed generator can expose filtered table lists by appending an RSS parameter to familiar list URLs. The concise documentation shows how to carry encoded queries and reference-field lookups into a feed, making it a practical bridge between instance data, monitoring tools and ordinary feed readers without building a separate endpoint.</description>
+      <source url="https://www.servicenow.com/docs/">ServiceNow Documentation</source>
+      <pubDate>Thu, 12 Mar 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.servicenow.com/docs/r/api-reference/web-services/c_RSSFeedGenerator.html</guid>
+    </item>
     <item>
       <title>Yesterday’s Papers returns with a revived Nemo magazine</title>
       <link>https://john-adcock.blogspot.com/2026/12/</link>
@@ -103,30 +127,6 @@
       <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="false">personal-2026-11-25-classic-strip-reprint-roundup</guid>
       <source url="https://panelsandprose.com/">Panels &amp; Prose</source>
-    </item>
-    <item>
-      <title>Public Domain Day 2027 comes with monster-sized caveats</title>
-      <link>https://copyrightlately.com/public-domain-2027/</link>
-      <description>A practical guide to the 1931 works entering the U.S. public domain on Jan. 1, including Frankenstein, Dracula, Babar and Tintin in the Congo. It flags the version-specific traps: later monster designs, translations, revised color editions and other elements may remain protected.</description>
-      <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-2026-12-05-public-domain-2027-caveats</guid>
-      <source url="https://copyrightlately.com/">Copyright Lately</source>
-    </item>
-    <item>
-      <title>Jacksonville’s wartime growth explains its identity as a Navy town</title>
-      <link>https://jaxhistory.org/a-navy-town-past-and-present/</link>
-      <description>Ahead of the Dec. 7 Pearl Harbor anniversary, historian Alan Bliss traces how two world wars transformed Jacksonville through shipbuilding, migration, housing construction and military bases. The essay connects local development to the city’s long relationship with the armed forces.</description>
-      <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-2026-11-18-jacksonville-navy-town-history</guid>
-      <source url="https://jaxhistory.org/">Jacksonville History Center</source>
-    </item>
-    <item>
-      <title>WordPress 7.2 RC4 gives developers a final pre-release test target</title>
-      <link>https://wordpress.org/news/2026/12/wordpress-7-2-release-candidate-4/</link>
-      <description>The final release candidate fixes Rich Text undo behavior, iOS cursor positioning, media previews, translation updates and permissions for Notes and reactions. Plugin and theme developers can test RC4 before WordPress 7.2 ships on Dec. 8.</description>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-2026-12-01-wordpress-7-2-rc4</guid>
-      <source url="https://wordpress.org/news/">WordPress News</source>
     </item>
   </channel>
 </rss>

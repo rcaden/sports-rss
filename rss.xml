@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>Three noteworthy sports stories.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 13:39:25 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:06:17 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/rss.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Power Four conferences consider a luxury tax for player payrolls</title>
+      <link>https://apnews.com/article/fbb5410f124edcf978e29e886b277749</link>
+      <description>The AP reports that Power Four commissioners are discussing a tiered luxury-tax system for player spending after Congress stalled on a national college-sports overhaul. Four people familiar with the talks said penalties would begin above the existing $21.6 million revenue-sharing cap, though thresholds and enforcement remain unsettled.</description>
+      <source url="https://apnews.com/">Associated Press</source>
+      <pubDate>Fri, 11 Dec 2026 05:27:20 GMT</pubDate>
+      <guid isPermaLink="true">https://apnews.com/article/fbb5410f124edcf978e29e886b277749</guid>
+    </item>
+    <item>
+      <title>Michigan hires Wake Forest coach Jake Dickert during playoff run</title>
+      <link>https://www.reuters.com/sports/reports-michigan-finalizing-hire-wake-forest-coach-jake-dickert--flm-2026-12-10/</link>
+      <description>Jake Dickert agreed to a six-year deal to become Michigan’s fourth coach in five seasons after leading Wake Forest to its first ACC title since 2006 and a College Football Playoff bye. Dickert plans to coach the Demon Deacons in the playoff before departing, creating an extraordinary transition for both programs.</description>
+      <source url="https://www.reuters.com/">Reuters</source>
+      <pubDate>Thu, 10 Dec 2026 20:46:53 GMT</pubDate>
+      <guid isPermaLink="true">https://www.reuters.com/sports/reports-michigan-finalizing-hire-wake-forest-coach-jake-dickert--flm-2026-12-10/</guid>
+    </item>
+    <item>
+      <title>Celtics and Spurs meet for the NBA Cup at historic Hinkle Fieldhouse</title>
+      <link>https://www.nba.com/news/emirates-nba-cup-finalists-celtics-spurs-eye-another-trophy</link>
+      <description>Boston and San Antonio play Friday night for the NBA Cup championship at Butler University’s Hinkle Fieldhouse. Jayson Tatum leads the Celtics, while Victor Wembanyama and the Spurs return after losing last year’s final. The winner will become the tournament’s fourth different champion in four editions.</description>
+      <source url="https://www.nba.com/">NBA</source>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.nba.com/news/emirates-nba-cup-finalists-celtics-spurs-eye-another-trophy</guid>
+    </item>
     <item>
       <title>NFL suspends Tyreek Hill through the playoffs</title>
       <link>https://central.newschannelnebraska.com/story/370535182/ap-sports-summarybrief-at-1205-am-est-1</link>
@@ -103,30 +127,6 @@
       <pubDate>Sun, 06 Dec 2026 14:52:00 GMT</pubDate>
       <guid isPermaLink="false">sports-2026-12-06-verstappen-abu-dhabi-finale</guid>
       <source url="https://www.formula1.com/">Formula 1</source>
-    </item>
-    <item>
-      <title>Indiana, Georgia and Wake Forest secure conference titles and playoff bids</title>
-      <link>https://apnews.com/article/86b4e21dcd4ce4789098598a59b01f34</link>
-      <description>Indiana beat UCLA 31-21 for a second straight Big Ten crown, Georgia defeated Texas 34-17 for its third consecutive SEC title, and Wake Forest edged Miami 34-31 in the ACC. All three earned automatic College Football Playoff bids, joining Friday winner Utah.</description>
-      <pubDate>Sun, 06 Dec 2026 07:24:35 GMT</pubDate>
-      <guid isPermaLink="false">sports-2026-12-06-conference-champions-playoff-bids</guid>
-      <source url="https://apnews.com/">Associated Press</source>
-    </item>
-    <item>
-      <title>Chelsea beats 10-man Liverpool 3-0 at Stamford Bridge</title>
-      <link>https://www.liverpoolfc.com/matches/mens-team/chelsea-v-liverpool-english-premier-league-20261205</link>
-      <description>Goals from Moises Caicedo, Emmanuel Emegha and Estevao gave Chelsea a convincing Premier League victory. Bradley Barcola was sent off after two bookings, and Liverpool’s five-game unbeaten run in all competitions ended.</description>
-      <pubDate>Sat, 05 Dec 2026 15:20:00 GMT</pubDate>
-      <guid isPermaLink="false">sports-2026-12-05-chelsea-liverpool-3-0</guid>
-      <source url="https://www.liverpoolfc.com/">Liverpool FC</source>
-    </item>
-    <item>
-      <title>Celtics and Grizzlies complete the NBA Cup semifinal field</title>
-      <link>https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates</link>
-      <description>Jayson Tatum scored 27 as Boston beat Detroit 117-103, while Cam Spencer had 24 in Memphis’ 102-88 win over Portland. The Celtics will face Atlanta and the Grizzlies will host San Antonio in Tuesday’s NBA Cup semifinals.</description>
-      <pubDate>Sun, 06 Dec 2026 11:01:00 GMT</pubDate>
-      <guid isPermaLink="false">sports-2026-12-06-nba-cup-semifinals-set</guid>
-      <source url="https://www.nba.com/">NBA.com</source>
     </item>
   </channel>
 </rss>

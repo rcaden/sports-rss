@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/light-news.xml</link>
     <description>Positive, lighthearted and unusual current news.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 13:39:25 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:06:17 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/light-news.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Lost John le Carré novella surfaces after nearly six decades</title>
+      <link>https://apnews.com/article/779307d230c53783ab3c7f8b0fc26b39</link>
+      <description>Oxford researcher Joseph Oldham found a complete, previously unknown 1968 novella in a box of John le Carré’s papers. “The End of the Line” features George Smiley and will be published October 19, 2027, the author’s 96th birthday. The estate and le Carré’s longtime agent said they had not known the manuscript existed.</description>
+      <source url="https://apnews.com/">Associated Press</source>
+      <pubDate>Thu, 10 Dec 2026 16:55:32 GMT</pubDate>
+      <guid isPermaLink="true">https://apnews.com/article/779307d230c53783ab3c7f8b0fc26b39</guid>
+    </item>
+    <item>
+      <title>Fried bologna sandwich will lead a Tennessee holiday parade</title>
+      <link>https://apnews.com/article/a2a112981b530b0fdd1c1931b1216bf4</link>
+      <description>Leiper’s Fork named its locally famous fried bologna sandwich grand marshal of Saturday’s Christmas parade. The Tennessee town leaned into the joke after Matthew McConaughey praised the sandwich; one restaurant says sales tripled. Organizers are keeping the sandwich’s parade appearance a surprise.</description>
+      <source url="https://apnews.com/">Associated Press</source>
+      <pubDate>Thu, 10 Dec 2026 01:03:20 GMT</pubDate>
+      <guid isPermaLink="true">https://apnews.com/article/a2a112981b530b0fdd1c1931b1216bf4</guid>
+    </item>
+    <item>
+      <title>Betis fans rain stuffed animals onto the field for charity</title>
+      <link>https://sports.yahoo.com/soccer/articles/raining-stuffed-animals-champions-league-225908731.html</link>
+      <description>Real Betis supporters threw hundreds, perhaps thousands, of plush toys onto the field at halftime of a Champions League match in Seville. The annual “Lluvia de Peluches,” or “Rain of the stuffed animals,” began in 2018; the toys are collected and distributed to children through charity.</description>
+      <source url="https://apnews.com/">Associated Press</source>
+      <pubDate>Wed, 09 Dec 2026 22:59:00 GMT</pubDate>
+      <guid isPermaLink="true">https://sports.yahoo.com/soccer/articles/raining-stuffed-animals-champions-league-225908731.html</guid>
+    </item>
     <item>
       <title>Chimpanzee’s painting hangs in Poland’s National Museum</title>
       <link>https://apnews.com/article/bf73192fbe1456806a4d3b06bde5889c</link>
@@ -102,30 +126,6 @@
       <description>Leo McAuliffe, 19, lost his jet ski key off Australia’s Rottnest Island and drifted for eight hours as boats, a helicopter and a plane searched. He saved his last flare until a rescue vessel came close enough to see it, then returned safely with a sharper respect for emergency preparation.</description>
       <pubDate>Sun, 06 Dec 2026 15:33:00 GMT</pubDate>
       <guid isPermaLink="false">light-2026-12-06-rottnest-teen-rescue-flare</guid>
-      <source url="https://www.abc.net.au/news/">ABC News Australia</source>
-    </item>
-    <item>
-      <title>World’s largest wildlife crossing opens above a California freeway</title>
-      <link>https://www.gov.ca.gov/2026/12/03/california-opens-worlds-largest-wildlife-crossing-delivering-on-governor-newsoms-promise-to-build-more-faster/</link>
-      <description>The Wallis Annenberg Wildlife Crossing now spans 10 lanes of Highway 101 near Los Angeles, reconnecting habitat divided by the freeway. The planted bridge gives mountain lions, bobcats, coyotes, deer and other animals a safer route through the Santa Monica Mountains.</description>
-      <pubDate>Thu, 03 Dec 2026 17:00:00 GMT</pubDate>
-      <guid isPermaLink="false">light-2026-12-03-annenberg-wildlife-crossing-opens</guid>
-      <source url="https://www.gov.ca.gov/">Governor of California</source>
-    </item>
-    <item>
-      <title>China collects its first asteroid sample</title>
-      <link>https://www.cnsa.gov.cn/english/n6465652/n6465653/c10820726/content.html</link>
-      <description>China’s Tianwen-2 probe touched asteroid 2016 HO3 on Dec. 5 and successfully gathered material with a brush-and-gas device before lifting off. The feat makes China the third nation, after Japan and the United States, to retrieve samples from an asteroid.</description>
-      <pubDate>Sat, 05 Dec 2026 08:00:00 GMT</pubDate>
-      <guid isPermaLink="false">light-2026-12-05-tianwen-2-asteroid-sample</guid>
-      <source url="https://www.cnsa.gov.cn/">China National Space Administration</source>
-    </item>
-    <item>
-      <title>Farmer saves motorcyclist from train, then recognizes an old friend</title>
-      <link>https://www.abc.net.au/news/2026-12-04/vietnam-motorcyclist-rescued-from-railway-tracks-one-second/107464266</link>
-      <description>Vietnamese farmer Than Nhon dragged an unconscious motorcyclist off railway tracks about one second before a passenger train swept past. Only after the rescue did he realize the injured man was a longtime friend; the rider is recovering from head and ankle injuries.</description>
-      <pubDate>Fri, 04 Dec 2026 09:08:00 GMT</pubDate>
-      <guid isPermaLink="false">light-2026-12-04-vietnam-train-rescue-old-friend</guid>
       <source url="https://www.abc.net.au/news/">ABC News Australia</source>
     </item>
   </channel>

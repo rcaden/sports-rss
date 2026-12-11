@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/tech.xml</link>
     <description>Articles about software, publishing and the open web.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 13:39:25 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:06:17 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/tech.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>AT Protocol outlines an ecosystem-wide cryptography migration</title>
+      <link>https://atproto.com/blog/post-quantum-atproto</link>
+      <description>AT Protocol says there is no known attack on the network today, but it is accelerating a planned shift away from elliptic-curve signatures and key exchange. The proposed path adds ML-DSA and ML-KEM before phasing out older algorithms, with standards work and coordination across independent services expected to take months.</description>
+      <source url="https://atproto.com/">AT Protocol</source>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://atproto.com/blog/post-quantum-atproto</guid>
+    </item>
+    <item>
+      <title>Spotify cuts about 400 jobs and plans 250 more reductions</title>
+      <link>https://podnews.net/update/spotify-job-cuts-26</link>
+      <description>Podnews reports that Spotify is cutting roughly 5% of its workforce, including roles in advertising, and plans another 250 reductions in some countries next year. The company will shrink its office footprint, close its Netherlands office and reduce home working—another major retrenchment at podcasting’s largest platform.</description>
+      <source url="https://podnews.net/">Podnews</source>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://podnews.net/update/spotify-job-cuts-26</guid>
+    </item>
+    <item>
+      <title>Independent newsrooms may need shared infrastructure to stay independent</title>
+      <link>https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/</link>
+      <description>Former PRX chief Kerri Hoffman argues that editorial independence need not require every small newsroom to maintain its own technology, administration and fundraising machinery. She points to shared-service groups and public-media partnerships as ways to reduce overhead while preserving distinct reporting missions and local brands.</description>
+      <source url="https://www.niemanlab.org/">Nieman Journalism Lab</source>
+      <pubDate>Thu, 10 Dec 2026 17:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/</guid>
+    </item>
     <item>
       <title>W3C opens a new ActivityPub draft for decentralized social publishing</title>
       <link>https://www.w3.org/news/2026/first-public-working-draft-activitypub/</link>
@@ -103,30 +127,6 @@
       <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://open-web-advocacy.org/blog/1000-days-past-dma-deadline/</guid>
       <source url="https://open-web-advocacy.org/">Open Web Advocacy</source>
-    </item>
-    <item>
-      <title>WordPress 7.2 reaches a fifth release candidate</title>
-      <link>https://make.wordpress.org/core/2026/12/04/wordpress-7-2-release-candidate-5/</link>
-      <description>WordPress 7.2 RC5 contains 25 fixes since RC4, including editor changes and 21 core updates. Developers can test it with the beta plugin, a direct download, WP-CLI or WordPress Playground before the planned Dec. 8 final release.</description>
-      <pubDate>Fri, 04 Dec 2026 15:51:23 GMT</pubDate>
-      <guid isPermaLink="false">tech-2026-12-04-wordpress-7-2-rc5</guid>
-      <source url="https://make.wordpress.org/core/">Make WordPress Core</source>
-    </item>
-    <item>
-      <title>Journalists are urged to keep pressing Elon Musk on foreign-aid cuts</title>
-      <link>https://www.cjr.org/laurels-and-darts/the-questions-we-need-to-ask-elon-musk-again-and-again.php</link>
-      <description>Bill Grueskin argues that interviews with Elon Musk too often move past the human consequences of dismantling USAID. He says reporters should keep asking about disease, famine and deaths tied to aid cuts, even when earlier answers produced denials or evasions.</description>
-      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-2026-12-04-journalists-musk-usaid-questions</guid>
-      <source url="https://www.cjr.org/">Columbia Journalism Review</source>
-    </item>
-    <item>
-      <title>Sharks’ giant digital marquees revive San Jose’s sign fight</title>
-      <link>https://sanjosespotlight.com/sharks-marquee-proposal-reignites-san-jose-sign-battles/</link>
-      <description>Sharks Sports and Entertainment proposes two 135-foot digital signs near SAP Center, designed with hockey-stick angles and a shark-fin silhouette. Supporters see civic landmarks and event promotion; critics warn of commercialization, light pollution and a precedent for more giant signs.</description>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-2026-12-02-sharks-digital-marquee-signs</guid>
-      <source url="https://sanjosespotlight.com/">San José Spotlight</source>
     </item>
   </channel>
 </rss>

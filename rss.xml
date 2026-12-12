@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>Three noteworthy sports stories.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 13:06:17 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 13:21:54 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/rss.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Anthony Joshua outpoints Tyson Fury to reclaim heavyweight title</title>
+      <link>https://www.reuters.com/sports/joshua-outpoints-fury-heavyweight-battle-britain-2026-12-12/</link>
+      <description>Anthony Joshua beat Tyson Fury by majority decision in Cardiff to win the vacant WBA “super” heavyweight belt and become a three-time world champion. Two judges scored the long-awaited all-British bout 116-112 for Joshua; the third had it 114-114. The 12-round fight drew boos for frequent clinching, but Joshua controlled it with cleaner, more precise work.</description>
+      <source url="https://www.reuters.com/">Reuters</source>
+      <pubDate>Sat, 12 Dec 2026 02:59:59 GMT</pubDate>
+      <guid isPermaLink="false">sports-2026-12-12-joshua-fury-heavyweight-title</guid>
+    </item>
+    <item>
+      <title>Celtics finish NBA Cup run by beating Spurs 94-84</title>
+      <link>https://www.nba.com/game/0062600001</link>
+      <description>One day after reaching the final at Hinkle Fieldhouse, Boston completed the job with a 94-84 victory over San Antonio for the NBA Cup. Paul George scored 22, Derrick White added 19 and the Celtics held the Spurs to 84 points. Victor Wembanyama had 30 points and 14 rebounds, but Boston answered every late San Antonio run.</description>
+      <source url="https://www.nba.com/">NBA</source>
+      <pubDate>Sat, 12 Dec 2026 04:22:00 GMT</pubDate>
+      <guid isPermaLink="false">sports-2026-12-11-celtics-win-nba-cup</guid>
+    </item>
+    <item>
+      <title>Netflix wins U.S. rights to the 2030 and 2034 men’s World Cups</title>
+      <link>https://apnews.com/article/a6b8a97a87f50a16f09a32ae26b90735</link>
+      <description>Netflix won U.S. English- and Spanish-language rights to the 2030 and 2034 men’s World Cups, three people familiar with the negotiations told The Associated Press. The New York Post first reported the deal. AP said the winning bid was valued at $3.75 billion to $4 billion, shifting soccer’s biggest event from Fox to a subscription streaming service.</description>
+      <source url="https://apnews.com/">Associated Press</source>
+      <pubDate>Fri, 11 Dec 2026 17:18:01 GMT</pubDate>
+      <guid isPermaLink="false">sports-2026-12-11-netflix-world-cup-rights</guid>
+    </item>
     <item>
       <title>Power Four conferences consider a luxury tax for player payrolls</title>
       <link>https://apnews.com/article/fbb5410f124edcf978e29e886b277749</link>
@@ -103,30 +127,6 @@
       <pubDate>Tue, 08 Dec 2026 09:48:00 GMT</pubDate>
       <guid isPermaLink="true">https://www.nba.com/news/stephen-curry-available-to-play-for-warriors-after-9-game-absence</guid>
       <source url="https://www.nba.com/">NBA.com</source>
-    </item>
-    <item>
-      <title>Georgia, Utah, Notre Dame and Wake Forest earn playoff byes</title>
-      <link>https://collegefootballplayoff.com/news/2026/12/6/rankings</link>
-      <description>The final College Football Playoff bracket gives first-round byes to Georgia, Utah, Notre Dame and Wake Forest. Texas, Tennessee, Miami and BYU will host opening games, while Indiana, Texas Tech, Iowa and Boise State complete the 12-team field.</description>
-      <pubDate>Sun, 06 Dec 2026 18:08:00 GMT</pubDate>
-      <guid isPermaLink="false">sports-2026-12-06-cfp-final-bracket</guid>
-      <source url="https://collegefootballplayoff.com/">College Football Playoff</source>
-    </item>
-    <item>
-      <title>Patriots stop Josh Allen at the goal line to upset Bills</title>
-      <link>https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games</link>
-      <description>Tommy DeVito threw two touchdown passes and New England stopped Josh Allen on fourth-and-goal with under two minutes left to preserve a 26-24 victory. Buffalo fell to 10-2, while the 7-5 Patriots moved into the AFC’s final wild-card position.</description>
-      <pubDate>Sun, 06 Dec 2026 21:43:00 GMT</pubDate>
-      <guid isPermaLink="false">sports-2026-12-06-patriots-bills-goal-line-stop</guid>
-      <source url="https://www.nfl.com/">NFL.com</source>
-    </item>
-    <item>
-      <title>Verstappen wins Abu Dhabi finale with penultimate-lap pass</title>
-      <link>https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW.4tjWMYdxUNZVi4Rh1DttkW</link>
-      <description>Max Verstappen overtook Oscar Piastri on the penultimate lap to win the season-ending Abu Dhabi Grand Prix. Kimi Antonelli finished third after already securing the championship, becoming Formula 1’s youngest world champion and its first Italian champion since 1953.</description>
-      <pubDate>Sun, 06 Dec 2026 14:52:00 GMT</pubDate>
-      <guid isPermaLink="false">sports-2026-12-06-verstappen-abu-dhabi-finale</guid>
-      <source url="https://www.formula1.com/">Formula 1</source>
     </item>
   </channel>
 </rss>

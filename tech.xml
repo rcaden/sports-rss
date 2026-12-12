@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/tech.xml</link>
     <description>Articles about software, publishing and the open web.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 13:06:17 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 13:21:54 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/tech.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Open-file interoperability letter draws dozens of tool makers</title>
+      <link>https://interoperable.md/</link>
+      <description>A competing “Interoperable Context” letter argues that real portability begins with user-controlled files, not permissioned access to vendor data. It names plain text, Markdown, JSON, CSV and SQLite as formats multiple tools can read and write without a committee’s approval. The public signers list quickly grew to dozens of products, turning “file over app” into a concrete ecosystem test.</description>
+      <source url="https://interoperable.md/">Interoperable Context</source>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tech-2026-12-08-interoperable-context-open-files</guid>
+    </item>
+    <item>
+      <title>Video platforms are thinning podcasting’s open RSS layer</title>
+      <link>https://thetube.news/platforms/podcasting-week-video-gains-ground-open-rss-feed-looks-thinner</link>
+      <description>The Tube connects three developments: Instagram launched a native video podcast, Spotify promoted video engagement while cutting staff, and research found many top shows lack public RSS feeds. The pattern matters because a show without an open feed cannot move freely among podcast apps. Podcasting is gaining video reach while surrendering some of the distribution independence that made it distinctive.</description>
+      <source url="https://thetube.news/">The Tube</source>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tech-2026-12-10-video-podcasts-open-rss-thins</guid>
+    </item>
+    <item>
+      <title>European broadcasters join a media-freedom pledge</title>
+      <link>https://www.ebu.ch/news/2026/12/ebu-signs-the-leipzig-appeal-for-media-freedom-and-independence</link>
+      <description>The European Broadcasting Union joined the Leipzig Appeal for the Freedom and Independence of the Media, bringing its coalition above 100 organizations. Signers pledge to defend open access to information, reject political and economic interference, promote transparency and media literacy, and speak publicly against attacks on independent journalism.</description>
+      <source url="https://www.ebu.ch/">European Broadcasting Union</source>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tech-2026-12-07-ebu-leipzig-media-freedom</guid>
+    </item>
     <item>
       <title>AT Protocol outlines an ecosystem-wide cryptography migration</title>
       <link>https://atproto.com/blog/post-quantum-atproto</link>
@@ -103,30 +127,6 @@
       <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="false">tech-2026-11-24-w3c-user-agent-duties</guid>
       <source url="https://www.w3.org/blog/">W3C Blog</source>
-    </item>
-    <item>
-      <title>Akouva launches an ad-free podcast subscription that pays creators by listens</title>
-      <link>https://podnews.net/press-release/akouva</link>
-      <description>Poderation launched Akouva, a $5.99-a-month podcast service offering ad-free feeds while paying participating shows $35 per thousand plays. Podcasters can list an ad-free version of any show, giving independent producers a shared subscription alternative to advertising or platform-exclusive deals.</description>
-      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://podnews.net/press-release/akouva</guid>
-      <source url="https://podnews.net/">Podnews</source>
-    </item>
-    <item>
-      <title>Mastodon 5.0 redesigns the interface and strengthens independent servers</title>
-      <link>https://blog.joinmastodon.org/2026/12/mastodon-5.0/</link>
-      <description>Mastodon 5.0 refreshes the composer, navigation, custom feeds and moderation tools while putting each independent server’s identity ahead of the software brand. The release also adds server-health checks, relay controls and an efficiency fix for mass account deletions—practical improvements for the decentralized social web.</description>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.joinmastodon.org/2026/12/mastodon-5.0/</guid>
-      <source url="https://blog.joinmastodon.org/">Mastodon Blog</source>
-    </item>
-    <item>
-      <title>Open Web Advocacy marks 1,000 days without real iOS browser-engine choice</title>
-      <link>https://open-web-advocacy.org/blog/1000-days-past-the-dma-deadline-why-are-we-still-waiting-for-browser-competition/</link>
-      <description>Open Web Advocacy says that 1,000 days after the EU Digital Markets Act compliance deadline, rival browser makers still cannot move existing iOS users from Apple’s WebKit to their own engines. The group argues that technical and contractual barriers continue to weaken browser competition and the web as an app platform.</description>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://open-web-advocacy.org/blog/1000-days-past-dma-deadline/</guid>
-      <source url="https://open-web-advocacy.org/">Open Web Advocacy</source>
     </item>
   </channel>
 </rss>

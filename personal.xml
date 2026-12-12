@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/personal.xml</link>
     <description>Noteworthy articles from across the web.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 13:06:17 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 13:21:54 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/personal.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>OpenSource.net says it republished only selected Opensource.com material</title>
+      <link>https://opensource.net/welcome-to-opensource-net/</link>
+      <description>The Open Source Initiative’s launch post clarifies the relationship between the two sites: Red Hat supported OpenSource.net and helped it republish selected Opensource.com articles, not the entire archive. It also says Opensource.com produced about 10,000 articles over 12 years. That makes this a useful primary-source benchmark for judging how much remains available only on the old domain.</description>
+      <source url="https://opensource.net/">OpenSource.net</source>
+      <pubDate>Thu, 14 Sep 2023 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-2026-12-12-opensource-net-selected-archive</guid>
+    </item>
+    <item>
+      <title>St. Augustine’s colonial donkey becomes a children’s book hero</title>
+      <link>https://jaxtoday.org/2026/12/10/st-augustine-archaeology-childrens-book/</link>
+      <description>“Diego the Donkey” turns an archaeological find on Anastasia Island into a chapter book for ages 8–12. City archaeologist Katherine Sims and educator Mike Thomin based the story on a carefully buried 17th-century donkey believed to have hauled material for the Castillo de San Marcos. The history and archaeology are factual, though the hero’s-journey narrative takes creative liberties.</description>
+      <source url="https://jaxtoday.org/">Jacksonville Today</source>
+      <pubDate>Thu, 10 Dec 2026 16:11:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-2026-12-10-st-augustine-diego-donkey-book</guid>
+    </item>
+    <item>
+      <title>A practical field guide finds hidden RSS feeds</title>
+      <link>https://www.readrabbit.org/blog/find-rss-feed</link>
+      <description>ReadRabbit tests a sensible five-step process for finding a site’s feed: paste the homepage into a reader, try common platform paths, look for a visible link, inspect page source for RSS or Atom autodiscovery and search the web. Its December 9 table verifies current feed paths for WordPress, Blogger, Substack, Medium, Ghost, Tumblr, YouTube, Mastodon, Bluesky and GitHub releases.</description>
+      <source url="https://www.readrabbit.org/">ReadRabbit</source>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-2026-12-09-find-hidden-rss-feeds</guid>
+    </item>
     <item>
       <title>Universal’s 1931 Dracula and Frankenstein enter the public domain in 2027</title>
       <link>https://apnews.com/article/878e8b7627450a545c1626f94b900dc5</link>
@@ -103,30 +127,6 @@
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="false">personal-2026-12-06-efanzines-current-issues</guid>
       <source url="https://efanzines.com/">eFanzines.com</source>
-    </item>
-    <item>
-      <title>UNT draws Buffalo for a nearby Frisco bowl game</title>
-      <link>https://meangreensports.com/news/2026/12/6/unt-to-play-buffalo-in-frisco-football-classic</link>
-      <description>North Texas will face Buffalo in the Frisco Football Classic at 8 p.m. Central on Dec. 15. UNT is making a fourth straight bowl appearance after Neal Brown set a school record with eight wins by a first-year coach; Buffalo arrives 9-4 behind MAC offensive player of the year Messiah Burch.</description>
-      <pubDate>Sun, 06 Dec 2026 19:52:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-2026-12-06-unt-buffalo-frisco-bowl</guid>
-      <source url="https://meangreensports.com/">North Texas Athletics</source>
-    </item>
-    <item>
-      <title>Java support calendar compares the dates that actually matter</title>
-      <link>https://foojay.io/today/java-version-support-calendar-end-of-life-dates/</link>
-      <description>A practical table compares support for Java 8, 11, 17, 21 and 25 across Temurin, Corretto, Microsoft, Red Hat, Azul and Oracle. It also supplies commands to identify the JDK vendor in servers and containers, plus framework deadlines and OpenRewrite upgrade paths.</description>
-      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-2026-12-07-java-support-calendar</guid>
-      <source url="https://foojay.io/">Foojay.io</source>
-    </item>
-    <item>
-      <title>Small publishers are reviving overlooked newspaper adventure strips</title>
-      <link>https://panelsandprose.com/2026/11/25/reprint-roundup-redux-even-more-classic-comic-strip-finds/</link>
-      <description>A reprint roundup surveys restored editions of Connie, Ella Cinders, Jane Arden, Scorchy Smith and other strips, including work by Chester Gould assistant Ray Gotto. The projects show how print-on-demand and small specialty publishers are recovering newspaper comics that major reprint programs bypassed.</description>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-2026-11-25-classic-strip-reprint-roundup</guid>
-      <source url="https://panelsandprose.com/">Panels &amp; Prose</source>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/personal.xml</link>
     <description>Noteworthy articles from across the web.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 13:21:54 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 13:23:42 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/personal.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>The Captain Marvel case turned on forgotten copyright notices</title>
+      <link>https://law.justia.com/cases/federal/appellate-courts/F2/191/594/91314/</link>
+      <description>The 1951 appeals opinion in National Comics v. Fawcett is unusually revealing copyright archaeology. It explains how newspaper syndication without proper notices could forfeit protection for individual Superman strips, while rejecting Fawcett’s broader claim that those lapses destroyed the character’s copyrights altogether.</description>
+      <source url="https://law.justia.com/">Justia</source>
+      <pubDate>Thu, 30 Aug 1951 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-1951-08-30-national-comics-fawcett-copyright-opinion</guid>
+    </item>
+    <item>
+      <title>How science-fiction APAs made private print communities</title>
+      <link>https://journals.sagepub.com/doi/full/10.1177/27538702231151625</link>
+      <description>Will Straw’s open-access history draws on his own 1970s participation and the UC Riverside fanzine collection to explain how amateur press associations bundled members’ publications. It is especially good on club APAs such as Apa-F, Apa-L and Minneapa, which joined mimeographed conversation to local fan-club life.</description>
+      <source url="https://journals.sagepub.com/">DIY, Alternative Cultures &amp; Society</source>
+      <pubDate>Tue, 31 Jan 2023 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-2023-01-31-science-fiction-amateur-press-associations</guid>
+    </item>
+    <item>
+      <title>St. Augustine archaeology database opens field records and maps</title>
+      <link>https://www.floridamuseum.ufl.edu/science/archaeologists-upload-the-history-of-north-americas-oldest-colonial-city/</link>
+      <description>The Florida Museum’s iDigStAug project puts thousands of artifacts from three colonial household sites online with photographs, reports, handwritten field notes and high-resolution maps. Searches can isolate beads, Spanish pottery, Native American ceramics and other evidence of everyday life in the city’s multicultural colonial households.</description>
+      <source url="https://www.floridamuseum.ufl.edu/">Florida Museum of Natural History</source>
+      <pubDate>Mon, 09 Mar 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-2026-03-09-idigstaug-archaeology-database</guid>
+    </item>
     <item>
       <title>OpenSource.net says it republished only selected Opensource.com material</title>
       <link>https://opensource.net/welcome-to-opensource-net/</link>
@@ -103,30 +127,6 @@
       <pubDate>Mon, 07 Dec 2026 17:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes</guid>
       <source url="https://www.aboutamazon.com/">Amazon</source>
-    </item>
-    <item>
-      <title>Copyright Office puts 21.7 million historical record pages online</title>
-      <link>https://blogs.loc.gov/copyright/2026/12/over-25000-copyright-historical-record-books-are-now-available-online/</link>
-      <description>The U.S. Copyright Office has finished digitizing 25,238 bound record books from 1870 through 1977. The searchable collection covers applications, assignments, notices of use and other records, opening 21.7 million pages of copyright evidence to researchers outside Washington.</description>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-2026-12-02-copyright-record-books-online</guid>
-      <source url="https://blogs.loc.gov/copyright/">Copyright Matters</source>
-    </item>
-    <item>
-      <title>JDK 28 feature set freezes with value classes and a simple JSON API</title>
-      <link>https://inside.java/newscast/118/</link>
-      <description>With JDK 28 in ramp-down, Nicolai Parlog surveys the release’s settled features: final PEM and structured-concurrency APIs, faster ZGC startup, ahead-of-time compilation, previews of value classes and strict field initialization, plus incubating JSON and vector APIs.</description>
-      <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-2026-12-05-jdk-28-feature-freeze</guid>
-      <source url="https://inside.java/">Inside Java</source>
-    </item>
-    <item>
-      <title>eFanzines adds a fresh shelf of current fan publications</title>
-      <link>https://efanzines.com/</link>
-      <description>The Dec. 6 update adds seven new fanzine issues, including Claims Department 96, My Back Pages 35 and The Obdurate Eye 69. A Nov. 30 archive expansion also brings Bridget Wilkinson’s international-contact newsletter Fans Across the World close to complete at 127 issues.</description>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-2026-12-06-efanzines-current-issues</guid>
-      <source url="https://efanzines.com/">eFanzines.com</source>
     </item>
   </channel>
 </rss>

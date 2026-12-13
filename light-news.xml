@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/light-news.xml</link>
     <description>Positive, lighthearted and unusual current news.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 13:21:54 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 13:23:42 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/light-news.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Belgian cat museum gives shelter cats a grand second home</title>
+      <link>https://abcnews.com/amp/International/wireStory/belgian-museum-celebrates-cats-past-present-purr-fect-138882782</link>
+      <description>Catland, a new museum near Brussels, traces feline history with a cat mummy, a ceiling inspired by the Sistine Chapel and cat-shaped audio guides. Its 34 resident cats come from partner shelters and roam a large indoor-outdoor sanctuary. Founder Kevy Van Belle created the museum in memory of his cat Happy.</description>
+      <source url="https://abcnews.com/">ABC News</source>
+      <pubDate>Sat, 12 Dec 2026 13:34:00 GMT</pubDate>
+      <guid isPermaLink="false">light-news-2026-12-12-belgium-catland-museum</guid>
+    </item>
+    <item>
+      <title>Escaped tiger is safely recaptured after an eight-day search</title>
+      <link>https://www.reuters.com/business/environment/tiger-that-escaped-indian-zoo-safely-recaptured-forest-minister-says-2026-12-13/</link>
+      <description>A 12-year-old tiger that escaped from a rescue center in southern India on December 5 was tranquilized and safely recaptured. Search teams used drones and elephants, while a court had halted an order permitting the animal to be killed. Tamil Nadu officials said the tiger will receive care and the center’s security will be upgraded.</description>
+      <source url="https://www.reuters.com/">Reuters</source>
+      <pubDate>Sun, 13 Dec 2026 04:36:26 GMT</pubDate>
+      <guid isPermaLink="false">light-news-2026-12-13-india-tiger-recaptured</guid>
+    </item>
+    <item>
+      <title>Scientists build a Christmas tree from one molecule</title>
+      <link>https://www.mpi-halle.mpg.de/christmascene</link>
+      <description>An international research team created “Christmascene,” a fir-tree-shaped molecule made of 39 carbon atoms and standing about one nanometer tall. An atomic force microscope revealed its branches, while a scanning tunneling microscope mapped electronic states that researchers turned into a tiny festive light show.</description>
+      <source url="https://www.mpi-halle.mpg.de/">Max Planck Institute of Microstructure Physics</source>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">light-news-2026-12-10-christmascene-molecule</guid>
+    </item>
     <item>
       <title>Yo-Yo Ma surprises Michigan students with music and questions</title>
       <link>https://apnews.com/article/db5c12786a64e667e1b0a19e70d758e1</link>
@@ -103,30 +127,6 @@
       <pubDate>Tue, 08 Dec 2026 23:17:33 GMT</pubDate>
       <guid isPermaLink="true">https://apnews.com/article/4cef26bdf7c0595e7968ad1b11f516ae</guid>
       <source url="https://apnews.com/">Associated Press</source>
-    </item>
-    <item>
-      <title>Roman Space Telescope sends home its first sweeping cosmic views</title>
-      <link>https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/</link>
-      <description>NASA released seven first-light images from the Nancy Grace Roman Space Telescope, including panoramic views of the Carina Nebula, the Milky Way’s core and nearby galaxies. The largest tops 10 billion pixels. Roman’s huge field of view will let scientists—and the public—explore dark matter, dark energy and distant worlds.</description>
-      <pubDate>Mon, 07 Dec 2026 20:30:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/</guid>
-      <source url="https://www.nasa.gov/">NASA</source>
-    </item>
-    <item>
-      <title>Banksy turns two security cameras into Michael Caine’s eyes</title>
-      <link>https://abcnews.com/International/wireStory/banksy-sees-eyes-michael-caine-security-cameras-tribute-138731410</link>
-      <description>Banksy used two surveillance cameras as the sleepy eyes in a minimalist tribute to Michael Caine on a government building near London’s Whitehall. A painted nose and smirk complete the likeness. The cameras may even have recorded the famously anonymous artist installing a work that nods to Caine’s spy-film past.</description>
-      <pubDate>Mon, 07 Dec 2026 19:10:00 GMT</pubDate>
-      <guid isPermaLink="true">https://abcnews.com/International/wireStory/banksy-sees-eyes-michael-caine-security-cameras-tribute-138731410</guid>
-      <source url="https://abcnews.com/">ABC News</source>
-    </item>
-    <item>
-      <title>Notre Dame unveils six vivid modern stained-glass windows</title>
-      <link>https://abcnews.com/International/wireStory/notre-dame-unveils-vivid-modern-stained-glass-windows-138717880</link>
-      <description>Six contemporary stained-glass windows now illuminate chapels along Notre Dame Cathedral’s south nave. Claire Tabouret’s designs depict Pentecost in vivid reds, purples and yellows, and were made by Atelier Simon-Marq, a Reims workshop founded in 1640. The displaced 1860s windows will be displayed in museums.</description>
-      <pubDate>Mon, 07 Dec 2026 11:52:00 GMT</pubDate>
-      <guid isPermaLink="true">https://abcnews.com/International/wireStory/notre-dame-unveils-vivid-modern-stained-glass-windows-138717880</guid>
-      <source url="https://abcnews.com/">ABC News</source>
     </item>
   </channel>
 </rss>

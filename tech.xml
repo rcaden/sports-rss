@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/tech.xml</link>
     <description>Articles about software, publishing and the open web.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 13:21:54 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 13:23:42 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/tech.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>PortableWeb 0.2 packages interactive sites into user-controlled files</title>
+      <link>https://www.w3.org/community/portableweb/</link>
+      <description>The W3C Portable Web Content Format Community Group published draft version 0.2 of its .pweb format on December 12. The specification bundles an interactive site, its manifest and user data into a self-contained file that can run on desktop, mobile or offline without a server, app store or deployment pipeline. Version 0.2 adds storage declarations and site-based permissions while retaining compatibility with 0.1 bundles.</description>
+      <source url="https://www.w3.org/">W3C Community Groups</source>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tech-2026-12-12-portableweb-0-2</guid>
+    </item>
+    <item>
+      <title>Press Freedom Tracker documents a coordinated campaign against U.S. newsrooms</title>
+      <link>https://pressfreedomtracker.us/blog/the-campaign-to-control-the-news/</link>
+      <description>The U.S. Press Freedom Tracker’s December 10 annual report says attacks on journalists in 2026 moved beyond hostile rhetoric into institutional retaliation. It documents revoked credentials, search warrants, investigations and selective access, including the reassignment of a reporter’s White House pool place after he questioned the president. The report argues these incidents form a systemic effort to control who gathers and publishes news.</description>
+      <source url="https://pressfreedomtracker.us/">U.S. Press Freedom Tracker</source>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tech-2026-12-10-us-press-freedom-tracker-report</guid>
+    </item>
+    <item>
+      <title>Browser competition on iOS remains blocked 1,000 days after EU deadline</title>
+      <link>https://open-web-advocacy.org/blog/1000-days-past-the-dma-deadline-why-are-we-still-waiting-for-browser-competition/</link>
+      <description>Open Web Advocacy says no browser vendor has been able to move existing EU users from Apple’s WebKit engine to its own, despite the Digital Markets Act compliance deadline passing 1,000 days earlier. The group argues Apple’s technical and contractual barriers prevent effective browser choice and limit the web’s capabilities on iOS, while the European Commission now calls browser competition a priority.</description>
+      <source url="https://open-web-advocacy.org/">Open Web Advocacy</source>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tech-2026-12-02-ios-browser-competition-dma</guid>
+    </item>
     <item>
       <title>Open-file interoperability letter draws dozens of tool makers</title>
       <link>https://interoperable.md/</link>
@@ -103,30 +127,6 @@
       <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://d3181cv23ky2c4.cloudfront.net/press-release/podsovereign-migration-code-of-practice</guid>
       <source url="https://podnews.net/">Podnews</source>
-    </item>
-    <item>
-      <title>The Writer’s Web adds Markdown alongside HTML in RSS feeds</title>
-      <link>https://bergie.iki.fi/blog/writers-web/</link>
-      <description>Henri Bergius describes adding BonBon support to his blog through the proposed source:markdown RSS element. The small specification lets feeds carry Markdown beside HTML, aiming for a web optimized for writers and readers while remaining compatible with existing publishing tools.</description>
-      <pubDate>Sun, 06 Dec 2026 11:17:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-2026-12-06-writers-web-markdown-rss</guid>
-      <source url="https://bergie.iki.fi/">Henri Bergius</source>
-    </item>
-    <item>
-      <title>New York Times agrees to buy Letterboxd for $330 million</title>
-      <link>https://investors.tiny.com/news/news-details/2026/Tiny-Announces-Agreement-to-Sell-Letterboxd-to-The-New-York-Times-for-C471-Million/default.aspx</link>
-      <description>The Times will acquire the film-centered social platform in an all-cash deal expected to close in early 2027. Letterboxd has grown from 10 million to 35 million members since Tiny bought a majority stake in 2023; its founders and current team are expected to keep running the standalone product.</description>
-      <pubDate>Mon, 07 Dec 2026 13:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-2026-12-07-nyt-letterboxd-acquisition</guid>
-      <source url="https://investors.tiny.com/">Tiny Ltd.</source>
-    </item>
-    <item>
-      <title>W3C says user agents owe people protection, honesty and loyalty</title>
-      <link>https://www.w3.org/blog/2026/tag-note-explained-user-agents/</link>
-      <description>The Web’s technical architecture group argues that browsers and other intermediaries must serve users ahead of implementers, sites or other parties. Its framework connects privacy, clear explanations, switching and data portability to three durable duties: protection, honesty and loyalty.</description>
-      <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-2026-11-24-w3c-user-agent-duties</guid>
-      <source url="https://www.w3.org/blog/">W3C Blog</source>
     </item>
   </channel>
 </rss>

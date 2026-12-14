@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/tech.xml</link>
     <description>Articles about software, publishing and the open web.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 13:23:42 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 13:41:11 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/tech.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Exponential turns every page and feed list into OPML</title>
+      <link>https://graham.se7enx.com/the-exponential-blog/opml-in-exponential-every-feed-in-one-list-every-page-as-an-outline</link>
+      <description>Exponential 6.0.15 can export an entire RSS subscription list as OPML and render any site page as an OPML 2.0 outline. A companion browser presents those outlines as keyboard-accessible expanding trees. The implementation is a useful demonstration of OPML as more than feed-reader backup: it becomes a portable view of a site's structure and content.</description>
+      <source url="https://graham.se7enx.com/">The Exponential Blog</source>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tech-2026-12-09-exponential-opml-pages-feeds</guid>
+    </item>
+    <item>
+      <title>PureDarwin returns with its first release in eight years</title>
+      <link>https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html</link>
+      <description>The community project that turns Apple's open-source Darwin components into a bootable operating system released version 2026.12. Built on Darwin 25.5, it runs on x86-64 PCs, virtual machines and a Lenovo ThinkPad X13s, with a Wayland desktop assembled from open projects. The release is deliberately a baseline, with monthly updates planned.</description>
+      <source url="https://puredarwin.org/">PureDarwin</source>
+      <pubDate>Sun, 13 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tech-2026-12-13-puredarwin-return</guid>
+    </item>
+    <item>
+      <title>Celebrini and Stenberg extend streaks as Sharks beat Kings</title>
+      <link>https://www.nhl.com/sharks/news/los-angeles-kings-san-jose-sharks-game-recap-december-11-2026-x9762</link>
+      <description>San Jose beat Los Angeles 5-2 to split a home-and-home series, with Macklin Celebrini collecting three assists and Ivar Stenberg scoring to extend both players' point streaks to nine games. Michael Misa broke a 2-2 tie late in the second period, and the Sharks improved to 3-1-1 over their last five games.</description>
+      <source url="https://www.nhl.com/sharks/">San Jose Sharks</source>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tech-2026-12-12-sharks-kings-celebrini-stenberg</guid>
+    </item>
     <item>
       <title>PortableWeb 0.2 packages interactive sites into user-controlled files</title>
       <link>https://www.w3.org/community/portableweb/</link>
@@ -103,30 +127,6 @@
       <source url="https://anew.social/">A New Social</source>
       <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="false">https://blog.anew.social/bridging-short-form-video-and-events/#2026-12-04</guid>
-    </item>
-    <item>
-      <title>Open letter argues that interoperability begins with files users control</title>
-      <link>https://interoperable.md/</link>
-      <description>The Interoperable Context letter rejects proprietary APIs as a substitute for ownership. It argues that real portability comes from local files and open formats—plain text, Markdown, JSON, CSV and SQLite—that any tool can read offline without an account, API key or vendor permission.</description>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://interoperable.md/</guid>
-      <source url="https://interoperable.md/">Interoperable Context</source>
-    </item>
-    <item>
-      <title>Acast agrees to acquire podcast pioneer Libsyn for $103 million</title>
-      <link>https://www.acast.com/en/press-room/acast-to-acquire-podcast-pioneer-libsyn-creating-the-largest-pure-play-podcasting-company-in-the-us</link>
-      <description>Acast’s deal for the hosting company founded in 2004 would combine more than 200,000 podcasts and 1.5 billion quarterly listens and views. Libsyn hosts over 60,000 shows; its brand is expected to disappear gradually as services move to Acast’s platforms.</description>
-      <pubDate>Tue, 01 Dec 2026 08:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.acast.com/en/press-room/acast-to-acquire-podcast-pioneer-libsyn-creating-the-largest-pure-play-podcasting-company-in-the-us</guid>
-      <source url="https://www.acast.com/">Acast</source>
-    </item>
-    <item>
-      <title>Self-hosted podcast platform adopts safeguards for moving RSS feeds</title>
-      <link>https://d3181cv23ky2c4.cloudfront.net/press-release/podsovereign-migration-code-of-practice</link>
-      <description>PodSovereign now follows the Podcast Migration Code of Practice: it respects the podcast:locked tag, alerts the source feed’s owner when an import begins and withholds directory distribution and Podping until a redirect is verified. The open-source host runs on infrastructure controlled by the podcaster.</description>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://d3181cv23ky2c4.cloudfront.net/press-release/podsovereign-migration-code-of-practice</guid>
-      <source url="https://podnews.net/">Podnews</source>
     </item>
   </channel>
 </rss>

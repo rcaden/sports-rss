@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/personal.xml</link>
     <description>Noteworthy articles from across the web.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 13:23:42 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 13:41:11 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/personal.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Copyright Office puts 21.7 million pages of historical records online</title>
+      <link>https://blogs.loc.gov/copyright/2026/12/over-25000-copyright-historical-record-books-are-now-available-online/</link>
+      <description>The U.S. Copyright Office has finished digitizing 25,238 bound record books covering 1870 through 1977. More than 21.7 million pages of applications and related records are now searchable online, opening a rich new trail for researching renewals, ownership, publication history and the copyright status of older books, comics, films and music.</description>
+      <source url="https://blogs.loc.gov/copyright/">Copyright: Creativity at Work</source>
+      <pubDate>Wed, 02 Dec 2026 14:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-2026-12-02-copyright-record-books-digitized</guid>
+    </item>
+    <item>
+      <title>Rob Hansen publishes the first new Epsilon since 1985</title>
+      <link>https://efanzines.com/</link>
+      <description>The Dec. 13 update at eFanzines points readers to Rob Hansen's Epsilon No. 19 at FANAC, the fanzine's first new issue in 41 years. The same update notes that newly filled gaps have made the 127-issue archive hosted at eFanzines almost complete—a compact portal into British fandom's arguments, personalities and institutional memory.</description>
+      <source url="https://efanzines.com/">eFanzines</source>
+      <pubDate>Sun, 13 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-2026-12-13-epsilon-19-fanzine-return</guid>
+    </item>
+    <item>
+      <title>How two world wars remade Jacksonville as a Navy town</title>
+      <link>https://jaxhistory.org/a-navy-town-past-and-present/</link>
+      <description>Jacksonville History Center CEO Alan Bliss traces the city's military identity from World War I shipbuilding on the St. Johns River through the post-Pearl Harbor expansion that brought Naval Air Station Jacksonville and Mayport to the center of local life. The essay connects wartime migration, housing and industry to the military's continuing role in the regional economy.</description>
+      <source url="https://jaxhistory.org/">Jacksonville History Center</source>
+      <pubDate>Wed, 18 Nov 2026 14:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-2026-11-18-jacksonville-navy-town-history</guid>
+    </item>
     <item>
       <title>The Captain Marvel case turned on forgotten copyright notices</title>
       <link>https://law.justia.com/cases/federal/appellate-courts/F2/191/594/91314/</link>
@@ -103,30 +127,6 @@
       <pubDate>Fri, 07 Aug 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://jaxpubliclibrary.org/blog/bring-local-history-life-search-historical-newspapers-online</guid>
       <source url="https://jaxpubliclibrary.org/">Jacksonville Public Library</source>
-    </item>
-    <item>
-      <title>WordPress 7.2 ships with a new theme and practical editor improvements</title>
-      <link>https://wordpress.org/news/2026/12/vince/</link>
-      <description>WordPress 7.2 “Vince” introduces the Ipsum default theme, expanded design controls, gallery grids, easier error copying and faster admin caching. Browser-side image resizing now extends to the Media Library, and the release improves keyboard navigation and high-contrast focus indicators.</description>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://wordpress.org/news/2026/12/vince/</guid>
-      <source url="https://wordpress.org/news/">WordPress News</source>
-    </item>
-    <item>
-      <title>St. Augustine swears in its first Black mayor</title>
-      <link>https://jaxtoday.org/2026/12/08/cynthia-garris-st-augustine/</link>
-      <description>Cynthia Garris became the first Black person to serve as mayor in St. Augustine’s 461-year history during a Dec. 7 ceremony at the Lightner Museum. The longtime city employee was joined by three generations of her family as a capacity crowd witnessed the milestone.</description>
-      <pubDate>Tue, 08 Dec 2026 15:40:00 GMT</pubDate>
-      <guid isPermaLink="true">https://jaxtoday.org/2026/12/08/cynthia-garris-st-augustine/</guid>
-      <source url="https://jaxtoday.org/">Jacksonville Today</source>
-    </item>
-    <item>
-      <title>Kindle lets authors attach commentary to passages in their books</title>
-      <link>https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes</link>
-      <description>Amazon’s Author Notes beta lets writers add behind-the-scenes commentary to specific Kindle passages through Author Central. U.S. readers can tap dotted underlines in purchased or borrowed books in the iOS app; Android support is planned next year. Existing Goodreads author annotations can also appear.</description>
-      <pubDate>Mon, 07 Dec 2026 17:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes</guid>
-      <source url="https://www.aboutamazon.com/">Amazon</source>
     </item>
   </channel>
 </rss>

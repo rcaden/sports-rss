@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>Three noteworthy sports stories.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 13:23:42 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 13:41:11 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/rss.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Josh Allen leads Bills back from 17 down to stun Packers</title>
+      <link>https://ca.sports.yahoo.com/news/josh-allen-rallies-bills-17-045334249.html</link>
+      <description>Josh Allen scored on a 1-yard sneak with 21 seconds left as Buffalo erased a 30-13 second-half deficit and beat Green Bay 40-37. Allen threw four touchdown passes, ran for the winner and passed Jim Kelly for the Bills franchise record with 240 career TD passes. Buffalo improved to 11-2.</description>
+      <source url="https://sports.yahoo.com/">Yahoo Sports</source>
+      <pubDate>Mon, 14 Dec 2026 04:53:00 GMT</pubDate>
+      <guid isPermaLink="false">sports-2026-12-14-bills-packers-allen-comeback</guid>
+    </item>
+    <item>
+      <title>49ers clinch NFC West and the season's first playoff berth</title>
+      <link>https://www.49ers.com/news/49ers-clinch-nfc-west-title-and-secure-spot-in-2026-playoffs</link>
+      <description>San Francisco beat the Rams 27-12 to improve to 12-1, clinch the NFC West with four games remaining and become the first NFL team to secure a 2026 playoff place. Brock Purdy threw two touchdown passes as the 49ers completed a season sweep of Los Angeles and stayed in front for the NFC's top seed.</description>
+      <source url="https://www.49ers.com/">San Francisco 49ers</source>
+      <pubDate>Sun, 13 Dec 2026 21:22:00 GMT</pubDate>
+      <guid isPermaLink="false">sports-2026-12-13-49ers-clinch-nfc-west</guid>
+    </item>
+    <item>
+      <title>No. 14 LSU knocks off No. 1 Houston in battle of unbeatens</title>
+      <link>https://www.ncaa.com/news/basketball-men/article/2026-12-13/no-14-lsu-stuns-no-1-houston-hands-cougars-first-loss-season</link>
+      <description>LSU outscored Houston 42-28 after halftime for a 76-63 road upset in the Texas Children's Hoopfest. Brice Dessert scored 18 and Michael Ruzic added 16 off the bench as the Tigers improved to 11-0. It was LSU's first win over an AP No. 1 team since the 2006 NCAA tournament and only the fourth in program history.</description>
+      <source url="https://www.ncaa.com/">NCAA.com</source>
+      <pubDate>Sun, 13 Dec 2026 23:30:00 GMT</pubDate>
+      <guid isPermaLink="false">sports-2026-12-13-lsu-upsets-houston</guid>
+    </item>
     <item>
       <title>Jeremiah Smith wins the Heisman Trophy</title>
       <link>https://www.heisman.com/articles/ohio-state-wide-receiver-jeremiah-smith-wins-2026-heisman-trophy/</link>
@@ -102,30 +126,6 @@
       <description>Real Madrid became the first club to secure a place in the Champions League round of 16, winning 4-2 at Arsenal to remain perfect through six league-phase matches. Kylian Mbappé scored twice and earned UEFA’s player-of-the-match award; Porto’s 2-1 victory at Liverpool was the night’s other major result.</description>
       <pubDate>Wed, 09 Dec 2026 23:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://www.uefa.com/uefachampionsleague/news/02ac-2244b9dcbe25-4147e55a5c4c-1000--champions-league-highlights-and-round-up-real-madrid-win/</guid>
-      <source url="https://www.uefa.com/">UEFA</source>
-    </item>
-    <item>
-      <title>MLB and players resume bargaining during the lockout</title>
-      <link>https://www.local10.com/sports/2026/12/08/major-league-baseball-and-union-to-resume-labor-talks-on-thursday-for-first-time-since-lockout/</link>
-      <description>Major League Baseball and its players’ union will meet Thursday for the first bargaining session since owners imposed the sport’s 10th work stoppage last week. Management insists on negotiating a salary cap and floor; players reject a cap. Another session is scheduled for Dec. 17.</description>
-      <pubDate>Tue, 08 Dec 2026 22:36:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.local10.com/sports/2026/12/08/major-league-baseball-and-union-to-resume-labor-talks-on-thursday-for-first-time-since-lockout/</guid>
-      <source url="https://www.local10.com/">Associated Press</source>
-    </item>
-    <item>
-      <title>Gronkowski, Roethlisberger and Peterson advance in Hall voting</title>
-      <link>https://www.profootballhof.com/news/25-players-advance-in-voting-process-for-pro-football-hall-of-fame-class-of-2027</link>
-      <description>Rob Gronkowski, Ben Roethlisberger, Adrian Peterson, Antonio Brown and Richard Sherman advanced in their first year of eligibility among 25 candidates for the Pro Football Hall of Fame’s 2027 class. Selectors next cut the group to 13; Bill Belichick and Robert Kraft enter later as coach and contributor nominees.</description>
-      <pubDate>Tue, 08 Dec 2026 16:57:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.profootballhof.com/news/25-players-advance-in-voting-process-for-pro-football-hall-of-fame-class-of-2027</guid>
-      <source url="https://www.profootballhof.com/">Pro Football Hall of Fame</source>
-    </item>
-    <item>
-      <title>Slavia Prague stuns Bayern 5-3 in Munich</title>
-      <link>https://www.uefa.com/uefachampionsleague/news/02ac-2242b030ab60-4f125932b336-1000--2026-27-champions-league-round-up/</link>
-      <description>Previously winless Slavia Prague earned its first Champions League proper away victory by scoring five times at Bayern Munich. Barcelona moved atop the league phase with a 2-1 win over Manchester City, while Paris Saint-Germain salvaged a late draw at Aston Villa.</description>
-      <pubDate>Tue, 08 Dec 2026 23:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.uefa.com/uefachampionsleague/news/02ac-2242b030ab60-4f125932b336-1000--2026-27-champions-league-round-up/</guid>
       <source url="https://www.uefa.com/">UEFA</source>
     </item>
   </channel>

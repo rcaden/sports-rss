@@ -5,9 +5,36 @@
     <link>https://rcaden.github.io/sports-rss/science-fiction.xml</link>
     <description>Science fiction and fantasy fandom news, publishing, conventions, and history.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 13:23:42 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 13:41:11 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/science-fiction.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Sunburst Award quadruples its speculative-fiction prize pool</title>
+      <link>https://sunburstaward.org/sunburst-award-announces-quadrupled-prize-funds-for-2027/</link>
+      <description>On December 1, 2026, the Sunburst Award Society opened its 2027 cycle with a much larger prize fund for Canadian literature of the fantastic. The winner will receive C$10,000, up from C$3,000, and each of the other four shortlisted authors will receive C$1,000, making a C$14,000 pool. New backing comes from the Kapalka Family Foundation, led by PopCap Games co-founder Jason Kapalka, alongside the award's other sponsors. Jurors Amanda Leduc, Susie Moloney and Hayden Trenholm will consider adult novels and novel-length collections published in 2026. Entries remain open until February 1, 2027, with a winner due in fall 2027. The increase gives a 25-year-old Canadian genre institution substantially greater material weight.</description>
+      <category>Awards</category>
+      <source url="https://sunburstaward.org/">The Sunburst Award</source>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">science-fiction-2026-12-01-sunburst-prize-increase</guid>
+    </item>
+    <item>
+      <title>Illustrator and bookwright Barry Moser dies at 86</title>
+      <link>https://www.publishersweekly.com/pw/by-topic/childrens/childrens-authors/article/101981-obituary-barry-moser.html</link>
+      <description>Publishers Weekly reported on December 8, 2026, that illustrator, engraver, designer and publisher Barry Moser died at his Northampton, Massachusetts, home on December 5 at age 86. Moser's dark wood engravings and watercolors appeared across nearly 300 books, including classics, children's literature and major editions of Lewis Carroll. His 1982 Pennyroyal Press edition of Alice's Adventures in Wonderland won the 1983 American Book Award for design and illustration, and his work entered collections including the Metropolitan Museum of Art, British Museum and Library of Congress. Moser called himself a “bookwright,” a useful description for an artist who treated type, image, paper and binding as one narrative object. His death marks the loss of an influential bridge between fine press traditions and fantastic literature.</description>
+      <category>People</category>
+      <source url="https://www.publishersweekly.com/">Publishers Weekly</source>
+      <pubDate>Tue, 08 Dec 2026 20:00:00 GMT</pubDate>
+      <guid isPermaLink="false">science-fiction-2026-12-08-barry-moser-obituary</guid>
+    </item>
+    <item>
+      <title>The Fellowship of the Ring reaches its 25th anniversary</title>
+      <link>https://newzealandfilmmap.com/lord-of-the-rings-25th-anniversary/</link>
+      <description>December 2026 marks 25 years since Peter Jackson's The Lord of the Rings: The Fellowship of the Ring began its theatrical life. The film had its world premiere at London's Odeon Leicester Square on December 10, 2001, reached U.S. theaters on December 19 and opened in New Zealand on December 20. A New Zealand Film Map anniversary guide published December 10, 2026, separates those dates and documents the production's continuing location-tourism legacy. The date peg matters beyond nostalgia: Fellowship converted a long-considered unfilmable fantasy landmark into a mass-audience trilogy, accelerated digital-effects and performance-capture practices, and permanently altered New Zealand's screen industry. Anniversary screenings and live-orchestra performances are taking place this month, including concerts keyed to the December 19 U.S. date.</description>
+      <category>History</category>
+      <source url="https://newzealandfilmmap.com/">New Zealand Film Map</source>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">science-fiction-2026-12-10-fellowship-ring-25th-anniversary</guid>
+    </item>
     <item>
       <title>Frank Miller, transformative comics creator, dies at 69</title>
       <link>https://apnews.com/article/95ec60928078cc269048ab5b41ad311e</link>
@@ -115,33 +142,6 @@
       <source url="https://www.goodreads.com/">Goodreads</source>
       <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="false">science-fiction-2026-12-03-goodreads-choice-genre-winners</guid>
-    </item>
-    <item>
-      <title>Organized science-fiction fandom reaches its 97th anniversary</title>
-      <link>https://reactormag.com/happy-80th-annivesary-sf-fandom/</link>
-      <description>December 11, 2026, marks 97 years since the Scienceers held their first meeting in Harlem on December 11, 1929, an event often identified as the birth of organized science-fiction fandom. The group’s first president, Warren Fitzgerald, was Black, hosted early meetings at his home and helped found the American Rocket Society. Reactor’s anniversary article, originally published December 11, 2009, drew on British fan historian Rob Hansen and linked to a 1961 fanzine recollection by founding member Robert Madle. The source predates this year’s anniversary, but its date and documentation make the peg unusually strong: this was not merely another reading circle, but the first known club devoted specifically to science fiction.</description>
-      <pubDate>Fri, 11 Dec 2009 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://reactormag.com/happy-80th-annivesary-sf-fandom/</guid>
-      <source url="https://reactormag.com/">Reactor</source>
-      <category>History</category>
-    </item>
-    <item>
-      <title>Thunderbirds Are Go approaches its 60th anniversary</title>
-      <link>https://sfcrowsnest.info/thunderbirds-are-go-60th-anniversary-zero-x/</link>
-      <description>December 12, 2026, is the 60th anniversary of the London Pavilion premiere of Thunderbirds Are Go on December 12, 1966. SFcrowsnest’s December 1 retrospective revisits Gerry and Sylvia Anderson’s attempt to carry International Rescue from television into widescreen, complete with the Zero-X Mars mission, Derek Meddings’s model effects and puppet versions of Cliff Richard and the Shadows. The premiere was a success, but ordinary screenings were poorly attended; United Artists nevertheless commissioned Thunderbird 6. The film also used the Andersons’ “Add-a-Vision” video-assist system, letting puppeteers monitor shots as they were filmed. That technical legacy, and the film’s enduring place in British fan culture, gives this round-number anniversary more substance than simple nostalgia.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://sfcrowsnest.info/thunderbirds-are-go-60th-anniversary-zero-x/</guid>
-      <source url="https://sfcrowsnest.info/">SFcrowsnest</source>
-      <category>Media</category>
-    </item>
-    <item>
-      <title>BSFA Award longlist nominations remain open through December 31</title>
-      <link>https://zealotscript.co.uk/2026/12/05/bsfa-awards-2026-longlist-nominations-are-open-until-31-december/</link>
-      <description>On December 5, 2026, Zealot Script reported that longlist nominations for the 2026 British Science Fiction Association Awards are open through December 31. BSFA members may nominate as many as four eligible works in each category, covering novels, short fiction, artwork, anthologies, collections, younger-readers fiction and original audio. Works must have been published during 2026, and members cannot nominate their own work. The awards, first presented in 1970, remain unusual because their longlists begin with member nominations rather than publisher submissions; the winning vote later also includes Eastercon members. The deadline is the immediate news peg, while the broad category slate makes the call a useful snapshot of what organized British fandom is being asked to remember from the year.</description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://zealotscript.co.uk/2026/12/05/bsfa-awards-2026-longlist-nominations-are-open-until-31-december/</guid>
-      <source url="https://zealotscript.co.uk/">Zealot Script</source>
-      <category>Awards</category>
     </item>
   </channel>
 </rss>

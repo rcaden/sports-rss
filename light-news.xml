@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/light-news.xml</link>
     <description>Positive, lighthearted and unusual current news.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 13:41:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 13:21:12 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/light-news.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>At 99, a World War II veteran finishes a 70-year college journey</title>
+      <link>https://www.ucf.edu/news/its-never-too-late-99-year-old-wwii-veteran-graduates-from-ucf/</link>
+      <description>Ed Cerni left school after eighth grade to help support his family, served in the Navy and repeatedly returned to college. On Dec. 11 he became the University of Central Florida's oldest graduate, earning a bachelor's degree after a seven-decade pursuit and saying the milestone shows it is never too late to finish a goal.</description>
+      <source url="https://www.ucf.edu/">UCF News</source>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">light-2026-12-11-ed-cerni-ucf-graduate</guid>
+    </item>
+    <item>
+      <title>Hundreds of glowing kayaks turn Copenhagen's canals into a carol route</title>
+      <link>https://apnews.com/article/2efa10a00cd317d430f842338958950d</link>
+      <description>Hundreds of kayakers in Christmas hats and light-wrapped boats paddled through Copenhagen on Dec. 13, singing carols behind a choir boat while thousands watched from the quays. The chilly St. Lucia procession began with just 12 kayakers in 2006 and marked its 20th year by drawing participants from around the world.</description>
+      <source url="https://apnews.com/">Associated Press</source>
+      <pubDate>Mon, 14 Dec 2026 09:46:36 GMT</pubDate>
+      <guid isPermaLink="false">light-2026-12-14-copenhagen-lucia-kayaks</guid>
+    </item>
+    <item>
+      <title>Three-inch Colorado shrew becomes first newly collected U.S. land mammal species in decades</title>
+      <link>https://www.colorado.edu/today/2026/12/14/cu-scientists-discover-first-new-land-mammal-us-eight-decades</link>
+      <description>Scientists have named a tiny shrew found in Colorado's San Juan Mountains Sorex miipuvuchi, using the Ute word for “tiny.” The three-inch animal weighs less than a nickel and appears to live in a narrow elevation band. It is the first new U.S. land-mammal species described from newly collected specimens since 1938.</description>
+      <source url="https://www.colorado.edu/today/">CU Boulder Today</source>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">light-2026-12-14-miipuvuchi-shrew</guid>
+    </item>
     <item>
       <title>Geminid meteor shower peaks under unusually dark skies</title>
       <link>https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/</link>
@@ -103,30 +127,6 @@
       <source url="https://apnews.com/">Associated Press</source>
       <pubDate>Wed, 09 Dec 2026 22:59:00 GMT</pubDate>
       <guid isPermaLink="true">https://sports.yahoo.com/soccer/articles/raining-stuffed-animals-champions-league-225908731.html</guid>
-    </item>
-    <item>
-      <title>Chimpanzee’s painting hangs in Poland’s National Museum</title>
-      <link>https://apnews.com/article/bf73192fbe1456806a4d3b06bde5889c</link>
-      <description>“Butterfly in Flight,” painted by Lucy, a 23-year-old chimpanzee at the Warsaw Zoo, is part of the National Museum’s Bestiary exhibition. Lucy began painting after watching a caretaker draw. The show explores human relationships with animals and also includes a beaver-sculpted tree trunk and bird nests made with plastic.</description>
-      <pubDate>Wed, 09 Dec 2026 03:16:38 GMT</pubDate>
-      <guid isPermaLink="true">https://apnews.com/article/bf73192fbe1456806a4d3b06bde5889c</guid>
-      <source url="https://apnews.com/">Associated Press</source>
-    </item>
-    <item>
-      <title>Willy Wonka balloon village uses nearly one million balloons</title>
-      <link>https://kids.guinnessworldrecords.com/news/2026/12/check-out-willy-wonkas-chocolate-factory-made-with-almost-one-million-balloons</link>
-      <description>A balloon maker in Zapopan, Mexico, used 945,321 balloons to build a Willy Wonka-inspired chocolate factory, setting a Guinness record for the largest balloon village based on a fictional work. The installation filled a convention space with candy-colored buildings, characters and scenery assembled by a large team of balloon artists.</description>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://kids.guinnessworldrecords.com/news/2026/12/check-out-willy-wonkas-chocolate-factory-made-with-almost-one-million-balloons</guid>
-      <source url="https://www.guinnessworldrecords.com/">Guinness World Records</source>
-    </item>
-    <item>
-      <title>Leaping squirrel startles an owl and wins comedy wildlife prize</title>
-      <link>https://www.abc.net.au/news/2026-12-10/winners-comedy-wildlife-photo-awards-2026/107482818</link>
-      <description>Kevin Lohman’s photograph of a squirrel flying toward a wide-eyed young great horned owl won the 2026 Comedy Wildlife Photography Awards. The image, taken near Santa Cruz, California, leads a gallery that also includes a tree-colliding macaque, a flower-wearing sunbird and walruses posed like a band.</description>
-      <pubDate>Thu, 10 Dec 2026 07:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.abc.net.au/news/2026-12-10/winners-comedy-wildlife-photo-awards-2026/107482818</guid>
-      <source url="https://www.abc.net.au/">ABC News Australia</source>
     </item>
   </channel>
 </rss>

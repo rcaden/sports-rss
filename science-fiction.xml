@@ -5,9 +5,36 @@
     <link>https://rcaden.github.io/sports-rss/science-fiction.xml</link>
     <description>Science fiction and fantasy fandom news, publishing, conventions, and history.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 13:41:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 13:21:12 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/science-fiction.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>SFWA revisits the first Nebula Award for speculative poetry</title>
+      <link>https://sfwa.org/nebulas/events/?hub=retrospectives</link>
+      <description>SFWA published a new retrospective on December 15, 2026, interviewing Jennifer Hudak about “The World to Come,” which became the first poem to win a Nebula Award on June 6, 2026. Holly Lyn Walrath traces the category's institutional history: poetry and translation became qualifying SFWA work in 2023, the Poetry Committee formed in 2024, and members approved the inaugural ballot for work published in 2025. Hudak's Strange Horizons poem uses bodily resurrection to explore religious belief and horror. The interview also explains why the category has no minimum line count, preserving eligibility for haiku, two-line poems and single-line forms. For award-history readers, the piece documents how a once-excluded form entered one of the field's central professional honors.</description>
+      <category>Awards</category>
+      <source url="https://sfwa.org/">Science Fiction and Fantasy Writers Association</source>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">science-fiction-2026-12-15-first-nebula-poetry-retrospective</guid>
+    </item>
+    <item>
+      <title>FANAC digitizes a surviving recording from Boskone 15</title>
+      <link>https://fanac.org/sitehistory-recent.html</link>
+      <description>FANAC's December 12, 2026, site update added a 27-minute recording believed to capture the opening ceremonies and Skylark Award presentation at Boskone 15 in 1978. Rick Kovalcik supplied the tape, Joe Siclari digitized it, and FANAC's note identifies NESFA stalwart Jill Eastlake among the audible participants while leaving other voices open to identification. The same update added or repaired scans from Algol, Xero, De Profundis and several other fanzines, but the Boskone audio is the standout artifact: sound from a major regional convention nearly half a century ago is far rarer than surviving programs or photographs. The posting gives fandom historians both a newly accessible primary source and an invitation to help complete its cataloging.</description>
+      <category>History</category>
+      <source url="https://fanac.org/">Fan History Project</source>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">science-fiction-2026-12-12-boskone-15-recording</guid>
+    </item>
+    <item>
+      <title>Hal Barwood, LucasArts designer and Dragonslayer screenwriter, dies at 86</title>
+      <link>https://www.pcgamer.com/games/lucasfilm-games-veteran-hal-barwood-has-died/</link>
+      <description>PC Gamer reported on December 9, 2026, that writer, filmmaker and game designer Hal Barwood died on December 7 at age 86. Barwood contributed animation to THX 1138, co-wrote The Sugarland Express and Dragonslayer, and later became a key Lucasfilm Games figure. He led Indiana Jones and the Fate of Atlantis—still celebrated for treating an adventure game as a credible fourth Indy story—and worked on Infernal Machine, Yoda Stories and Rebel Assault II. Former LucasArts colleague Tim Schafer remembered him as an inspirational mentor to a generation of studio creators. Barwood's career joined the New Hollywood circle around George Lucas with the narrative craft of 1990s computer games, making his death notable across film, fantasy and interactive-media history.</description>
+      <category>People</category>
+      <source url="https://www.pcgamer.com/">PC Gamer</source>
+      <pubDate>Wed, 09 Dec 2026 21:52:13 GMT</pubDate>
+      <guid isPermaLink="false">science-fiction-2026-12-09-hal-barwood-obituary</guid>
+    </item>
     <item>
       <title>Sunburst Award quadruples its speculative-fiction prize pool</title>
       <link>https://sunburstaward.org/sunburst-award-announces-quadrupled-prize-funds-for-2027/</link>
@@ -115,33 +142,6 @@
       <source url="https://www.sf-foundation.org/">Science Fiction Foundation</source>
       <pubDate>Wed, 16 Sep 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="false">science-fiction-2026-12-12-clarke-award-fortieth-conference</guid>
-    </item>
-    <item>
-      <title>Long-delayed F&amp;SF issue appears months after its cover date</title>
-      <link>https://sfcrowsnest.info/magazine-of-fantasy-science-fiction-july-august-2026-issue-must-read/</link>
-      <description>A December 10 report says the long-delayed July/August 2026 issue of The Magazine of Fantasy &amp; Science Fiction has finally appeared. The issue is only the second released since Must Read acquired the 77-year-old magazine, whose history includes Daniel Keyes’s “Flowers for Algernon” and early Dark Tower stories by Stephen King. The time peg is unusually concrete: Locus reviewer Rich Horton discussed the issue on December 8, while the magazine’s own cover date is months earlier. That gap matters to readers tracking the survival of professional short-fiction markets. The arrival is encouraging evidence that F&amp;SF remains active, but the sparse schedule—two issues in more than a year under the new ownership—still leaves its publication cadence uncertain.</description>
-      <category>Publishing</category>
-      <source url="https://sfcrowsnest.info/">SFcrowsnest</source>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">science-fiction-2026-12-10-fsf-july-august-issue-arrives</guid>
-    </item>
-    <item>
-      <title>eFanzines adds seven new fan publications to its online archive</title>
-      <link>https://efanzines.com/</link>
-      <description>On December 6, eFanzines added seven current fan publications: Marc Ortlieb’s Knot a Fanzine 7, Nic Farey’s This Here 106, Leigh Edmonds’s The Chatter Box 39, Christopher J. Garcia’s Claims Department 96, Garth Spencer’s The Obdurate Eye 69, Rich Lynch’s My Back Pages 35, and Octothorpe episode 174. The update landed two days before the archive’s December 8 founding anniversary; eFanzines began in 2000 and has now spent 26 years making fan writing and artwork freely accessible. The additions are not merely a weekly upload list. Together they document an active international fanzine culture, preserve work that often circulates outside commercial channels, and give researchers and fans durable access to contemporary fan history as it is being made.</description>
-      <category>Fandom</category>
-      <source url="https://efanzines.com/">eFanzines</source>
-      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">science-fiction-2026-12-06-efanzines-seven-additions</guid>
-    </item>
-    <item>
-      <title>Matt Dinniman and Matt Haig lead the 2026 Goodreads genre winners</title>
-      <link>https://www.goodreads.com/choiceawards/readers-favorite-science-fiction-books-2026</link>
-      <description>Goodreads announced its 2026 Choice Awards winners on December 3, giving Matt Dinniman’s A Parade of Horribles the Science Fiction prize with 141,290 votes. The book is the eighth Dungeon Crawler Carl novel and Dinniman’s first Goodreads Choice Award. Matt Haig’s The Midnight Train won Fantasy, while Rebecca Yarros’s Threshing Day took Romantasy, Rachel Harrison’s Kiss Slay Replay won Horror, and Tahereh Mafi’s Release Me led Young Adult Fantasy and Science Fiction. The results remain timely on December 10 because they offer a large-scale snapshot of reader enthusiasm: Goodreads recorded more than nine million votes across 15 categories. For genre observers, Dinniman’s win also marks the continued movement of LitRPG from online and audio readership into mainstream publishing recognition.</description>
-      <category>Awards</category>
-      <source url="https://www.goodreads.com/">Goodreads</source>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">science-fiction-2026-12-03-goodreads-choice-genre-winners</guid>
     </item>
   </channel>
 </rss>

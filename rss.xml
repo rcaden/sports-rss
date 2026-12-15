@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>Three noteworthy sports stories.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 13:41:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 13:21:12 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/rss.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Jaguars move within one win of the AFC South title</title>
+      <link>https://ca.sports.yahoo.com/news/jaguars-lean-ground-game-defense-041706280.html</link>
+      <description>Jacksonville beat Pittsburgh 27-9 in steady rain behind a bruising ground game and a defense that did not allow a touchdown. Travis Hunter's fourth-quarter interception set up Trevor Lawrence's clinching scoring pass. The Jaguars improved to 9-4 and can secure a second straight AFC South title by winning Sunday at Houston.</description>
+      <source url="https://sports.yahoo.com/">Yahoo Sports</source>
+      <pubDate>Tue, 15 Dec 2026 04:17:00 GMT</pubDate>
+      <guid isPermaLink="false">sports-2026-12-15-jaguars-steelers-afc-south</guid>
+    </item>
+    <item>
+      <title>Oregon State wins its first men's soccer national championship</title>
+      <link>https://www.ncaa.com/news/soccer-men/article/2026-12-14/oregon-state-wins-2026-ncaa-di-mens-soccer-championship</link>
+      <description>Aidan Marquez finished a 60-yard run with an 85th-minute goal to give Oregon State a 1-0 College Cup final victory over Marshall. The Beavers finished 15-4-6 and won the first national championship in program history after a postseason run that included victories over top-ranked SMU, Indiana and Louisville.</description>
+      <source url="https://www.ncaa.com/">NCAA.com</source>
+      <pubDate>Mon, 14 Dec 2026 23:30:00 GMT</pubDate>
+      <guid isPermaLink="false">sports-2026-12-14-oregon-state-soccer-championship</guid>
+    </item>
+    <item>
+      <title>Illinois rises to No. 1 in the AP poll for the first time since 2005</title>
+      <link>https://d1iubivivot1gj.cloudfront.net/news/2026/12/14/mens-basketball-illini-ranked-no-1-in-ap-poll</link>
+      <description>Illinois took the top spot in the men's college basketball poll after an eight-game winning streak lifted Brad Underwood's team to 10-1. It is the program's first No. 1 ranking since the final 2005 poll and only the fourth Illinois season to reach the top. Each of the previous three teams made the Final Four.</description>
+      <source url="https://fightingillini.com/">University of Illinois Athletics</source>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate>
+      <guid isPermaLink="false">sports-2026-12-14-illinois-number-one-poll</guid>
+    </item>
     <item>
       <title>Josh Allen leads Bills back from 17 down to stun Packers</title>
       <link>https://ca.sports.yahoo.com/news/josh-allen-rallies-bills-17-045334249.html</link>
@@ -103,30 +127,6 @@
       <source url="https://www.nba.com/">NBA</source>
       <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://www.nba.com/news/emirates-nba-cup-finalists-celtics-spurs-eye-another-trophy</guid>
-    </item>
-    <item>
-      <title>NFL suspends Tyreek Hill through the playoffs</title>
-      <link>https://central.newschannelnebraska.com/story/370535182/ap-sports-summarybrief-at-1205-am-est-1</link>
-      <description>The NFL suspended free-agent receiver Tyreek Hill for the rest of the regular season and playoffs after a civil jury found him liable for domestic violence against his estranged wife. Hill, 32, has been unsigned since Miami released him in February and cannot participate in team activities until after the Super Bowl.</description>
-      <pubDate>Thu, 10 Dec 2026 05:05:00 GMT</pubDate>
-      <guid isPermaLink="true">https://central.newschannelnebraska.com/story/370535182/ap-sports-summarybrief-at-1205-am-est-1#tyreek-hill</guid>
-      <source url="https://apnews.com/">Associated Press</source>
-    </item>
-    <item>
-      <title>Malik Beasley pleads guilty in NBA gambling case</title>
-      <link>https://apnews.com/article/eb55ea542cbcea8a399a124a01b20834</link>
-      <description>Former NBA guard Malik Beasley pleaded guilty to conspiracy to commit wire fraud, admitting he manipulated his performance in games to benefit bettors and reduce gambling debts. Federal sentencing guidelines call for roughly two to two-and-a-half years, though the judge will decide the sentence.</description>
-      <pubDate>Wed, 09 Dec 2026 01:46:33 GMT</pubDate>
-      <guid isPermaLink="true">https://apnews.com/article/eb55ea542cbcea8a399a124a01b20834</guid>
-      <source url="https://apnews.com/">Associated Press</source>
-    </item>
-    <item>
-      <title>Real Madrid clinches Champions League round-of-16 place at Arsenal</title>
-      <link>https://www.uefa.com/uefachampionsleague/news/02ac-2244b9dcbe25-4147e55a5c4c-1000--champions-league-highlights-and-round-up-real-madrid-win/</link>
-      <description>Real Madrid became the first club to secure a place in the Champions League round of 16, winning 4-2 at Arsenal to remain perfect through six league-phase matches. Kylian Mbappé scored twice and earned UEFA’s player-of-the-match award; Porto’s 2-1 victory at Liverpool was the night’s other major result.</description>
-      <pubDate>Wed, 09 Dec 2026 23:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.uefa.com/uefachampionsleague/news/02ac-2244b9dcbe25-4147e55a5c4c-1000--champions-league-highlights-and-round-up-real-madrid-win/</guid>
-      <source url="https://www.uefa.com/">UEFA</source>
     </item>
   </channel>
 </rss>

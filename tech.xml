@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/tech.xml</link>
     <description>Articles about software, publishing and the open web.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 13:41:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 13:21:12 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/tech.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>A fresh count finds RSS alive across most widely followed sites</title>
+      <link>https://feeder.co/knowledge-base/rss-basics/is-rss-dead/</link>
+      <description>Feeder's updated survey says 942 of the 1,000 most-followed websites still publish a working RSS feed. The useful takeaway is less the exact number than RSS's quiet reach: major newsrooms, WordPress, Substack, YouTube, Mastodon and podcast apps all continue to depend on feeds even when sites hide the familiar orange icon.</description>
+      <source url="https://feeder.co/">Feeder</source>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tech-2026-12-15-feeder-rss-survey</guid>
+    </item>
+    <item>
+      <title>Independent podcast tool turns transcript edits directly into audio edits</title>
+      <link>https://eu1.auphonic.com/blog/2026/12/08/edit-your-audio-in-the-text/</link>
+      <description>Auphonic's redesigned Transcript Editor lets podcasters cut a false start, restore an overaggressive silence removal or adjust loudness and filtering by selecting words. Text and waveform remain synchronized with one undo history, and multitrack changes affect only the active speaker—a practical bridge between writing and audio production.</description>
+      <source url="https://auphonic.com/blog/">Auphonic</source>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tech-2026-12-08-auphonic-transcript-audio-editor</guid>
+    </item>
+    <item>
+      <title>Newsrooms begin building a shared, community-governed cloud</title>
+      <link>https://www.niemanlab.org/2026/12/the-year-journalism-builds-its-own-tech-stack/</link>
+      <description>The newly incorporated Journalism Cloud Alliance is moving its first outlets to infratype, an independent cloud exchange projected to cut infrastructure costs 20% to 30%. Courtney Radsch argues that shared servers, archives and licensing collectives can give publishers more leverage and reduce dependence on a handful of platform companies.</description>
+      <source url="https://www.niemanlab.org/">Nieman Journalism Lab</source>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tech-2026-12-15-journalism-cloud-alliance</guid>
+    </item>
     <item>
       <title>Exponential turns every page and feed list into OPML</title>
       <link>https://graham.se7enx.com/the-exponential-blog/opml-in-exponential-every-feed-in-one-list-every-page-as-an-outline</link>
@@ -103,30 +127,6 @@
       <source url="https://www.niemanlab.org/">Nieman Journalism Lab</source>
       <pubDate>Thu, 10 Dec 2026 17:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/</guid>
-    </item>
-    <item>
-      <title>W3C opens a new ActivityPub draft for decentralized social publishing</title>
-      <link>https://www.w3.org/news/2026/first-public-working-draft-activitypub/</link>
-      <description>The W3C Social Web Working Group published a First Public Working Draft of ActivityPub, covering both client-to-server publishing and federated server-to-server delivery. A fresh standards-track draft gives implementers a shared place to improve the protocol behind much of the independent social web.</description>
-      <source url="https://www.w3.org/">W3C</source>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">https://www.w3.org/news/2026/first-public-working-draft-activitypub/#first-public-working-draft</guid>
-    </item>
-    <item>
-      <title>Podcast podroll data shows which shows creators recommend</title>
-      <link>https://podnews.net/podcasts/recommendations</link>
-      <description>Podnews published a continuously updated view of recommendations embedded in open podcast RSS. The rankings turn podroll metadata into a useful discovery map, showing which shows are most often recommended and which feeds make the most recommendations—a concrete example of creator-controlled discovery built into syndication.</description>
-      <source url="https://podnews.net/">Podnews</source>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">https://podnews.net/podcasts/recommendations#2026-12-10</guid>
-    </item>
-    <item>
-      <title>Bridgy Fed expands cross-network sharing to events and short videos</title>
-      <link>https://blog.anew.social/bridging-short-form-video-and-events/</link>
-      <description>A New Social says Bridgy Fed now carries event invitations, RSVPs and short-form video between AT Protocol services and the fediverse. The expansion lets builders reach audiences across incompatible networks without forcing users onto one platform, extending the bridge beyond posts and long-form articles.</description>
-      <source url="https://anew.social/">A New Social</source>
-      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">https://blog.anew.social/bridging-short-form-video-and-events/#2026-12-04</guid>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/personal.xml</link>
     <description>Noteworthy articles from across the web.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 13:21:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:05:29 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/personal.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>A website-archiving guide explains why a mirror and a WARC solve different problems</title>
+      <link>https://mesharc.dev/blog/how-to-archive-a-website</link>
+      <description>This hands-on comparison covers wget, HTTrack, ArchiveBox, Browsertrix, the Wayback Machine and managed services. Especially useful for a large static mirror: wget can create browsable files and a preservation-grade WARC in one run, but WARC output disables timestamping. The article tests deduplication and explains how to verify that a seemingly complete crawl is actually complete.</description>
+      <source url="https://mesharc.dev/">MeshArc</source>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-2026-12-10-website-archiving-warc-guide</guid>
+    </item>
+    <item>
+      <title>Which refurbished mini PCs have documented Linux support?</title>
+      <link>https://datacenterdisk.com/refurbished/mini-pc-no-os</link>
+      <description>A practical survey separates “Linux will probably boot” from support a manufacturer or Canonical actually documented. Dell's OptiPlex 7070 and 7080 Micro guides explicitly list Ubuntu, while the 7060 documents Linux BIOS updates. The checklist is a useful starting point when triaging a pallet of unknown business minis before buying drives or memory.</description>
+      <source url="https://datacenterdisk.com/">Data Center Disk</source>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-2026-12-11-refurbished-mini-pc-linux-support</guid>
+    </item>
+    <item>
+      <title>December's speculative-fiction markets include lunarpunk, Gothic space and weird romance</title>
+      <link>https://timjmajor.com/2026/12/14/open-submission-calls-for-writers-december-2026/</link>
+      <description>Tim Major's monthly roundup gathers active calls with word counts, rates and deadlines. The most distinctive include Android Press seeking lunarpunk stories that reconsider darkness, a “Gothic space” podcast, a weird-fiction journal edited by Michael Kelly and an anthology about frightening creatures and the people who love them.</description>
+      <source url="https://timjmajor.com/">Tim Major</source>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-2026-12-14-speculative-fiction-submission-calls</guid>
+    </item>
     <item>
       <title>A St. Augustine donkey's archaeological afterlife becomes a children's adventure</title>
       <link>https://jaxtoday.org/2026/12/10/st-augustine-archaeology-childrens-book/</link>
@@ -103,30 +127,6 @@
       <source url="https://www.readrabbit.org/">ReadRabbit</source>
       <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="false">personal-2026-12-09-find-hidden-rss-feeds</guid>
-    </item>
-    <item>
-      <title>Universal’s 1931 Dracula and Frankenstein enter the public domain in 2027</title>
-      <link>https://apnews.com/article/878e8b7627450a545c1626f94b900dc5</link>
-      <description>The Bela Lugosi Dracula and Boris Karloff Frankenstein films reach the end of their 95-year U.S. copyright terms on January 1. The AP explains why those visual incarnations matter separately from the older public-domain novels, and surveys other 1931 works joining them, including The Good Earth, The Waves, Sanctuary and the first Joy of Cooking.</description>
-      <source url="https://apnews.com/">Associated Press</source>
-      <pubDate>Thu, 10 Dec 2026 19:52:22 GMT</pubDate>
-      <guid isPermaLink="true">https://apnews.com/article/878e8b7627450a545c1626f94b900dc5</guid>
-    </item>
-    <item>
-      <title>SPSFC publishes the field of books entered in its sixth competition</title>
-      <link>https://spsfc.space/books-received-for-spsfc-6/</link>
-      <description>The Self-Published Science Fiction Competition has posted the books received for SPSFC 6 after submissions closed November 29. The list gives authors, titles and Kindle Unlimited availability, and notes that organizers contacted entrants whose EPUB files had problems. It is a useful early map of this year’s independent science-fiction field.</description>
-      <source url="https://spsfc.space/">Self-Published Science Fiction Competition</source>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://spsfc.space/books-received-for-spsfc-6/</guid>
-    </item>
-    <item>
-      <title>ServiceNow documents a built-in route from table queries to RSS</title>
-      <link>https://www.servicenow.com/docs/r/api-reference/web-services/c_RSSFeedGenerator.html</link>
-      <description>ServiceNow’s RSS feed generator can expose filtered table lists by appending an RSS parameter to familiar list URLs. The concise documentation shows how to carry encoded queries and reference-field lookups into a feed, making it a practical bridge between instance data, monitoring tools and ordinary feed readers without building a separate endpoint.</description>
-      <source url="https://www.servicenow.com/docs/">ServiceNow Documentation</source>
-      <pubDate>Thu, 12 Mar 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.servicenow.com/docs/r/api-reference/web-services/c_RSSFeedGenerator.html</guid>
     </item>
   </channel>
 </rss>

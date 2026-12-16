@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/tech.xml</link>
     <description>Articles about software, publishing and the open web.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 13:21:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:05:29 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/tech.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Discourse joins a European push for sovereign community infrastructure</title>
+      <link>https://blog.discourse.org/2026/12/discourse-joins-open-source-consortium-selected-for-horizon-europe-funding/</link>
+      <description>Discourse says it is one of 70 open-source projects selected for a Horizon Europe grant. Starting in January, the forum platform plans to expand its self-hostable voice and video rooms and deepen Matrix integration, giving communities a more interoperable alternative to proprietary meeting and chat services.</description>
+      <source url="https://blog.discourse.org/">Discourse</source>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tech-2026-12-15-discourse-superapps-matrix</guid>
+    </item>
+    <item>
+      <title>European Parliament committee backs router freedom, but leaves a key gap</title>
+      <link>https://fsfe.org/news/2026/news-20261211-01.en.html</link>
+      <description>The European Parliament's internal-market committee recognized consumers' right to use their own routers in its Digital Networks Act opinion. The Free Software Foundation Europe welcomes the signal but says lawmakers still need a binding definition of the network termination point, the technical boundary that determines whether providers can lock customers to supplied equipment.</description>
+      <source url="https://fsfe.org/">Free Software Foundation Europe</source>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tech-2026-12-11-eu-router-freedom-opinion</guid>
+    </item>
+    <item>
+      <title>Podcasting 2.0 debates whether open RSS can withstand the video shift</title>
+      <link>https://soundnode.de/en/podcast/podcasting-2-0/folge/25871758-episode-280-cridle-tickle/</link>
+      <description>Adam Curry and Dave Jones use episode 280 to examine warnings that commercial video distribution could thin podcasting's open RSS foundation. The discussion connects access to feeds, app economics and the Podcast Index, then turns to person tags, portable identity and new webhook work—an unusually concrete tour of the pressures on open podcast infrastructure.</description>
+      <source url="https://podcastindex.org/">Podcast Index</source>
+      <pubDate>Fri, 11 Dec 2026 14:40:45 GMT</pubDate>
+      <guid isPermaLink="false">tech-2026-12-11-podcasting-2-open-rss-debate</guid>
+    </item>
     <item>
       <title>A fresh count finds RSS alive across most widely followed sites</title>
       <link>https://feeder.co/knowledge-base/rss-basics/is-rss-dead/</link>
@@ -103,30 +127,6 @@
       <source url="https://www.ebu.ch/">European Broadcasting Union</source>
       <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="false">tech-2026-12-07-ebu-leipzig-media-freedom</guid>
-    </item>
-    <item>
-      <title>AT Protocol outlines an ecosystem-wide cryptography migration</title>
-      <link>https://atproto.com/blog/post-quantum-atproto</link>
-      <description>AT Protocol says there is no known attack on the network today, but it is accelerating a planned shift away from elliptic-curve signatures and key exchange. The proposed path adds ML-DSA and ML-KEM before phasing out older algorithms, with standards work and coordination across independent services expected to take months.</description>
-      <source url="https://atproto.com/">AT Protocol</source>
-      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://atproto.com/blog/post-quantum-atproto</guid>
-    </item>
-    <item>
-      <title>Spotify cuts about 400 jobs and plans 250 more reductions</title>
-      <link>https://podnews.net/update/spotify-job-cuts-26</link>
-      <description>Podnews reports that Spotify is cutting roughly 5% of its workforce, including roles in advertising, and plans another 250 reductions in some countries next year. The company will shrink its office footprint, close its Netherlands office and reduce home working—another major retrenchment at podcasting’s largest platform.</description>
-      <source url="https://podnews.net/">Podnews</source>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://podnews.net/update/spotify-job-cuts-26</guid>
-    </item>
-    <item>
-      <title>Independent newsrooms may need shared infrastructure to stay independent</title>
-      <link>https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/</link>
-      <description>Former PRX chief Kerri Hoffman argues that editorial independence need not require every small newsroom to maintain its own technology, administration and fundraising machinery. She points to shared-service groups and public-media partnerships as ways to reduce overhead while preserving distinct reporting missions and local brands.</description>
-      <source url="https://www.niemanlab.org/">Nieman Journalism Lab</source>
-      <pubDate>Thu, 10 Dec 2026 17:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/</guid>
     </item>
   </channel>
 </rss>

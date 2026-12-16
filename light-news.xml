@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/light-news.xml</link>
     <description>Positive, lighthearted and unusual current news.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 13:21:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:05:29 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/light-news.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Surprise donkey twins become a one-in-10,000 Christmas gift</title>
+      <link>https://www.bbc.com/news/articles/cm36gl35kk98o</link>
+      <description>Welsh farmer Neil Johnson did not know his donkey Annabelle was pregnant until a nighttime check revealed two newborn sets of eyes. Twin equine pregnancies rarely reach a healthy birth, but Holly and Ivy are both thriving near Cardiff. Johnson is supplementing the smaller foal's feeding while Annabelle calmly adjusts to a family that doubled overnight.</description>
+      <source url="https://www.bbc.com/">BBC News</source>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
+      <guid isPermaLink="false">light-2026-12-16-wales-donkey-twins</guid>
+    </item>
+    <item>
+      <title>Texas firefighters lift a talkative goat from a 45-foot well</title>
+      <link>https://www.kltv.com/2026/12/11/longview-firefighters-help-rescue-goat-well-white-oak/</link>
+      <description>A young goat that tumbled into a deep dry well in White Oak, Texas, is back with its owner unharmed. Longview firefighter Daison Barragan was lowered about 45 feet, covered the animal's head to keep it calm and attached it to the rescue system. Crews completed the tricky operation in roughly 20 minutes—with plenty of commentary from the goat.</description>
+      <source url="https://www.kltv.com/">KLTV</source>
+      <pubDate>Fri, 11 Dec 2026 14:47:00 GMT</pubDate>
+      <guid isPermaLink="false">light-2026-12-11-texas-goat-well-rescue</guid>
+    </item>
+    <item>
+      <title>Church member gives a kidney to a 9-year-old boy she had never met</title>
+      <link>https://www.khou.com/article/news/health/houston-kidney-donor-organ-donation/285-653c9861-88ff-4598-822f-fd9eb1ad2f44</link>
+      <description>After Kameron Bacon's grandmother asked her church to pray for the Texas fourth grader, congregant Gayle DeBerry quietly volunteered to be tested. She proved to be a rare unrelated match and donated a kidney Dec. 2. Kameron, who had spent a year on dialysis, is now eating, playing and running around as he recovers.</description>
+      <source url="https://www.khou.com/">KHOU 11</source>
+      <pubDate>Fri, 04 Dec 2026 10:54:00 GMT</pubDate>
+      <guid isPermaLink="false">light-2026-12-04-kameron-bacon-kidney-donor</guid>
+    </item>
     <item>
       <title>At 99, a World War II veteran finishes a 70-year college journey</title>
       <link>https://www.ucf.edu/news/its-never-too-late-99-year-old-wwii-veteran-graduates-from-ucf/</link>
@@ -103,30 +127,6 @@
       <source url="https://apnews.com/">Associated Press</source>
       <pubDate>Fri, 11 Dec 2026 22:43:08 GMT</pubDate>
       <guid isPermaLink="false">light-2026-12-11-wisdom-albatross-new-nest</guid>
-    </item>
-    <item>
-      <title>Lost John le Carré novella surfaces after nearly six decades</title>
-      <link>https://apnews.com/article/779307d230c53783ab3c7f8b0fc26b39</link>
-      <description>Oxford researcher Joseph Oldham found a complete, previously unknown 1968 novella in a box of John le Carré’s papers. “The End of the Line” features George Smiley and will be published October 19, 2027, the author’s 96th birthday. The estate and le Carré’s longtime agent said they had not known the manuscript existed.</description>
-      <source url="https://apnews.com/">Associated Press</source>
-      <pubDate>Thu, 10 Dec 2026 16:55:32 GMT</pubDate>
-      <guid isPermaLink="true">https://apnews.com/article/779307d230c53783ab3c7f8b0fc26b39</guid>
-    </item>
-    <item>
-      <title>Fried bologna sandwich will lead a Tennessee holiday parade</title>
-      <link>https://apnews.com/article/a2a112981b530b0fdd1c1931b1216bf4</link>
-      <description>Leiper’s Fork named its locally famous fried bologna sandwich grand marshal of Saturday’s Christmas parade. The Tennessee town leaned into the joke after Matthew McConaughey praised the sandwich; one restaurant says sales tripled. Organizers are keeping the sandwich’s parade appearance a surprise.</description>
-      <source url="https://apnews.com/">Associated Press</source>
-      <pubDate>Thu, 10 Dec 2026 01:03:20 GMT</pubDate>
-      <guid isPermaLink="true">https://apnews.com/article/a2a112981b530b0fdd1c1931b1216bf4</guid>
-    </item>
-    <item>
-      <title>Betis fans rain stuffed animals onto the field for charity</title>
-      <link>https://sports.yahoo.com/soccer/articles/raining-stuffed-animals-champions-league-225908731.html</link>
-      <description>Real Betis supporters threw hundreds, perhaps thousands, of plush toys onto the field at halftime of a Champions League match in Seville. The annual “Lluvia de Peluches,” or “Rain of the stuffed animals,” began in 2018; the toys are collected and distributed to children through charity.</description>
-      <source url="https://apnews.com/">Associated Press</source>
-      <pubDate>Wed, 09 Dec 2026 22:59:00 GMT</pubDate>
-      <guid isPermaLink="true">https://sports.yahoo.com/soccer/articles/raining-stuffed-animals-champions-league-225908731.html</guid>
     </item>
   </channel>
 </rss>

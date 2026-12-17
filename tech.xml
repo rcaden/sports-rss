@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/tech.xml</link>
     <description>Articles about software, publishing and the open web.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:05:29 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:10:32 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/tech.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>ActivityPub 1.1 enters the W3C standards track</title>
+      <link>https://www.w3.org/TR/activitypub11/</link>
+      <description>The first public working draft of ActivityPub 1.1 advances the decentralized social protocol’s client-to-server and federation layers. The draft is explicitly unfinished, but its arrival on the W3C Recommendation track gives implementers a concrete place to debate compatibility and evolve the open social web.</description>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">acme-tech-20261217-activitypub-1-1-working-draft</guid>
+      <source url="https://www.w3.org/">World Wide Web Consortium</source>
+    </item>
+    <item>
+      <title>Journalist-built software emerges as a reporting form</title>
+      <link>https://www.niemanlab.org/2026/12/the-most-ambitious-journalism-of-the-ai-era-will-be-software/</link>
+      <description>Taylor Lorenz argues that cheaper coding tools can let reporters turn source material into searchable databases, scrapers and public-service applications. Examples include a Gmail-like interface for released emails and a Philippine infrastructure-records scraper, pointing beyond articles toward software as journalism.</description>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">acme-tech-20261217-journalist-built-software</guid>
+      <source url="https://www.niemanlab.org/">Nieman Journalism Lab</source>
+    </item>
+    <item>
+      <title>Celebrini and Stenberg make Sharks history together</title>
+      <link>https://www.nhl.com/news/san-jose-sharks-vegas-golden-knights-game-recap-december-16-2026</link>
+      <description>Macklin Celebrini and Ivar Stenberg extended simultaneous point streaks to 11 games in San Jose’s shootout win at Vegas. They are the first NHL teammates age 20 or younger to overlap for that long, surpassing Wayne Gretzky and Jari Kurri’s 10-game overlap in 1981—a clear new milestone after the Sharks pair reached nine last week.</description>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
+      <guid isPermaLink="false">acme-tech-20261217-sharks-celebrini-stenberg-11-game-streaks</guid>
+      <source url="https://www.nhl.com/">NHL.com</source>
+    </item>
     <item>
       <title>Discourse joins a European push for sovereign community infrastructure</title>
       <link>https://blog.discourse.org/2026/12/discourse-joins-open-source-consortium-selected-for-horizon-europe-funding/</link>
@@ -104,29 +128,6 @@
       <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="false">tech-2026-12-02-ios-browser-competition-dma</guid>
     </item>
-    <item>
-      <title>Open-file interoperability letter draws dozens of tool makers</title>
-      <link>https://interoperable.md/</link>
-      <description>A competing “Interoperable Context” letter argues that real portability begins with user-controlled files, not permissioned access to vendor data. It names plain text, Markdown, JSON, CSV and SQLite as formats multiple tools can read and write without a committee’s approval. The public signers list quickly grew to dozens of products, turning “file over app” into a concrete ecosystem test.</description>
-      <source url="https://interoperable.md/">Interoperable Context</source>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-2026-12-08-interoperable-context-open-files</guid>
-    </item>
-    <item>
-      <title>Video platforms are thinning podcasting’s open RSS layer</title>
-      <link>https://thetube.news/platforms/podcasting-week-video-gains-ground-open-rss-feed-looks-thinner</link>
-      <description>The Tube connects three developments: Instagram launched a native video podcast, Spotify promoted video engagement while cutting staff, and research found many top shows lack public RSS feeds. The pattern matters because a show without an open feed cannot move freely among podcast apps. Podcasting is gaining video reach while surrendering some of the distribution independence that made it distinctive.</description>
-      <source url="https://thetube.news/">The Tube</source>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-2026-12-10-video-podcasts-open-rss-thins</guid>
-    </item>
-    <item>
-      <title>European broadcasters join a media-freedom pledge</title>
-      <link>https://www.ebu.ch/news/2026/12/ebu-signs-the-leipzig-appeal-for-media-freedom-and-independence</link>
-      <description>The European Broadcasting Union joined the Leipzig Appeal for the Freedom and Independence of the Media, bringing its coalition above 100 organizations. Signers pledge to defend open access to information, reject political and economic interference, promote transparency and media literacy, and speak publicly against attacks on independent journalism.</description>
-      <source url="https://www.ebu.ch/">European Broadcasting Union</source>
-      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-2026-12-07-ebu-leipzig-media-freedom</guid>
-    </item>
+
   </channel>
 </rss>

@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>Three noteworthy sports stories.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:05:29 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:10:32 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/rss.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Nuggets trade Aaron Gordon to Clippers in five-player deal</title>
+      <link>https://www.wsbtv.com/sports/nuggets-agree-trade/YNLP3ZHBQM5LVO5JLC6GDIJL74/</link>
+      <description>Denver broke up part of its 2023 championship core by sending Aaron Gordon and two draft picks to the Clippers for Rui Hachimura, Kris Dunn and Derrick Jones Jr. Gordon, a two-way anchor during the Nuggets' title run, gives Los Angeles another proven playoff forward while Denver adds depth and flexibility.</description>
+      <source url="https://apnews.com/">Associated Press</source>
+      <pubDate>Thu, 17 Dec 2026 04:13:00 GMT</pubDate>
+      <guid isPermaLink="false">sports-2026-12-16-aaron-gordon-clippers-trade</guid>
+    </item>
+    <item>
+      <title>FIFA rejects 64-team plan and keeps 2030 World Cup at 48</title>
+      <link>https://www.local10.com/sports/2026/12/16/fifa-shuts-down-plan-for-64-team-2030-world-cup-with-entry-quotas-agreed-for-48/</link>
+      <description>FIFA confirmed that the centennial 2030 World Cup will remain a 48-team tournament, ending a proposal to expand it to 64. The governing council also approved regional qualifying quotas for an edition staged across Spain, Portugal and Morocco, with opening centenary matches in Uruguay, Argentina and Paraguay.</description>
+      <source url="https://apnews.com/">Associated Press</source>
+      <pubDate>Wed, 16 Dec 2026 15:12:00 GMT</pubDate>
+      <guid isPermaLink="false">sports-2026-12-16-fifa-2030-world-cup-48-teams</guid>
+    </item>
+    <item>
+      <title>Scottie Scheffler matches Tiger Woods with fifth straight player-of-year award</title>
+      <link>https://www.pgatour.com/article/news/latest/2026/12/16/scottie-scheffler-named-2026-pga-tour-player-of-the-year%2C--kristoffer-reitan-voted-rookie-of-the-year</link>
+      <description>Scheffler won the PGA Tour's Jack Nicklaus Award for a fifth consecutive season, matching Tiger Woods for the longest streak since the honor began in 1990. The world No. 1 won three official events in 2026, including the FedExCup at the Tour Championship. Norway's Kristoffer Reitan was voted rookie of the year.</description>
+      <source url="https://www.pgatour.com/">PGA Tour</source>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">sports-2026-12-16-scheffler-fifth-player-year</guid>
+    </item>
     <item>
       <title>House passes sweeping college-sports overhaul after revising athlete rules</title>
       <link>https://www.cbsnews.com/news/house-passes-protect-college-sports-act/</link>
@@ -103,30 +127,6 @@
       <source url="https://www.ufc.com/">UFC</source>
       <pubDate>Sun, 13 Dec 2026 06:00:00 GMT</pubDate>
       <guid isPermaLink="false">sports-2026-12-13-diego-lopes-oliveira-ufc-335</guid>
-    </item>
-    <item>
-      <title>Anthony Joshua outpoints Tyson Fury to reclaim heavyweight title</title>
-      <link>https://www.reuters.com/sports/joshua-outpoints-fury-heavyweight-battle-britain-2026-12-12/</link>
-      <description>Anthony Joshua beat Tyson Fury by majority decision in Cardiff to win the vacant WBA “super” heavyweight belt and become a three-time world champion. Two judges scored the long-awaited all-British bout 116-112 for Joshua; the third had it 114-114. The 12-round fight drew boos for frequent clinching, but Joshua controlled it with cleaner, more precise work.</description>
-      <source url="https://www.reuters.com/">Reuters</source>
-      <pubDate>Sat, 12 Dec 2026 02:59:59 GMT</pubDate>
-      <guid isPermaLink="false">sports-2026-12-12-joshua-fury-heavyweight-title</guid>
-    </item>
-    <item>
-      <title>Celtics finish NBA Cup run by beating Spurs 94-84</title>
-      <link>https://www.nba.com/game/0062600001</link>
-      <description>One day after reaching the final at Hinkle Fieldhouse, Boston completed the job with a 94-84 victory over San Antonio for the NBA Cup. Paul George scored 22, Derrick White added 19 and the Celtics held the Spurs to 84 points. Victor Wembanyama had 30 points and 14 rebounds, but Boston answered every late San Antonio run.</description>
-      <source url="https://www.nba.com/">NBA</source>
-      <pubDate>Sat, 12 Dec 2026 04:22:00 GMT</pubDate>
-      <guid isPermaLink="false">sports-2026-12-11-celtics-win-nba-cup</guid>
-    </item>
-    <item>
-      <title>Netflix wins U.S. rights to the 2030 and 2034 men’s World Cups</title>
-      <link>https://apnews.com/article/a6b8a97a87f50a16f09a32ae26b90735</link>
-      <description>Netflix won U.S. English- and Spanish-language rights to the 2030 and 2034 men’s World Cups, three people familiar with the negotiations told The Associated Press. The New York Post first reported the deal. AP said the winning bid was valued at $3.75 billion to $4 billion, shifting soccer’s biggest event from Fox to a subscription streaming service.</description>
-      <source url="https://apnews.com/">Associated Press</source>
-      <pubDate>Fri, 11 Dec 2026 17:18:01 GMT</pubDate>
-      <guid isPermaLink="false">sports-2026-12-11-netflix-world-cup-rights</guid>
     </item>
   </channel>
 </rss>

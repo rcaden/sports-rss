@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/personal.xml</link>
     <description>Noteworthy articles from across the web.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:05:29 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:10:32 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/personal.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Duke maps the monster class entering the public domain in 2027</title>
+      <link>https://cspd.law.duke.edu/publicdomainday/2027</link>
+      <description>Jennifer Jenkins and James Boyle survey the U.S. works opening on Jan. 1: 1931 books and films including Frankenstein, Dracula, City Lights, Babar and the first literary Shadow, plus 1926 recordings. The guide separates reusable works from trademarks and later character elements.</description>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">acme-personal-20261217-public-domain-2027-duke</guid>
+      <source url="https://cspd.law.duke.edu/">Duke Center for the Study of the Public Domain</source>
+    </item>
+    <item>
+      <title>Google explains how canonical URLs consolidate duplicate pages</title>
+      <link>https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls</link>
+      <description>Google’s updated guide ranks redirects and rel=canonical as strong signals, sitemap inclusion as weaker, and recommends linking internally to the canonical version. It is a practical checklist for preventing mirrors, parameters and alternate formats from competing with the page a publisher wants indexed.</description>
+      <pubDate>Fri, 10 Jul 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">acme-personal-20261217-google-canonical-urls</guid>
+      <source url="https://developers.google.com/search/">Google Search Central</source>
+    </item>
+    <item>
+      <title>A practical field guide to buying a used Microsoft Surface</title>
+      <link>https://swappa.com/blog/used-microsoft-surface-buyers-guide/</link>
+      <description>Swappa sorts the Surface Pro, Laptop and Go lines by use case, then flags the details that turn a bargain into a headache: Intel versus Arm compatibility, detachable keyboards sold separately, battery wear, chargers, pens and Windows support dates. Current used-price examples make the tradeoffs concrete.</description>
+      <pubDate>Mon, 05 Oct 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">acme-personal-20261217-used-microsoft-surface-guide</guid>
+      <source url="https://swappa.com/blog/">Swappa Blog</source>
+    </item>
     <item>
       <title>A website-archiving guide explains why a mirror and a WARC solve different problems</title>
       <link>https://mesharc.dev/blog/how-to-archive-a-website</link>
@@ -104,29 +128,6 @@
       <pubDate>Mon, 09 Mar 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="false">personal-2026-03-09-idigstaug-archaeology-database</guid>
     </item>
-    <item>
-      <title>OpenSource.net says it republished only selected Opensource.com material</title>
-      <link>https://opensource.net/welcome-to-opensource-net/</link>
-      <description>The Open Source Initiative’s launch post clarifies the relationship between the two sites: Red Hat supported OpenSource.net and helped it republish selected Opensource.com articles, not the entire archive. It also says Opensource.com produced about 10,000 articles over 12 years. That makes this a useful primary-source benchmark for judging how much remains available only on the old domain.</description>
-      <source url="https://opensource.net/">OpenSource.net</source>
-      <pubDate>Thu, 14 Sep 2023 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-2026-12-12-opensource-net-selected-archive</guid>
-    </item>
-    <item>
-      <title>St. Augustine’s colonial donkey becomes a children’s book hero</title>
-      <link>https://jaxtoday.org/2026/12/10/st-augustine-archaeology-childrens-book/</link>
-      <description>“Diego the Donkey” turns an archaeological find on Anastasia Island into a chapter book for ages 8–12. City archaeologist Katherine Sims and educator Mike Thomin based the story on a carefully buried 17th-century donkey believed to have hauled material for the Castillo de San Marcos. The history and archaeology are factual, though the hero’s-journey narrative takes creative liberties.</description>
-      <source url="https://jaxtoday.org/">Jacksonville Today</source>
-      <pubDate>Thu, 10 Dec 2026 16:11:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-2026-12-10-st-augustine-diego-donkey-book</guid>
-    </item>
-    <item>
-      <title>A practical field guide finds hidden RSS feeds</title>
-      <link>https://www.readrabbit.org/blog/find-rss-feed</link>
-      <description>ReadRabbit tests a sensible five-step process for finding a site’s feed: paste the homepage into a reader, try common platform paths, look for a visible link, inspect page source for RSS or Atom autodiscovery and search the web. Its December 9 table verifies current feed paths for WordPress, Blogger, Substack, Medium, Ghost, Tumblr, YouTube, Mastodon, Bluesky and GitHub releases.</description>
-      <source url="https://www.readrabbit.org/">ReadRabbit</source>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-2026-12-09-find-hidden-rss-feeds</guid>
-    </item>
+
   </channel>
 </rss>

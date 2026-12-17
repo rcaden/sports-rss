@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/light-news.xml</link>
     <description>Positive, lighthearted and unusual current news.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:05:29 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:10:32 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/light-news.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Missing dachshund returns to lead family to four newborn puppies</title>
+      <link>https://www.abc.net.au/news/2026-12-16/sa-dachshund-adelaide-hills-missing-pile-of-sticks-with-puppies/107507794</link>
+      <description>After disappearing for about 24 hours in South Australia's Adelaide Hills, seven-year-old dachshund Pepper came home and guided her owner to a neighboring stick pile. Inside were four puppies she had delivered overnight. Firefighters carefully moved the newborns, and the reunited family is doing well.</description>
+      <source url="https://www.abc.net.au/news/">ABC News Australia</source>
+      <pubDate>Wed, 16 Dec 2026 07:38:00 GMT</pubDate>
+      <guid isPermaLink="false">light-2026-12-16-pepper-dachshund-four-puppies</guid>
+    </item>
+    <item>
+      <title>Camera traps follow a rare all-white panda into adulthood</title>
+      <link>https://onlinelibrary.wiley.com/doi/10.1002/ece3.74724</link>
+      <description>Researchers in China's Wolong reserve tracked an all-white wild giant panda for seven years with 135 infrared cameras. First photographed as a young animal in 2019, it has now reached adulthood—the first peer-reviewed record of such a panda surviving that long in the wild. The cameras also found a second white cub in 2024.</description>
+      <source url="https://onlinelibrary.wiley.com/journal/20457758">Ecology and Evolution</source>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">light-2026-12-10-white-panda-survives-adulthood</guid>
+    </item>
+    <item>
+      <title>Karachi rescuer turns his motorbike into a one-man animal ambulance</title>
+      <link>https://news.mongabay.com/2026/12/how-a-one-man-motorcycle-ambulance-helps-save-karachi-wildlife-strays-interview-with-syed-faisal/</link>
+      <description>Since 2019, Syed Faisal has crossed Karachi by motorcycle to give first aid to injured cats, dogs, owls, snakes and other urban wildlife. He says the round-the-clock service has rescued more than 500 animals. The bike carries medicine and a cage, letting one volunteer reach emergencies that larger vehicles cannot.</description>
+      <source url="https://news.mongabay.com/">Mongabay</source>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">light-2026-12-16-karachi-motorcycle-animal-ambulance</guid>
+    </item>
     <item>
       <title>Surprise donkey twins become a one-in-10,000 Christmas gift</title>
       <link>https://www.bbc.com/news/articles/cm36gl35kk98o</link>
@@ -103,30 +127,6 @@
       <source url="https://www.mpi-halle.mpg.de/">Max Planck Institute of Microstructure Physics</source>
       <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="false">light-news-2026-12-10-christmascene-molecule</guid>
-    </item>
-    <item>
-      <title>Yo-Yo Ma surprises Michigan students with music and questions</title>
-      <link>https://apnews.com/article/db5c12786a64e667e1b0a19e70d758e1</link>
-      <description>Yo-Yo Ma appeared on a University of Michigan walkway with his cello and a whiteboard, playing an impromptu concert and answering students’ questions on their final day of fall classes. He joined them for “The Victors” and wished them a holiday full of food and sleep. The visit followed a newly announced three-season partnership with the university’s musical society.</description>
-      <source url="https://apnews.com/">Associated Press</source>
-      <pubDate>Sat, 12 Dec 2026 02:33:22 GMT</pubDate>
-      <guid isPermaLink="false">light-2026-12-12-yo-yo-ma-michigan-surprise</guid>
-    </item>
-    <item>
-      <title>Hip-hop shapes every class at a new Bronx high school</title>
-      <link>https://apnews.com/article/77200c981cf11b7a4c3b2f1a5be6c44d</link>
-      <description>The Bronx School of Hip Hop opened with 75 freshmen and a curriculum that connects the culture to every subject. Geometry draws on turntables and graffiti, biology references break dancing and English pairs “Lord of the Flies” with Bronx gang history. The school is not a performing-arts academy; its founders hope familiar culture will improve engagement and attendance.</description>
-      <source url="https://apnews.com/">Associated Press</source>
-      <pubDate>Sat, 12 Dec 2026 02:28:40 GMT</pubDate>
-      <guid isPermaLink="false">light-2026-12-12-bronx-hip-hop-high-school</guid>
-    </item>
-    <item>
-      <title>Wisdom the 75-year-old albatross builds another nest</title>
-      <link>https://apnews.com/article/646731ead82f0d3abb03ade0481284b4</link>
-      <description>Wisdom, believed to be the world’s oldest wild bird, has returned to Midway Atoll and was seen building a nest cup with a new partner. The Laysan albatross was first banded after laying an egg in 1956 and may have hatched as many as 30 chicks. Biologists hope her nest-building and preening mean that, at least 75 years old, she will lay again.</description>
-      <source url="https://apnews.com/">Associated Press</source>
-      <pubDate>Fri, 11 Dec 2026 22:43:08 GMT</pubDate>
-      <guid isPermaLink="false">light-2026-12-11-wisdom-albatross-new-nest</guid>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/personal.xml</link>
     <description>Noteworthy articles from across the web.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 13:10:32 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:13:19 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/personal.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Apple’s checklist exposes hidden problems in a used iPhone</title>
+      <link>https://support.apple.com/en-us/104999</link>
+      <description>Apple’s official preowned-iPhone checklist covers return policy, Activation Lock, parts and service history, battery health, carrier lock, cameras, buttons, speakers, microphones and display. It is a practical inspection sequence for finding trouble before loading personal data or committing to the device.</description>
+      <pubDate>Mon, 16 Mar 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-apple-used-iphone-checklist-2026</guid>
+      <source url="https://support.apple.com/">Apple Support</source>
+    </item>
+    <item>
+      <title>Image Comics records Captain Tootsie’s Savage Dragon return</title>
+      <link>https://imagecomics.com/comics/releases/savage-dragon-241</link>
+      <description>Image Comics’ page for Savage Dragon #241 documents Erik Larsen’s revival of Golden Age product pitchman Captain Tootsie. The former candy-advertising hero reappears as a government operative sent to Toronto to capture Malcolm Dragon—a useful primary-source trail for anyone tracing public-domain characters into modern comics.</description>
+      <pubDate>Wed, 02 Jan 2019 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-captain-tootsie-savage-dragon-241</guid>
+      <source url="https://imagecomics.com/">Image Comics</source>
+    </item>
+    <item>
+      <title>DC revisits the strange inventions of Fleischer’s Superman cartoons</title>
+      <link>https://www.dc.com/blog/2023/03/08/max-fleischer-s-superman-1941-1943</link>
+      <description>DC’s historical survey of the 1941–43 Fleischer Superman shorts highlights their cinematic animation, the Mechanical Monsters, Arctic Giant and Bulleteers, and the series’ lasting visual influence. It is a concise map of original screen creations that grew around a comic-book character during animation’s Golden Age.</description>
+      <pubDate>Wed, 08 Mar 2023 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-dc-fleischer-superman-1941-1943</guid>
+      <source url="https://www.dc.com/">DC</source>
+    </item>
     <item>
       <title>Duke maps the monster class entering the public domain in 2027</title>
       <link>https://cspd.law.duke.edu/publicdomainday/2027</link>
@@ -104,30 +128,7 @@
       <pubDate>Wed, 18 Nov 2026 14:00:00 GMT</pubDate>
       <guid isPermaLink="false">personal-2026-11-18-jacksonville-navy-town-history</guid>
     </item>
-    <item>
-      <title>The Captain Marvel case turned on forgotten copyright notices</title>
-      <link>https://law.justia.com/cases/federal/appellate-courts/F2/191/594/91314/</link>
-      <description>The 1951 appeals opinion in National Comics v. Fawcett is unusually revealing copyright archaeology. It explains how newspaper syndication without proper notices could forfeit protection for individual Superman strips, while rejecting Fawcett’s broader claim that those lapses destroyed the character’s copyrights altogether.</description>
-      <source url="https://law.justia.com/">Justia</source>
-      <pubDate>Thu, 30 Aug 1951 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-1951-08-30-national-comics-fawcett-copyright-opinion</guid>
-    </item>
-    <item>
-      <title>How science-fiction APAs made private print communities</title>
-      <link>https://journals.sagepub.com/doi/full/10.1177/27538702231151625</link>
-      <description>Will Straw’s open-access history draws on his own 1970s participation and the UC Riverside fanzine collection to explain how amateur press associations bundled members’ publications. It is especially good on club APAs such as Apa-F, Apa-L and Minneapa, which joined mimeographed conversation to local fan-club life.</description>
-      <source url="https://journals.sagepub.com/">DIY, Alternative Cultures &amp; Society</source>
-      <pubDate>Tue, 31 Jan 2023 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-2023-01-31-science-fiction-amateur-press-associations</guid>
-    </item>
-    <item>
-      <title>St. Augustine archaeology database opens field records and maps</title>
-      <link>https://www.floridamuseum.ufl.edu/science/archaeologists-upload-the-history-of-north-americas-oldest-colonial-city/</link>
-      <description>The Florida Museum’s iDigStAug project puts thousands of artifacts from three colonial household sites online with photographs, reports, handwritten field notes and high-resolution maps. Searches can isolate beads, Spanish pottery, Native American ceramics and other evidence of everyday life in the city’s multicultural colonial households.</description>
-      <source url="https://www.floridamuseum.ufl.edu/">Florida Museum of Natural History</source>
-      <pubDate>Mon, 09 Mar 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-2026-03-09-idigstaug-archaeology-database</guid>
-    </item>
+
 
   </channel>
 </rss>

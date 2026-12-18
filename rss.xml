@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>Three noteworthy sports stories.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 13:10:32 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:13:19 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/rss.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>MLB lockout talks end for 2026 without touching the salary-cap fight</title>
+      <link>https://apnews.com/article/389dc399188b8fc2bc3b04b4c1024098</link>
+      <description>Major League Baseball and the players’ association finished their last scheduled bargaining session of 2026 without discussing the owners’ first salary-cap proposal since the 1994-95 strike. AP baseball writer Ronald Blum reports talks will resume in January, with spring training scheduled for Feb. 9 and opening day March 24.</description>
+      <pubDate>Thu, 17 Dec 2026 20:24:29 GMT</pubDate>
+      <guid isPermaLink="false">acme-sports-20261218-mlb-lockout-bargaining-pause</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
+    <item>
+      <title>Judge clears Texas Tech quarterback to play in the CFP</title>
+      <link>https://www.wowt.com/2026/12/18/texas-tech-qb-thomas-castellanos-gets-court-order-allowing-him-play-cfp-game/</link>
+      <description>A Lubbock County judge issued a temporary restraining order allowing Thomas Castellanos to face Miami in Texas Tech’s first-round playoff game. The CFP said the Red Raiders would not risk forfeiture while the order remains in force. AP writer Eric Olson reports the eligibility dispute returns for a Dec. 31 injunction hearing.</description>
+      <pubDate>Fri, 18 Dec 2026 09:27:00 GMT</pubDate>
+      <guid isPermaLink="false">acme-sports-20261218-castellanos-cfp-court-order</guid>
+      <source url="https://www.wowt.com/">WOWT</source>
+    </item>
+    <item>
+      <title>Cooper Flagg joins the NBA’s teenage triple-double club</title>
+      <link>https://abcnews.com/Sports/wireStory/cooper-flagg-gets-career-triple-double-age-19-139027473</link>
+      <description>Dallas rookie Cooper Flagg totaled 19 points, 13 rebounds and 13 assists against Philadelphia, becoming the sixth teenager in NBA history with a triple-double. The milestone came despite 10 turnovers and a 111-108 Mavericks loss; LeBron James, who never recorded one as a teenager, praised Flagg afterward.</description>
+      <pubDate>Fri, 18 Dec 2026 04:12:00 GMT</pubDate>
+      <guid isPermaLink="false">acme-sports-20261218-cooper-flagg-teen-triple-double</guid>
+      <source url="https://abcnews.com/">ABC News</source>
+    </item>
     <item>
       <title>Nuggets trade Aaron Gordon to Clippers in five-player deal</title>
       <link>https://www.wsbtv.com/sports/nuggets-agree-trade/YNLP3ZHBQM5LVO5JLC6GDIJL74/</link>
@@ -104,29 +128,6 @@
       <pubDate>Sun, 13 Dec 2026 23:30:00 GMT</pubDate>
       <guid isPermaLink="false">sports-2026-12-13-lsu-upsets-houston</guid>
     </item>
-    <item>
-      <title>Jeremiah Smith wins the Heisman Trophy</title>
-      <link>https://www.heisman.com/articles/ohio-state-wide-receiver-jeremiah-smith-wins-2026-heisman-trophy/</link>
-      <description>Ohio State wide receiver Jeremiah Smith won the 2026 Heisman Trophy with 618 first-place votes. He led the nation with 1,572 receiving yards and a Big Ten-record 20 touchdown catches. Smith is the sixth full-time receiver to win the award, and Ohio State’s eighth Heisman ties USC for the most by any school.</description>
-      <source url="https://www.heisman.com/">Heisman Trophy</source>
-      <pubDate>Sat, 12 Dec 2026 20:16:00 GMT</pubDate>
-      <guid isPermaLink="false">sports-2026-12-12-jeremiah-smith-heisman</guid>
-    </item>
-    <item>
-      <title>Vancouver and New England advance to MLS Cup</title>
-      <link>https://www.mlssoccer.com/news/who-s-left-audi-2026-mls-cup-playoffs-teams-matchups-results</link>
-      <description>Vancouver and New England won their conference finals 2-0 and will meet for MLS Cup on December 18 at BC Place. Brian White scored both Whitecaps goals against St. Louis, while Alhassan Yusuf and Peyton Miller sent the Revolution to their sixth league final. Vancouver is seeking its first MLS championship.</description>
-      <source url="https://www.mlssoccer.com/">MLSsoccer.com</source>
-      <pubDate>Sun, 13 Dec 2026 07:00:00 GMT</pubDate>
-      <guid isPermaLink="false">sports-2026-12-13-vancouver-new-england-mls-cup</guid>
-    </item>
-    <item>
-      <title>Diego Lopes knocks out Charles Oliveira in 58 seconds</title>
-      <link>https://www.ufc.com/index.php/news/ufc-335-oliveira-vs-lopes-results</link>
-      <description>Diego Lopes stopped Charles Oliveira 58 seconds into the first round at UFC 335 in Las Vegas, taking the ceremonial BMF title in the final UFC event of 2026. In the co-main event, Alex Pereira knocked out Sergei Pavlovich in the second round of their heavyweight fight.</description>
-      <source url="https://www.ufc.com/">UFC</source>
-      <pubDate>Sun, 13 Dec 2026 06:00:00 GMT</pubDate>
-      <guid isPermaLink="false">sports-2026-12-13-diego-lopes-oliveira-ufc-335</guid>
-    </item>
+
   </channel>
 </rss>

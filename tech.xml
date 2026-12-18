@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/tech.xml</link>
     <description>Articles about software, publishing and the open web.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 13:10:32 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:13:19 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/tech.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Podcast platforms get one consistent set of web badges</title>
+      <link>https://podnews.net/update/buttons-and-badges</link>
+      <description>Podlink’s Nathan Gathright updated a free set of consistent podcast badges and app icons, with editable calls to action, flat and liquid-glass styles, and the refreshed Apple Podcasts mark. Podnews adopted the set across its own site—a small, useful bit of open-web infrastructure for shows distributed through many RSS apps.</description>
+      <pubDate>Thu, 17 Dec 2026 12:13:00 GMT</pubDate>
+      <guid isPermaLink="false">tech-podlink-consistent-podcast-badges-2026</guid>
+      <source url="https://podnews.net/">Podnews</source>
+    </item>
+    <item>
+      <title>A fresh census finds RSS alive on 942 of 1,000 leading sites</title>
+      <link>https://feeder.co/knowledge-base/rss-basics/is-rss-dead/</link>
+      <description>Feeder checked the 1,000 most-followed websites and found working RSS on 942, including major newsrooms and services that generate feeds quietly. The article also documents notable losses and explains why feeds remain essential to podcast apps and independent reading even when publishers hide the familiar orange icon.</description>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tech-feeder-state-of-rss-2026</guid>
+      <source url="https://feeder.co/">Feeder</source>
+    </item>
+    <item>
+      <title>Video platforms are thinning podcasting’s open RSS layer</title>
+      <link>https://thetube.news/platforms/podcasting-week-video-gains-ground-open-rss-feed-looks-thinner</link>
+      <description>The Tube connects several developments—Instagram’s new video show, Spotify’s video push and research showing many leading podcasts lack public feeds—to a larger migration toward platform-bound distribution. Its concise analysis frames the interoperability cost when “podcast” increasingly means video inside a single company’s app.</description>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tech-video-podcasting-open-rss-thinner-2026</guid>
+      <source url="https://thetube.news/">The Tube</source>
+    </item>
     <item>
       <title>ActivityPub 1.1 enters the W3C standards track</title>
       <link>https://www.w3.org/TR/activitypub11/</link>
@@ -104,30 +128,7 @@
       <pubDate>Sat, 12 Dec 2026 06:00:00 GMT</pubDate>
       <guid isPermaLink="false">tech-2026-12-12-sharks-kings-celebrini-stenberg</guid>
     </item>
-    <item>
-      <title>PortableWeb 0.2 packages interactive sites into user-controlled files</title>
-      <link>https://www.w3.org/community/portableweb/</link>
-      <description>The W3C Portable Web Content Format Community Group published draft version 0.2 of its .pweb format on December 12. The specification bundles an interactive site, its manifest and user data into a self-contained file that can run on desktop, mobile or offline without a server, app store or deployment pipeline. Version 0.2 adds storage declarations and site-based permissions while retaining compatibility with 0.1 bundles.</description>
-      <source url="https://www.w3.org/">W3C Community Groups</source>
-      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-2026-12-12-portableweb-0-2</guid>
-    </item>
-    <item>
-      <title>Press Freedom Tracker documents a coordinated campaign against U.S. newsrooms</title>
-      <link>https://pressfreedomtracker.us/blog/the-campaign-to-control-the-news/</link>
-      <description>The U.S. Press Freedom Tracker’s December 10 annual report says attacks on journalists in 2026 moved beyond hostile rhetoric into institutional retaliation. It documents revoked credentials, search warrants, investigations and selective access, including the reassignment of a reporter’s White House pool place after he questioned the president. The report argues these incidents form a systemic effort to control who gathers and publishes news.</description>
-      <source url="https://pressfreedomtracker.us/">U.S. Press Freedom Tracker</source>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-2026-12-10-us-press-freedom-tracker-report</guid>
-    </item>
-    <item>
-      <title>Browser competition on iOS remains blocked 1,000 days after EU deadline</title>
-      <link>https://open-web-advocacy.org/blog/1000-days-past-the-dma-deadline-why-are-we-still-waiting-for-browser-competition/</link>
-      <description>Open Web Advocacy says no browser vendor has been able to move existing EU users from Apple’s WebKit engine to its own, despite the Digital Markets Act compliance deadline passing 1,000 days earlier. The group argues Apple’s technical and contractual barriers prevent effective browser choice and limit the web’s capabilities on iOS, while the European Commission now calls browser competition a priority.</description>
-      <source url="https://open-web-advocacy.org/">Open Web Advocacy</source>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-2026-12-02-ios-browser-competition-dma</guid>
-    </item>
+
 
   </channel>
 </rss>

@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/light-news.xml</link>
     <description>Positive, lighthearted and unusual current news.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 13:10:32 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:13:19 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/light-news.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Flashlight crowds send nightly “sweet dreams” to children in a hospital</title>
+      <link>https://apnews.com/article/4acfc3ce085ec82d3737b208dab18448</link>
+      <description>Hundreds gather outside Corewell Health Children’s near Detroit for a synchronized 10-minute flashlight show that pediatric patients answer from their windows. The Moonbeams for Sweet Dreams tradition runs nightly through Dec. 23; Scout troops, firefighters, bus drivers, choirs and former patients’ families have joined in.</description>
+      <pubDate>Thu, 17 Dec 2026 23:25:37 GMT</pubDate>
+      <guid isPermaLink="false">acme-light-20261218-moonbeams-sweet-dreams-hospital</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
+    <item>
+      <title>Airport crew gives a lost stuffed otter a first-class trip home</title>
+      <link>https://apnews.com/article/d02cfe3c02cdfbe44b47a9b152fe3481</link>
+      <description>After mechanic Kolton Reis found Pinky Galaxy outside Bismarck Airport, staff photographed the stuffed otter “working” on forklifts, runways and aircraft while searching for her owner. A volunteer pilot then flew Pinky 45 minutes to reunite her with 5-year-old Sophie, complete with airport souvenirs.</description>
+      <pubDate>Wed, 16 Dec 2026 19:23:30 GMT</pubDate>
+      <guid isPermaLink="false">acme-light-20261218-pinky-stuffed-otter-airport-home</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
+    <item>
+      <title>Students put Al Plowcino and Dolly Plowton on snow duty</title>
+      <link>https://apps.itd.idaho.gov/Apps/MediaManagerMVC/pressrelease/Preview/13098</link>
+      <description>Idaho transportation workers chose 12 student-submitted names for working snowplows after 668 anonymous votes. The winners include Al Plowcino, Dolly Plowton, Scoop Dawg, MissSnowItAll and two different versions of Mike Wazowski. The names will appear on trucks in all six highway districts.</description>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">acme-light-20261218-idaho-snowplow-names</guid>
+      <source url="https://itd.idaho.gov/">Idaho Transportation Department</source>
+    </item>
     <item>
       <title>Missing dachshund returns to lead family to four newborn puppies</title>
       <link>https://www.abc.net.au/news/2026-12-16/sa-dachshund-adelaide-hills-missing-pile-of-sticks-with-puppies/107507794</link>
@@ -104,29 +128,6 @@
       <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="false">light-2026-12-10-wales-rare-wetland-spiders</guid>
     </item>
-    <item>
-      <title>Belgian cat museum gives shelter cats a grand second home</title>
-      <link>https://abcnews.com/amp/International/wireStory/belgian-museum-celebrates-cats-past-present-purr-fect-138882782</link>
-      <description>Catland, a new museum near Brussels, traces feline history with a cat mummy, a ceiling inspired by the Sistine Chapel and cat-shaped audio guides. Its 34 resident cats come from partner shelters and roam a large indoor-outdoor sanctuary. Founder Kevy Van Belle created the museum in memory of his cat Happy.</description>
-      <source url="https://abcnews.com/">ABC News</source>
-      <pubDate>Sat, 12 Dec 2026 13:34:00 GMT</pubDate>
-      <guid isPermaLink="false">light-news-2026-12-12-belgium-catland-museum</guid>
-    </item>
-    <item>
-      <title>Escaped tiger is safely recaptured after an eight-day search</title>
-      <link>https://www.reuters.com/business/environment/tiger-that-escaped-indian-zoo-safely-recaptured-forest-minister-says-2026-12-13/</link>
-      <description>A 12-year-old tiger that escaped from a rescue center in southern India on December 5 was tranquilized and safely recaptured. Search teams used drones and elephants, while a court had halted an order permitting the animal to be killed. Tamil Nadu officials said the tiger will receive care and the center’s security will be upgraded.</description>
-      <source url="https://www.reuters.com/">Reuters</source>
-      <pubDate>Sun, 13 Dec 2026 04:36:26 GMT</pubDate>
-      <guid isPermaLink="false">light-news-2026-12-13-india-tiger-recaptured</guid>
-    </item>
-    <item>
-      <title>Scientists build a Christmas tree from one molecule</title>
-      <link>https://www.mpi-halle.mpg.de/christmascene</link>
-      <description>An international research team created “Christmascene,” a fir-tree-shaped molecule made of 39 carbon atoms and standing about one nanometer tall. An atomic force microscope revealed its branches, while a scanning tunneling microscope mapped electronic states that researchers turned into a tiny festive light show.</description>
-      <source url="https://www.mpi-halle.mpg.de/">Max Planck Institute of Microstructure Physics</source>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">light-news-2026-12-10-christmascene-molecule</guid>
-    </item>
+
   </channel>
 </rss>

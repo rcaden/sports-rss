@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>Three noteworthy sports stories.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:13:19 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 13:52:01 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/rss.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>BYU ends Indiana’s title defense in the CFP opener</title>
+      <link>https://abcnews.com/Sports/wireStory/bachmeier-leads-10-byu-31-21-cfp-win-139055834</link>
+      <description>Bear Bachmeier produced 242 total yards and three touchdowns, and Faletau Satuala returned an interception 100 yards as BYU beat defending champion Indiana 31-21. In its first College Football Playoff appearance, BYU advanced to a New Year’s Day Peach Bowl meeting with No. 1 Georgia.</description>
+      <pubDate>Sat, 19 Dec 2026 04:26:00 GMT</pubDate>
+      <guid isPermaLink="false">sports-byu-indiana-cfp-2026-12-18</guid>
+      <source url="https://abcnews.com/">ABC News</source>
+    </item>
+    <item>
+      <title>MLB ends special Pride Night uniforms after 2026 disputes</title>
+      <link>https://apnews.com/article/e7393ad8dda3cfd035b77a2313b9b512</link>
+      <description>Commissioner Rob Manfred told all 30 clubs that MLB will no longer permit Pride Night alterations to uniforms, hats or gear, though teams may continue the events through giveaways, ceremonies and other promotions. The Associated Press obtained the memo, which follows disputes involving Giants and Dodgers players in June.</description>
+      <pubDate>Sat, 19 Dec 2026 02:34:05 GMT</pubDate>
+      <guid isPermaLink="false">sports-mlb-pride-uniform-policy-2026</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
+    <item>
+      <title>U.S. Soccer negotiates with Roberto Martínez for men’s coaching job</title>
+      <link>https://www.sportsnet.ca/soccer/article/ap-source-roberto-martinez-in-negotiations-to-take-over-as-u-s-mens-coach/</link>
+      <description>U.S. Soccer is working on a deal with Roberto Martínez to replace Mauricio Pochettino as men’s national-team coach, a person familiar with the talks told the Associated Press. Martínez coached Belgium and Portugal at three World Cups and would take over early in the cycle leading to the 2030 tournament.</description>
+      <pubDate>Fri, 18 Dec 2026 18:19:00 GMT</pubDate>
+      <guid isPermaLink="false">sports-usmnt-roberto-martinez-talks-2026</guid>
+      <source url="https://www.sportsnet.ca/">Sportsnet</source>
+    </item>
     <item>
       <title>MLB lockout talks end for 2026 without touching the salary-cap fight</title>
       <link>https://apnews.com/article/389dc399188b8fc2bc3b04b4c1024098</link>
@@ -104,30 +128,7 @@
       <pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate>
       <guid isPermaLink="false">sports-2026-12-14-illinois-number-one-poll</guid>
     </item>
-    <item>
-      <title>Josh Allen leads Bills back from 17 down to stun Packers</title>
-      <link>https://ca.sports.yahoo.com/news/josh-allen-rallies-bills-17-045334249.html</link>
-      <description>Josh Allen scored on a 1-yard sneak with 21 seconds left as Buffalo erased a 30-13 second-half deficit and beat Green Bay 40-37. Allen threw four touchdown passes, ran for the winner and passed Jim Kelly for the Bills franchise record with 240 career TD passes. Buffalo improved to 11-2.</description>
-      <source url="https://sports.yahoo.com/">Yahoo Sports</source>
-      <pubDate>Mon, 14 Dec 2026 04:53:00 GMT</pubDate>
-      <guid isPermaLink="false">sports-2026-12-14-bills-packers-allen-comeback</guid>
-    </item>
-    <item>
-      <title>49ers clinch NFC West and the season's first playoff berth</title>
-      <link>https://www.49ers.com/news/49ers-clinch-nfc-west-title-and-secure-spot-in-2026-playoffs</link>
-      <description>San Francisco beat the Rams 27-12 to improve to 12-1, clinch the NFC West with four games remaining and become the first NFL team to secure a 2026 playoff place. Brock Purdy threw two touchdown passes as the 49ers completed a season sweep of Los Angeles and stayed in front for the NFC's top seed.</description>
-      <source url="https://www.49ers.com/">San Francisco 49ers</source>
-      <pubDate>Sun, 13 Dec 2026 21:22:00 GMT</pubDate>
-      <guid isPermaLink="false">sports-2026-12-13-49ers-clinch-nfc-west</guid>
-    </item>
-    <item>
-      <title>No. 14 LSU knocks off No. 1 Houston in battle of unbeatens</title>
-      <link>https://www.ncaa.com/news/basketball-men/article/2026-12-13/no-14-lsu-stuns-no-1-houston-hands-cougars-first-loss-season</link>
-      <description>LSU outscored Houston 42-28 after halftime for a 76-63 road upset in the Texas Children's Hoopfest. Brice Dessert scored 18 and Michael Ruzic added 16 off the bench as the Tigers improved to 11-0. It was LSU's first win over an AP No. 1 team since the 2006 NCAA tournament and only the fourth in program history.</description>
-      <source url="https://www.ncaa.com/">NCAA.com</source>
-      <pubDate>Sun, 13 Dec 2026 23:30:00 GMT</pubDate>
-      <guid isPermaLink="false">sports-2026-12-13-lsu-upsets-houston</guid>
-    </item>
+
 
   </channel>
 </rss>

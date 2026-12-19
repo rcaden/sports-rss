@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/tech.xml</link>
     <description>Articles about software, publishing and the open web.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:13:19 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 13:52:01 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/tech.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Press-freedom count finds 341 journalists jailed worldwide</title>
+      <link>https://cpj.org/2026/12/number-of-jailed-journalists-climbs-to-341-in-2026-the-majority-on-anti-state-charges/</link>
+      <description>The Committee to Protect Journalists counted 341 reporters imprisoned for their work on Dec. 1, the sixth consecutive year above 300. More than half face anti-state charges, and 30% report health problems linked to mistreatment or denied care—a stark measure of governments recasting journalism as a national-security threat.</description>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tech-cpj-341-jailed-journalists-2026</guid>
+      <source url="https://cpj.org/">Committee to Protect Journalists</source>
+    </item>
+    <item>
+      <title>RSS Grabber finds, tests and exports a site’s feeds</title>
+      <link>https://chromewebstore.google.com/detail/rss-grabber-find-test-fee/meglbljeehpjhcjpfaidgonlkcldkndg</link>
+      <description>A new browser extension discovers RSS, Atom and JSON feeds on a site, checks whether they work and remain current, scans every open tab, and exports the results as OPML. It also tests podcast enclosures and directory tags—exactly the sort of small, practical bridge that keeps feed discovery usable on the modern web.</description>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tech-rss-grabber-feed-testing-opml-2026</guid>
+      <source url="https://chromewebstore.google.com/">Chrome Web Store</source>
+    </item>
+    <item>
+      <title>Sharks call a controversial locker-room visit “regrettable”</title>
+      <link>https://apnews.com/article/8eee3cb8c5de88e07b10ee265549c8df</link>
+      <description>The San Jose Sharks apologized after rapper Tekashi 6ix9ine entered the locker room following Wednesday’s shootout win in Las Vegas. Barclay Goodrow said he invited the guest without knowing his criminal history; the club called the episode regrettable and said it did not reflect the organization’s standards.</description>
+      <pubDate>Fri, 18 Dec 2026 04:31:02 GMT</pubDate>
+      <guid isPermaLink="false">tech-sharks-locker-room-visit-regrettable-2026</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
     <item>
       <title>Podcast platforms get one consistent set of web badges</title>
       <link>https://podnews.net/update/buttons-and-badges</link>
@@ -104,30 +128,7 @@
       <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="false">tech-2026-12-15-journalism-cloud-alliance</guid>
     </item>
-    <item>
-      <title>Exponential turns every page and feed list into OPML</title>
-      <link>https://graham.se7enx.com/the-exponential-blog/opml-in-exponential-every-feed-in-one-list-every-page-as-an-outline</link>
-      <description>Exponential 6.0.15 can export an entire RSS subscription list as OPML and render any site page as an OPML 2.0 outline. A companion browser presents those outlines as keyboard-accessible expanding trees. The implementation is a useful demonstration of OPML as more than feed-reader backup: it becomes a portable view of a site's structure and content.</description>
-      <source url="https://graham.se7enx.com/">The Exponential Blog</source>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-2026-12-09-exponential-opml-pages-feeds</guid>
-    </item>
-    <item>
-      <title>PureDarwin returns with its first release in eight years</title>
-      <link>https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html</link>
-      <description>The community project that turns Apple's open-source Darwin components into a bootable operating system released version 2026.12. Built on Darwin 25.5, it runs on x86-64 PCs, virtual machines and a Lenovo ThinkPad X13s, with a Wayland desktop assembled from open projects. The release is deliberately a baseline, with monthly updates planned.</description>
-      <source url="https://puredarwin.org/">PureDarwin</source>
-      <pubDate>Sun, 13 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-2026-12-13-puredarwin-return</guid>
-    </item>
-    <item>
-      <title>Celebrini and Stenberg extend streaks as Sharks beat Kings</title>
-      <link>https://www.nhl.com/sharks/news/los-angeles-kings-san-jose-sharks-game-recap-december-11-2026-x9762</link>
-      <description>San Jose beat Los Angeles 5-2 to split a home-and-home series, with Macklin Celebrini collecting three assists and Ivar Stenberg scoring to extend both players' point streaks to nine games. Michael Misa broke a 2-2 tie late in the second period, and the Sharks improved to 3-1-1 over their last five games.</description>
-      <source url="https://www.nhl.com/sharks/">San Jose Sharks</source>
-      <pubDate>Sat, 12 Dec 2026 06:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-2026-12-12-sharks-kings-celebrini-stenberg</guid>
-    </item>
+
 
 
   </channel>

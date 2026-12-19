@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/light-news.xml</link>
     <description>Positive, lighthearted and unusual current news.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:13:19 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 13:52:01 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/light-news.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Rhode Island artisans turn sheets of brass into White House history</title>
+      <link>https://apnews.com/article/fb1447587d8cfabcdd3f1611b96064fa</link>
+      <description>ChemArt has made the official White House ornament for 45 years, transforming etched brass into hand-assembled keepsakes. The 2026 design marks America’s 250th birthday with a tiny, readable Declaration of Independence printed on linen and framed in 24-karat gold.</description>
+      <pubDate>Fri, 18 Dec 2026 20:38:24 GMT</pubDate>
+      <guid isPermaLink="false">light-white-house-ornament-factory-2026</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
+    <item>
+      <title>Prague’s crooked Christmas trees make imperfection the point</title>
+      <link>https://apnews.com/article/4d186258ecaccc5ab6f10ef938a92010</link>
+      <description>Two Czech brothers sell crooked, sparse and even double-trunked trees removed during routine forest thinning. Their “boycott of perfection” gives 3,000 locally cut trees a second purpose, costs shoppers far less than farm-grown imports and has become so popular the volunteer crew can barely keep up.</description>
+      <pubDate>Fri, 18 Dec 2026 14:33:24 GMT</pubDate>
+      <guid isPermaLink="false">light-prague-imperfect-christmas-trees-2026</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
+    <item>
+      <title>NeeDoh squishies give small toy stores a second Christmas</title>
+      <link>https://apnews.com/article/7a6a11365db27c4cd3b6c00866fb14e9</link>
+      <description>The simple squeeze toys have defied the usual six-to-nine-month life of a craze, driving lines, sellouts and nearly 1,000 daily visits to a parent-built stock tracker. One independent toy retailer says NeeDoh helped push annual transactions toward 100,000—more than double its usual total.</description>
+      <pubDate>Sat, 19 Dec 2026 01:58:41 GMT</pubDate>
+      <guid isPermaLink="false">light-needoh-squishies-small-toy-stores-2026</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
     <item>
       <title>Flashlight crowds send nightly “sweet dreams” to children in a hospital</title>
       <link>https://apnews.com/article/4acfc3ce085ec82d3737b208dab18448</link>
@@ -104,30 +128,7 @@
       <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="false">light-2026-12-14-miipuvuchi-shrew</guid>
     </item>
-    <item>
-      <title>Geminid meteor shower peaks under unusually dark skies</title>
-      <link>https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/</link>
-      <description>One of the year's most reliable sky shows peaks Dec. 13-14 with little moonlight to wash out the view. NASA says the Geminids can produce bright, colorful meteors across the sky; no telescope is needed, just a dark location, warm clothes and about 30 minutes for your eyes to adjust.</description>
-      <source url="https://www.nasa.gov/">NASA</source>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">light-2026-12-14-geminid-meteor-shower</guid>
-    </item>
-    <item>
-      <title>Slow lorises turn up alive as a new rescue center prepares to open</title>
-      <link>https://news.mongabay.com/2026/12/indonesia-rescue-center-to-open-new-bangka-slow-loris-facility-urges-review-of-possibly-extinct-status/</link>
-      <description>A Bangka Island rescue group has received more than 90 slow lorises since 2015, strong evidence that an animal officially listed as possibly extinct still survives. Its dedicated rehabilitation facility is due to begin operating Dec. 15, while conservationists seek a status review and better protection for the tiny nocturnal primate.</description>
-      <source url="https://news.mongabay.com/">Mongabay</source>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">light-2026-12-11-bangka-slow-loris-rescue-center</guid>
-    </item>
-    <item>
-      <title>Rare wetland spider is recorded in Wales for the first time</title>
-      <link>https://www.naturalresourceswales.gov.uk/about-us/news-and-blogs/news/rare-wetland-spider-species-found-in-wales-for-first-time/?lang=en</link>
-      <description>A survey at Crymlyn Bog near Swansea found the threatened Rosser's sac-spider, the species' first confirmed Welsh record. Researchers also logged a fen-specialist money spider never before recorded in Wales, giving two small but important votes of confidence to restoration work at the country's largest lowland fen.</description>
-      <source url="https://naturalresources.wales/">Natural Resources Wales</source>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">light-2026-12-10-wales-rare-wetland-spiders</guid>
-    </item>
+
 
   </channel>
 </rss>

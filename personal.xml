@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/personal.xml</link>
     <description>Noteworthy articles from across the web.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:13:19 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 13:52:01 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/personal.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>HP confirms the 90-watt supply for both EliteDesk minis</title>
+      <link>https://support.hp.com/us-en/product/setup-user-guides/ac-adapter-90w/model/7805776</link>
+      <description>HP’s compatibility list explicitly includes both the EliteDesk 800 G5 Desktop Mini and 800 G6 Desktop Mini. That makes the genuine 90-watt Desktop Mini adapter the clean one-charger answer for the two identical G5 units and the G6 from the auction, without relying on a physically compatible third-party tip.</description>
+      <pubDate>Wed, 16 Sep 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-hp-desktop-mini-90w-compatibility</guid>
+      <source url="https://support.hp.com/">HP Support</source>
+    </item>
+    <item>
+      <title>Dell’s OptiPlex 7050 manual turns blink patterns into diagnoses</title>
+      <link>https://www.dell.com/support/product-details/en-us/product/optiplex-7050-micro/resources/manuals</link>
+      <description>Dell’s updated owner’s manual collects the OptiPlex 7050 Micro specifications, preboot SupportAssist checks and power-LED diagnostic codes in one place. It is the best starting point for triaging the pallet machines: record each blink code, run the F12 diagnostics when a unit posts and separate adapter problems from board, memory or storage failures.</description>
+      <pubDate>Thu, 13 Apr 2023 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-dell-optiplex-7050-micro-manual</guid>
+      <source url="https://www.dell.com/">Dell Support</source>
+    </item>
+    <item>
+      <title>Web archivists explain how deduplication can preserve provenance</title>
+      <link>https://iipc.github.io/warc-specifications/specifications/warc-format/meetings/2015-05-01-IIPC-GA-WARC-Meeting-Minutes/</link>
+      <description>IIPC’s WARC workshop minutes point to a standard method for representing duplicate captures with revisit records rather than erasing them. For the Opensource.com mirror, the useful distinction is between removing redundant presentation copies from the rebuilt site and retaining archive records that preserve original target URLs, capture times and provenance.</description>
+      <pubDate>Fri, 01 May 2015 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-iipc-warc-deduplication-provenance</guid>
+      <source url="https://netpreserve.org/">International Internet Preservation Consortium</source>
+    </item>
     <item>
       <title>Apple’s checklist exposes hidden problems in a used iPhone</title>
       <link>https://support.apple.com/en-us/104999</link>
@@ -104,30 +128,7 @@
       <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="false">personal-2026-12-08-wordpress-7-2-random-posts</guid>
     </item>
-    <item>
-      <title>Copyright Office puts 21.7 million pages of historical records online</title>
-      <link>https://blogs.loc.gov/copyright/2026/12/over-25000-copyright-historical-record-books-are-now-available-online/</link>
-      <description>The U.S. Copyright Office has finished digitizing 25,238 bound record books covering 1870 through 1977. More than 21.7 million pages of applications and related records are now searchable online, opening a rich new trail for researching renewals, ownership, publication history and the copyright status of older books, comics, films and music.</description>
-      <source url="https://blogs.loc.gov/copyright/">Copyright: Creativity at Work</source>
-      <pubDate>Wed, 02 Dec 2026 14:00:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-2026-12-02-copyright-record-books-digitized</guid>
-    </item>
-    <item>
-      <title>Rob Hansen publishes the first new Epsilon since 1985</title>
-      <link>https://efanzines.com/</link>
-      <description>The Dec. 13 update at eFanzines points readers to Rob Hansen's Epsilon No. 19 at FANAC, the fanzine's first new issue in 41 years. The same update notes that newly filled gaps have made the 127-issue archive hosted at eFanzines almost complete—a compact portal into British fandom's arguments, personalities and institutional memory.</description>
-      <source url="https://efanzines.com/">eFanzines</source>
-      <pubDate>Sun, 13 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-2026-12-13-epsilon-19-fanzine-return</guid>
-    </item>
-    <item>
-      <title>How two world wars remade Jacksonville as a Navy town</title>
-      <link>https://jaxhistory.org/a-navy-town-past-and-present/</link>
-      <description>Jacksonville History Center CEO Alan Bliss traces the city's military identity from World War I shipbuilding on the St. Johns River through the post-Pearl Harbor expansion that brought Naval Air Station Jacksonville and Mayport to the center of local life. The essay connects wartime migration, housing and industry to the military's continuing role in the regional economy.</description>
-      <source url="https://jaxhistory.org/">Jacksonville History Center</source>
-      <pubDate>Wed, 18 Nov 2026 14:00:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-2026-11-18-jacksonville-navy-town-history</guid>
-    </item>
+
 
 
   </channel>

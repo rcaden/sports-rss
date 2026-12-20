@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/light-news.xml</link>
     <description>Positive, lighthearted and unusual current news.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 13:52:01 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 13:08:55 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/light-news.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Every animal at a Maryland shelter gets a holiday present</title>
+      <link>https://www.washingtonpost.com/lifestyle/2026/12/18/this-shelter-gave-holiday-gifts-all-169-animals-even-birds-turtles/</link>
+      <description>Volunteers delivered species-appropriate gifts to all 169 residents of a Montgomery County shelter: catnip and toys for cats, bones and stuffed animals for dogs, parsley-filled balls for turtles, bells for birds and vegetables for guinea pigs. The annual celebration makes sure even animals awaiting homes get a holiday.</description>
+      <pubDate>Fri, 18 Dec 2026 10:00:00 GMT</pubDate>
+      <guid isPermaLink="false">light-maryland-shelter-gifts-169-animals-2026</guid>
+      <source url="https://www.washingtonpost.com/">The Washington Post</source>
+    </item>
+    <item>
+      <title>Four macaw chicks offer hope for a bird gone from Argentina’s wild</title>
+      <link>https://happynewsoftheday.com/animals/blue-winged-macaw-four-chicks-temaiken-argentina/</link>
+      <description>Fundación Temaikèn has raised four blue-winged macaw chicks in its second breeding season, twice last year’s total. The species has not been recorded in Argentina’s wild for nearly 40 years; the birds will help conservationists refine breeding and training for a hoped-for return to the Misiones rainforest.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">light-argentina-blue-winged-macaw-chicks-2026</guid>
+      <source url="https://happynewsoftheday.com/">Happy News of the Day</source>
+    </item>
+    <item>
+      <title>Philadelphia care home crowns a 105-year-old prom queen</title>
+      <link>https://www.cbsnews.com/philadelphia/news/lucy-taylor-105th-birthday-philadelphia/</link>
+      <description>Lucy Taylor marked her 105th birthday in a beaded gown, tiara and gold sash as her Philadelphia nursing home staged a winter-wonderland prom. Staff spent the weekend finding formal clothes for residents, while neighbors and the city contributed food, a DJ and a photo booth so the whole home could celebrate.</description>
+      <pubDate>Wed, 16 Dec 2026 03:59:00 GMT</pubDate>
+      <guid isPermaLink="false">light-lucy-taylor-105-winter-prom-2026</guid>
+      <source url="https://www.cbsnews.com/">CBS Philadelphia</source>
+    </item>
     <item>
       <title>Rhode Island artisans turn sheets of brass into White House history</title>
       <link>https://apnews.com/article/fb1447587d8cfabcdd3f1611b96064fa</link>
@@ -104,30 +128,7 @@
       <pubDate>Fri, 04 Dec 2026 10:54:00 GMT</pubDate>
       <guid isPermaLink="false">light-2026-12-04-kameron-bacon-kidney-donor</guid>
     </item>
-    <item>
-      <title>At 99, a World War II veteran finishes a 70-year college journey</title>
-      <link>https://www.ucf.edu/news/its-never-too-late-99-year-old-wwii-veteran-graduates-from-ucf/</link>
-      <description>Ed Cerni left school after eighth grade to help support his family, served in the Navy and repeatedly returned to college. On Dec. 11 he became the University of Central Florida's oldest graduate, earning a bachelor's degree after a seven-decade pursuit and saying the milestone shows it is never too late to finish a goal.</description>
-      <source url="https://www.ucf.edu/">UCF News</source>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">light-2026-12-11-ed-cerni-ucf-graduate</guid>
-    </item>
-    <item>
-      <title>Hundreds of glowing kayaks turn Copenhagen's canals into a carol route</title>
-      <link>https://apnews.com/article/2efa10a00cd317d430f842338958950d</link>
-      <description>Hundreds of kayakers in Christmas hats and light-wrapped boats paddled through Copenhagen on Dec. 13, singing carols behind a choir boat while thousands watched from the quays. The chilly St. Lucia procession began with just 12 kayakers in 2006 and marked its 20th year by drawing participants from around the world.</description>
-      <source url="https://apnews.com/">Associated Press</source>
-      <pubDate>Mon, 14 Dec 2026 09:46:36 GMT</pubDate>
-      <guid isPermaLink="false">light-2026-12-14-copenhagen-lucia-kayaks</guid>
-    </item>
-    <item>
-      <title>Three-inch Colorado shrew becomes first newly collected U.S. land mammal species in decades</title>
-      <link>https://www.colorado.edu/today/2026/12/14/cu-scientists-discover-first-new-land-mammal-us-eight-decades</link>
-      <description>Scientists have named a tiny shrew found in Colorado's San Juan Mountains Sorex miipuvuchi, using the Ute word for “tiny.” The three-inch animal weighs less than a nickel and appears to live in a narrow elevation band. It is the first new U.S. land-mammal species described from newly collected specimens since 1938.</description>
-      <source url="https://www.colorado.edu/today/">CU Boulder Today</source>
-      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">light-2026-12-14-miipuvuchi-shrew</guid>
-    </item>
+
 
 
   </channel>

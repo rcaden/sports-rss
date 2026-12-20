@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/tech.xml</link>
     <description>Articles about software, publishing and the open web.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 13:52:01 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 13:08:55 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/tech.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Two young Sharks push matching point streaks to 12 games</title>
+      <link>https://www.nhl.com/news/san-jose-sharks-vancouver-canucks-game-recap-december-19-2026</link>
+      <description>Macklin Celebrini and rookie Ivar Stenberg extended their point streaks to 12 games as San Jose beat Vancouver 2-1 for its fourth straight win. Their simultaneous runs are an NHL record for two players age 20 or younger; Stenberg also tied the longest point streak by a Swedish rookie.</description>
+      <pubDate>Sun, 20 Dec 2026 07:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tech-sharks-celebrini-stenberg-12-game-streaks-2026</guid>
+      <source url="https://www.nhl.com/">NHL.com</source>
+    </item>
+    <item>
+      <title>Independent podcast studio pays creators £1.25 million in a growth year</title>
+      <link>https://podnews.net/update/wrapup-stats-26</link>
+      <description>Podmasters says long-form listening and viewing rose 69% to 87 million in 2026 while the independent network paid £1.25 million to podcasters. The result is a useful counterpoint to consolidation: a creator-focused studio can scale across open audio distribution and video without becoming a giant platform.</description>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tech-podmasters-creator-payout-growth-2026</guid>
+      <source url="https://podnews.net/">Podnews</source>
+    </item>
+    <item>
+      <title>xkcd maps 30 years of internet friendship in one long scroll</title>
+      <link>https://tidbits.com/2026/12/17/xkcds-internet-friends-is-a-scroll-through-an-online-history/</link>
+      <description>Adam Engst examines Randall Munroe’s “Internet Friends,” a sweeping comic that runs from dial-up forums and IRC through social platforms and back toward a web of trust. Its central argument—that the people who made the early internet humane can still find one another—turns computing nostalgia into a practical open-web challenge.</description>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tech-xkcd-internet-friends-tidbits-2026</guid>
+      <source url="https://tidbits.com/">TidBITS</source>
+    </item>
     <item>
       <title>Press-freedom count finds 341 journalists jailed worldwide</title>
       <link>https://cpj.org/2026/12/number-of-jailed-journalists-climbs-to-341-in-2026-the-majority-on-anti-state-charges/</link>
@@ -65,14 +89,6 @@
       <source url="https://www.w3.org/">World Wide Web Consortium</source>
     </item>
     <item>
-      <title>Journalist-built software emerges as a reporting form</title>
-      <link>https://www.niemanlab.org/2026/12/the-most-ambitious-journalism-of-the-ai-era-will-be-software/</link>
-      <description>Taylor Lorenz argues that cheaper coding tools can let reporters turn source material into searchable databases, scrapers and public-service applications. Examples include a Gmail-like interface for released emails and a Philippine infrastructure-records scraper, pointing beyond articles toward software as journalism.</description>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">acme-tech-20261217-journalist-built-software</guid>
-      <source url="https://www.niemanlab.org/">Nieman Journalism Lab</source>
-    </item>
-    <item>
       <title>Celebrini and Stenberg make Sharks history together</title>
       <link>https://www.nhl.com/news/san-jose-sharks-vegas-golden-knights-game-recap-december-16-2026</link>
       <description>Macklin Celebrini and Ivar Stenberg extended simultaneous point streaks to 11 games in San Jose’s shootout win at Vegas. They are the first NHL teammates age 20 or younger to overlap for that long, surpassing Wayne Gretzky and Jari Kurri’s 10-game overlap in 1981—a clear new milestone after the Sharks pair reached nine last week.</description>
@@ -112,22 +128,7 @@
       <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="false">tech-2026-12-15-feeder-rss-survey</guid>
     </item>
-    <item>
-      <title>Independent podcast tool turns transcript edits directly into audio edits</title>
-      <link>https://eu1.auphonic.com/blog/2026/12/08/edit-your-audio-in-the-text/</link>
-      <description>Auphonic's redesigned Transcript Editor lets podcasters cut a false start, restore an overaggressive silence removal or adjust loudness and filtering by selecting words. Text and waveform remain synchronized with one undo history, and multitrack changes affect only the active speaker—a practical bridge between writing and audio production.</description>
-      <source url="https://auphonic.com/blog/">Auphonic</source>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-2026-12-08-auphonic-transcript-audio-editor</guid>
-    </item>
-    <item>
-      <title>Newsrooms begin building a shared, community-governed cloud</title>
-      <link>https://www.niemanlab.org/2026/12/the-year-journalism-builds-its-own-tech-stack/</link>
-      <description>The newly incorporated Journalism Cloud Alliance is moving its first outlets to infratype, an independent cloud exchange projected to cut infrastructure costs 20% to 30%. Courtney Radsch argues that shared servers, archives and licensing collectives can give publishers more leverage and reduce dependence on a handful of platform companies.</description>
-      <source url="https://www.niemanlab.org/">Nieman Journalism Lab</source>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-2026-12-15-journalism-cloud-alliance</guid>
-    </item>
+
 
 
 

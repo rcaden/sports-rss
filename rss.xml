@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>Three noteworthy sports stories.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 13:52:01 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 13:08:55 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/rss.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Senate sends sweeping college-sports overhaul to the president</title>
+      <link>https://apnews.com/article/97d175c45cdc117b49c986e8622997bf</link>
+      <description>The Senate gave final approval to the Protect College Sports Act, 71-27, sending it to President Trump after the House passed a revised bill. The measure would set national compensation and transfer rules, constrain booster spending and grant colleges limited antitrust protection—a decisive new step after the House vote.</description>
+      <pubDate>Sun, 20 Dec 2026 06:46:15 GMT</pubDate>
+      <guid isPermaLink="false">sports-college-sports-act-senate-final-2026-12-20</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
+    <item>
+      <title>Miami survives Texas Tech in a two-overtime CFP classic</title>
+      <link>https://abcnews.com/amp/Sports/wireStory/mensah-miami-survive-top-castellanos-texas-tech-35-139069693</link>
+      <description>Darian Mensah threw for 360 yards and found Cooper Barkate for a 3-yard touchdown in the second overtime as Miami edged Texas Tech 35-33. The Hurricanes erased deficits late in regulation and the first overtime, then stopped a two-point try to earn a Fiesta Bowl date with unbeaten Utah.</description>
+      <pubDate>Sun, 20 Dec 2026 05:10:00 GMT</pubDate>
+      <guid isPermaLink="false">sports-miami-texas-tech-cfp-2ot-2026-12-20</guid>
+      <source url="https://abcnews.com/">ABC News</source>
+    </item>
+    <item>
+      <title>Bills rally past Bears to reclaim the AFC East</title>
+      <link>https://www.nfl.com/news/bills-clinch-afc-east-playoff-berth-win-bears</link>
+      <description>Josh Allen threw four touchdown passes as Buffalo erased a 14-point deficit and beat Chicago 34-28. The 12-2 Bills secured their sixth AFC East title in seven years and an eighth straight playoff berth, while setting up a Christmas Day trip to Denver with the conference’s top seed at stake.</description>
+      <pubDate>Sun, 20 Dec 2026 04:34:00 GMT</pubDate>
+      <guid isPermaLink="false">sports-bills-afc-east-title-2026-12-19</guid>
+      <source url="https://www.nfl.com/">NFL.com</source>
+    </item>
     <item>
       <title>BYU ends Indiana’s title defense in the CFP opener</title>
       <link>https://abcnews.com/Sports/wireStory/bachmeier-leads-10-byu-31-21-cfp-win-139055834</link>
@@ -104,30 +128,7 @@
       <pubDate>Wed, 16 Dec 2026 04:17:00 GMT</pubDate>
       <guid isPermaLink="false">sports-2026-12-15-wembanyama-spurs-cavaliers</guid>
     </item>
-    <item>
-      <title>Jaguars move within one win of the AFC South title</title>
-      <link>https://ca.sports.yahoo.com/news/jaguars-lean-ground-game-defense-041706280.html</link>
-      <description>Jacksonville beat Pittsburgh 27-9 in steady rain behind a bruising ground game and a defense that did not allow a touchdown. Travis Hunter's fourth-quarter interception set up Trevor Lawrence's clinching scoring pass. The Jaguars improved to 9-4 and can secure a second straight AFC South title by winning Sunday at Houston.</description>
-      <source url="https://sports.yahoo.com/">Yahoo Sports</source>
-      <pubDate>Tue, 15 Dec 2026 04:17:00 GMT</pubDate>
-      <guid isPermaLink="false">sports-2026-12-15-jaguars-steelers-afc-south</guid>
-    </item>
-    <item>
-      <title>Oregon State wins its first men's soccer national championship</title>
-      <link>https://www.ncaa.com/news/soccer-men/article/2026-12-14/oregon-state-wins-2026-ncaa-di-mens-soccer-championship</link>
-      <description>Aidan Marquez finished a 60-yard run with an 85th-minute goal to give Oregon State a 1-0 College Cup final victory over Marshall. The Beavers finished 15-4-6 and won the first national championship in program history after a postseason run that included victories over top-ranked SMU, Indiana and Louisville.</description>
-      <source url="https://www.ncaa.com/">NCAA.com</source>
-      <pubDate>Mon, 14 Dec 2026 23:30:00 GMT</pubDate>
-      <guid isPermaLink="false">sports-2026-12-14-oregon-state-soccer-championship</guid>
-    </item>
-    <item>
-      <title>Illinois rises to No. 1 in the AP poll for the first time since 2005</title>
-      <link>https://d1iubivivot1gj.cloudfront.net/news/2026/12/14/mens-basketball-illini-ranked-no-1-in-ap-poll</link>
-      <description>Illinois took the top spot in the men's college basketball poll after an eight-game winning streak lifted Brad Underwood's team to 10-1. It is the program's first No. 1 ranking since the final 2005 poll and only the fourth Illinois season to reach the top. Each of the previous three teams made the Final Four.</description>
-      <source url="https://fightingillini.com/">University of Illinois Athletics</source>
-      <pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate>
-      <guid isPermaLink="false">sports-2026-12-14-illinois-number-one-poll</guid>
-    </item>
+
 
 
   </channel>

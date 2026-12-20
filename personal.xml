@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/personal.xml</link>
     <description>Noteworthy articles from across the web.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 13:52:01 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 13:08:55 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/personal.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>St. Augustine’s preservation archive opens a practical research path</title>
+      <link>https://governorshouselibrary.wordpress.com/2026/11/09/researching-ufhsa-governors-house-library/</link>
+      <description>The Governor’s House Library explains how to search its digitized Historic St. Augustine collection, use finding aids and request physical boxes from the Preservation Board’s 1959-1997 records. Photographs, architectural drawings and research files document the city’s built environment; offsite material requires ten business days’ notice.</description>
+      <pubDate>Mon, 09 Nov 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-st-augustine-governors-house-research-guide-2026</guid>
+      <source url="https://governorshouselibrary.wordpress.com/">UFHSA Governor’s House Library</source>
+    </item>
+    <item>
+      <title>Apple shows how to export originals instead of losing photo history</title>
+      <link>https://support.apple.com/en-me/108306</link>
+      <description>Apple’s current archival guide gives the safest route for preserving an iCloud photo library: choose Download and Keep Originals, then use Export Unmodified Original to an external drive. It also warns that Shared Album copies may be lower resolution and omit comments or likes—an important distinction when capture dates and provenance matter.</description>
+      <pubDate>Mon, 14 Sep 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-apple-export-unmodified-icloud-originals-2026</guid>
+      <source url="https://support.apple.com/">Apple Support</source>
+    </item>
+    <item>
+      <title>A complete field guide decodes the 1991 X-Force card set</title>
+      <link>https://www.tradercracks.com/1991-comic-images-x-force-trading-cards-checklist</link>
+      <description>Ryan Cracknell’s checklist identifies all 90 Comic Images cards, from No. 2 “The Vulture” through Deadpool’s first standard-release card at No. 60. It explains that the fronts reuse Rob Liefeld comic art, notes the 1,000 signed cards and separates the ordinary base set from the scarce autograph—useful facts for building the set without chasing invented rarities.</description>
+      <pubDate>Sun, 20 Nov 2022 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">personal-1991-comic-images-x-force-checklist</guid>
+      <source url="https://www.tradercracks.com/">Trader Cracks</source>
+    </item>
     <item>
       <title>HP confirms the 90-watt supply for both EliteDesk minis</title>
       <link>https://support.hp.com/us-en/product/setup-user-guides/ac-adapter-90w/model/7805776</link>
@@ -104,30 +128,7 @@
       <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="false">personal-2026-12-14-speculative-fiction-submission-calls</guid>
     </item>
-    <item>
-      <title>A St. Augustine donkey's archaeological afterlife becomes a children's adventure</title>
-      <link>https://jaxtoday.org/2026/12/10/st-augustine-archaeology-childrens-book/</link>
-      <description>A donkey unearthed on Anastasia Island and carbon-dated to the era when laborers built the Castillo de San Marcos inspired “Diego the Donkey.” Archaeologist Katherine Sims and educator Mike Thomin turned the find into a historically grounded chapter book for ages 8–12, with art by St. Augustine illustrator Annette Jones.</description>
-      <source url="https://jaxtoday.org/">Jacksonville Today</source>
-      <pubDate>Thu, 10 Dec 2026 16:11:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-2026-12-10-diego-donkey-st-augustine-archaeology</guid>
-    </item>
-    <item>
-      <title>SPSFC 6 publishes its field and begins the long read</title>
-      <link>https://spsfc.space/books-received-for-spsfc-6/</link>
-      <description>The Self-Published Science Fiction Competition has posted the accepted books for its sixth cycle after taking entries through Nov. 29. The sprawling list is useful both as an early discovery guide and a snapshot of current independent SF. Judge teams began reading Dec. 4, with the winner scheduled for Oct. 6, 2027.</description>
-      <source url="https://spsfc.space/">Self-Published Science Fiction Competition</source>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-2026-12-01-spsfc-6-books-received</guid>
-    </item>
-    <item>
-      <title>WordPress 7.2 adds a playful route back into old posts</title>
-      <link>https://wordpress.org/news/2026/12/vince/</link>
-      <description>WordPress 7.2 “Vince” ships a new default theme, PHP 8.6 support, faster administration and expanded publishing APIs. Its most charming open-web feature is /?random, which redirects visitors to a random published post and can be narrowed by category, tag or author—a simple way to resurface years of archived writing.</description>
-      <source url="https://wordpress.org/news/">WordPress News</source>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-2026-12-08-wordpress-7-2-random-posts</guid>
-    </item>
+
 
 
 

@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>Three noteworthy sports stories.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 13:08:55 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 13:51:08 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/rss.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Beau Greaves wins nine straight legs in stunning world darts comeback</title>
+      <link>https://sports.yahoo.com/general/articles/beau-greaves-wins-9-straight-221744917.html</link>
+      <description>Beau Greaves erased a two-set deficit by winning nine consecutive legs to beat Gabriel Clemens 3-2 at the PDC World Championship. The 22-year-old became only the second woman to reach the tournament's third round, matching Fallon Sherrock's 2019 run.</description>
+      <pubDate>Sun, 20 Dec 2026 22:17:00 GMT</pubDate>
+      <guid isPermaLink="true">https://sports.yahoo.com/general/articles/beau-greaves-wins-9-straight-221744917.html</guid>
+      <source url="https://apnews.com/">AP News</source>
+    </item>
+    <item>
+      <title>Jaguars grind past Texans to repeat as AFC South champions</title>
+      <link>https://www.reuters.com/sports/nfl/jaguars-clinch-second-afc-south-title-row-they-outlast-texans--flm-2026-12-20/</link>
+      <description>Jacksonville clinched a second straight AFC South title with a 16-10 win over Houston despite playing without Trevor Lawrence. The defense forced three turnovers that produced 10 points, while rookie Bhayshul Tuten supplied the Jaguars' only touchdown on a 70-yard run.</description>
+      <pubDate>Sun, 20 Dec 2026 21:41:47 GMT</pubDate>
+      <guid isPermaLink="true">https://www.reuters.com/sports/nfl/jaguars-clinch-second-afc-south-title-row-they-outlast-texans--flm-2026-12-20/</guid>
+      <source url="https://www.reuters.com/">Reuters</source>
+    </item>
+    <item>
+      <title>NBA strips Bucks of two first-round picks in cap-circumvention case</title>
+      <link>https://sports.yahoo.com/nba/articles/nba-fines-bucks-15m-team-020819782.html</link>
+      <description>The NBA fined Milwaukee $15 million, took its 2031 and 2032 first-round picks and suspended general manager Jon Horst through Aug. 31, 2027. The league found the Bucks promised Gary Trent Jr. a future deal after he accepted a below-market contract in 2025; his four-year, $64 million agreement was voided.</description>
+      <pubDate>Sun, 20 Dec 2026 02:08:00 GMT</pubDate>
+      <guid isPermaLink="true">https://sports.yahoo.com/nba/articles/nba-fines-bucks-15m-team-020819782.html</guid>
+      <source url="https://apnews.com/">AP News</source>
+    </item>
     <item>
       <title>Senate sends sweeping college-sports overhaul to the president</title>
       <link>https://apnews.com/article/97d175c45cdc117b49c986e8622997bf</link>
@@ -104,30 +128,7 @@
       <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="false">sports-2026-12-16-scheffler-fifth-player-year</guid>
     </item>
-    <item>
-      <title>House passes sweeping college-sports overhaul after revising athlete rules</title>
-      <link>https://www.cbsnews.com/news/house-passes-protect-college-sports-act/</link>
-      <description>The House approved the Protect College Sports Act 218-205 after adding limits on international athletes and coaches' buyouts. The bill would establish national rules for athlete compensation and transfers while formalizing schools' ability to share revenue. Because the House changed the Senate-passed version, the Senate must act again before it can become law.</description>
-      <source url="https://www.cbsnews.com/">CBS News</source>
-      <pubDate>Wed, 16 Dec 2026 01:47:00 GMT</pubDate>
-      <guid isPermaLink="false">sports-2026-12-15-house-college-sports-act</guid>
-    </item>
-    <item>
-      <title>Lionel Messi becomes MLS's first three-time MVP</title>
-      <link>https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-voted-2026-landon-donovan-mls-mvp</link>
-      <description>Messi won the Landon Donovan MLS MVP award for a third consecutive season, a first in the league's 31-year history. The Inter Miami forward led MLS with 26 goals and 43 goal contributions in 31 regular-season appearances, then received nearly 80% of the combined vote from players, club technical staffs and media.</description>
-      <source url="https://www.mlssoccer.com/">Major League Soccer</source>
-      <pubDate>Tue, 15 Dec 2026 17:00:00 GMT</pubDate>
-      <guid isPermaLink="false">sports-2026-12-15-messi-third-mls-mvp</guid>
-    </item>
-    <item>
-      <title>Wembanyama scores 29 in fourth as NBA-leading Spurs rally past Cavaliers</title>
-      <link>https://www.nba.com/game/0022600366</link>
-      <description>Victor Wembanyama scored 29 of his 39 points in the fourth quarter as San Antonio erased a late deficit and beat Cleveland 117-113. He supplied nine straight Spurs points during the decisive stretch and added 12 rebounds. San Antonio won its fifth straight to improve to an NBA-best 22-5.</description>
-      <source url="https://www.nba.com/">NBA.com</source>
-      <pubDate>Wed, 16 Dec 2026 04:17:00 GMT</pubDate>
-      <guid isPermaLink="false">sports-2026-12-15-wembanyama-spurs-cavaliers</guid>
-    </item>
+
 
 
 

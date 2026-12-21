@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/tech.xml</link>
     <description>Articles about software, publishing and the open web.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 13:08:55 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 13:51:08 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/tech.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Four million Americans enter 2027 without a vote in Congress</title>
+      <link>https://www.wunc.org/2026-12-20/4-million-americans-have-no-vote-in-congress-who-represents-them</link>
+      <description>Residents of Washington, D.C., and five U.S. territories have House delegates who can serve on committees and introduce bills but cannot vote on final passage; they also have no senators. Five incoming delegates explain how they use constituent service, coalition building and committee work to represent roughly four million structurally disenfranchised Americans.</description>
+      <pubDate>Sun, 20 Dec 2026 10:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.wunc.org/2026-12-20/4-million-americans-have-no-vote-in-congress-who-represents-them</guid>
+      <source url="https://www.wunc.org/">WUNC</source>
+    </item>
+    <item>
+      <title>W3C pushes web apps toward user-controlled storage</title>
+      <link>https://www.w3.org/blog/2026/linked-web-storage-towards-a-more-decentralized-web/</link>
+      <description>The rechartered Linked Web Storage Working Group is separating data storage, identity, access control and application logic so users can change services without abandoning their data. Building on Solid, the group plans wide review in early 2027 and aims for standards that let independent services interoperate instead of binding an app to one provider.</description>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.w3.org/blog/2026/linked-web-storage-towards-a-more-decentralized-web/</guid>
+      <source url="https://www.w3.org/">W3C</source>
+    </item>
+    <item>
+      <title>Mozilla proposes anti-abuse checks that do not track everyone</title>
+      <link>https://blog.mozilla.org/netpolicy/2026/12/14/a-safer-web-shouldnt-mean-a-less-private-one/</link>
+      <description>Mozilla argues that fighting bots and fraud should not make browser fingerprinting the web's default identity system. Its Private Access Control Tokens proposal would use anonymous credentials to prove eligibility without linking visits across sites, while open standards would keep the mechanism usable across browsers instead of placing it under one vendor's control.</description>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.mozilla.org/netpolicy/2026/12/14/a-safer-web-shouldnt-mean-a-less-private-one/</guid>
+      <source url="https://blog.mozilla.org/">Mozilla</source>
+    </item>
     <item>
       <title>Two young Sharks push matching point streaks to 12 games</title>
       <link>https://www.nhl.com/news/san-jose-sharks-vancouver-canucks-game-recap-december-19-2026</link>
@@ -104,30 +128,7 @@
       <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="false">tech-2026-12-15-discourse-superapps-matrix</guid>
     </item>
-    <item>
-      <title>European Parliament committee backs router freedom, but leaves a key gap</title>
-      <link>https://fsfe.org/news/2026/news-20261211-01.en.html</link>
-      <description>The European Parliament's internal-market committee recognized consumers' right to use their own routers in its Digital Networks Act opinion. The Free Software Foundation Europe welcomes the signal but says lawmakers still need a binding definition of the network termination point, the technical boundary that determines whether providers can lock customers to supplied equipment.</description>
-      <source url="https://fsfe.org/">Free Software Foundation Europe</source>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-2026-12-11-eu-router-freedom-opinion</guid>
-    </item>
-    <item>
-      <title>Podcasting 2.0 debates whether open RSS can withstand the video shift</title>
-      <link>https://soundnode.de/en/podcast/podcasting-2-0/folge/25871758-episode-280-cridle-tickle/</link>
-      <description>Adam Curry and Dave Jones use episode 280 to examine warnings that commercial video distribution could thin podcasting's open RSS foundation. The discussion connects access to feeds, app economics and the Podcast Index, then turns to person tags, portable identity and new webhook work—an unusually concrete tour of the pressures on open podcast infrastructure.</description>
-      <source url="https://podcastindex.org/">Podcast Index</source>
-      <pubDate>Fri, 11 Dec 2026 14:40:45 GMT</pubDate>
-      <guid isPermaLink="false">tech-2026-12-11-podcasting-2-open-rss-debate</guid>
-    </item>
-    <item>
-      <title>A fresh count finds RSS alive across most widely followed sites</title>
-      <link>https://feeder.co/knowledge-base/rss-basics/is-rss-dead/</link>
-      <description>Feeder's updated survey says 942 of the 1,000 most-followed websites still publish a working RSS feed. The useful takeaway is less the exact number than RSS's quiet reach: major newsrooms, WordPress, Substack, YouTube, Mastodon and podcast apps all continue to depend on feeds even when sites hide the familiar orange icon.</description>
-      <source url="https://feeder.co/">Feeder</source>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-2026-12-15-feeder-rss-survey</guid>
-    </item>
+
 
 
 

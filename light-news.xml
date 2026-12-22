@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/light-news.xml</link>
     <description>Positive, lighthearted and unusual current news.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 13:51:08 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:08:44 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/light-news.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Mykonos pelican mascot tradition enters its eighth decade</title>
+      <link>https://apnews.com/article/3e4f8765aade2cafd43c0637574265f4</link>
+      <description>A rescued pelican named Petros became an unlikely Mykonos celebrity in the mid-1950s, and successors have kept the tradition alive for roughly 70 years. The island's current pelicans still roam the waterfront, pose for visitors and embody a mascot story that began with one injured bird.</description>
+      <pubDate>Tue, 22 Dec 2026 05:04:23 GMT</pubDate>
+      <guid isPermaLink="true">https://apnews.com/article/3e4f8765aade2cafd43c0637574265f4</guid>
+      <source url="https://apnews.com/">AP News</source>
+    </item>
+    <item>
+      <title>Rescued sea turtle Charlie returns to the Florida Keys</title>
+      <link>https://media.visitfloridakeys.com/home-for-the-holidays-rescued-sea-turtle-beats-the-christmas-travel-rush/</link>
+      <description>Charlie, a green sea turtle whose tumors had blocked his vision, was released off Key West after six months of rehabilitation. Surgery restored his sight, and caregivers said he was tumor-free before his Dec. 21 return to the ocean.</description>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://media.visitfloridakeys.com/home-for-the-holidays-rescued-sea-turtle-beats-the-christmas-travel-rush/</guid>
+      <source url="https://media.visitfloridakeys.com/">Florida Keys News Bureau</source>
+    </item>
+    <item>
+      <title>Winter solstice sunset revives an ancient Indiana alignment</title>
+      <link>https://apnews.com/article/737bd827cd36c55c119cad5fa4cd7cc6</link>
+      <description>About 200 people gathered at Angel Mounds to watch the winter-solstice sun set behind an earthwork built by the Mississippian people roughly 1,000 years ago. The observance paired the striking alignment with tribal perspectives on the preserved Indiana site.</description>
+      <pubDate>Mon, 21 Dec 2026 04:17:19 GMT</pubDate>
+      <guid isPermaLink="true">https://apnews.com/article/737bd827cd36c55c119cad5fa4cd7cc6</guid>
+      <source url="https://apnews.com/">AP News</source>
+    </item>
     <item>
       <title>Three Kentucky inmates rescue a family from a burning home</title>
       <link>https://www.cbsnews.com/news/kentucky-inmates-rescue-family-burning-home/</link>
@@ -104,33 +128,5 @@
       <guid isPermaLink="false">acme-light-20261218-idaho-snowplow-names</guid>
       <source url="https://itd.idaho.gov/">Idaho Transportation Department</source>
     </item>
-    <item>
-      <title>Missing dachshund returns to lead family to four newborn puppies</title>
-      <link>https://www.abc.net.au/news/2026-12-16/sa-dachshund-adelaide-hills-missing-pile-of-sticks-with-puppies/107507794</link>
-      <description>After disappearing for about 24 hours in South Australia's Adelaide Hills, seven-year-old dachshund Pepper came home and guided her owner to a neighboring stick pile. Inside were four puppies she had delivered overnight. Firefighters carefully moved the newborns, and the reunited family is doing well.</description>
-      <source url="https://www.abc.net.au/news/">ABC News Australia</source>
-      <pubDate>Wed, 16 Dec 2026 07:38:00 GMT</pubDate>
-      <guid isPermaLink="false">light-2026-12-16-pepper-dachshund-four-puppies</guid>
-    </item>
-    <item>
-      <title>Camera traps follow a rare all-white panda into adulthood</title>
-      <link>https://onlinelibrary.wiley.com/doi/10.1002/ece3.74724</link>
-      <description>Researchers in China's Wolong reserve tracked an all-white wild giant panda for seven years with 135 infrared cameras. First photographed as a young animal in 2019, it has now reached adulthood—the first peer-reviewed record of such a panda surviving that long in the wild. The cameras also found a second white cub in 2024.</description>
-      <source url="https://onlinelibrary.wiley.com/journal/20457758">Ecology and Evolution</source>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">light-2026-12-10-white-panda-survives-adulthood</guid>
-    </item>
-    <item>
-      <title>Karachi rescuer turns his motorbike into a one-man animal ambulance</title>
-      <link>https://news.mongabay.com/2026/12/how-a-one-man-motorcycle-ambulance-helps-save-karachi-wildlife-strays-interview-with-syed-faisal/</link>
-      <description>Since 2019, Syed Faisal has crossed Karachi by motorcycle to give first aid to injured cats, dogs, owls, snakes and other urban wildlife. He says the round-the-clock service has rescued more than 500 animals. The bike carries medicine and a cage, letting one volunteer reach emergencies that larger vehicles cannot.</description>
-      <source url="https://news.mongabay.com/">Mongabay</source>
-      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">light-2026-12-16-karachi-motorcycle-animal-ambulance</guid>
-    </item>
-
-
-
-
   </channel>
 </rss>

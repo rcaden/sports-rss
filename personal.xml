@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/personal.xml</link>
     <description>Noteworthy articles from across the web.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 13:51:08 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:08:44 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/personal.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>USF guide makes midcentury copyright-renewal research more practical</title>
+      <link>https://lib.usf.edu/digital-dialogs/2026/05/19/usco-virtual-card-catalog-and-search-copyright-renewals/</link>
+      <description>USF Libraries explains how to use the Copyright Office's Virtual Card Catalog for works that predate searchable online records. Its walkthrough is especially useful for checking 1923-1963 book renewals, with scanned registration cards and search tactics that can resolve a public-domain mystery.</description>
+      <pubDate>Tue, 19 May 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://lib.usf.edu/digital-dialogs/2026/05/19/usco-virtual-card-catalog-and-search-copyright-renewals/</guid>
+      <source url="https://lib.usf.edu/">USF Libraries</source>
+    </item>
+    <item>
+      <title>A collector explains why advance reading copies matter</title>
+      <link>https://reactormag.com/collecting-arcs-sometimes-even-better-than-the-real-thing/</link>
+      <description>Matt Berger's field guide distinguishes bound manuscripts, uncorrected proofs and advance reading copies while explaining why collectors prize them. Variant cover art, textual differences and prepublication scarcity can make an ARC a revealing state of a book rather than merely a promotional paperback.</description>
+      <pubDate>Tue, 07 Apr 2009 12:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://reactormag.com/collecting-arcs-sometimes-even-better-than-the-real-thing/</guid>
+      <source url="https://reactormag.com/">Reactor</source>
+    </item>
+    <item>
+      <title>Jacksonville library opens a century of local newspapers to searching</title>
+      <link>https://jaxpubliclibrary.org/blog/bring-local-history-life-search-historical-newspapers-online</link>
+      <description>Jacksonville Public Library's expanded NewsBank access covers the Florida Times-Union from 1883, the Beaches Leader from 1963 and the Jacksonville Journal from 1901 to 1988. Full-page scans preserve advertisements, photographs and neighborhood details that keyword indexes often miss.</description>
+      <pubDate>Fri, 07 Aug 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://jaxpubliclibrary.org/blog/bring-local-history-life-search-historical-newspapers-online</guid>
+      <source url="https://jaxpubliclibrary.org/">Jacksonville Public Library</source>
+    </item>
     <item>
       <title>PHP ships security updates across every supported branch</title>
       <link>https://www.php.net/news/2026-12-17-1/php-8-2-37-php-8-3-38-php-8-4-29-php-8-5-14-and-php-8-6-1-released</link>
@@ -104,34 +128,5 @@
       <guid isPermaLink="false">personal-dc-fleischer-superman-1941-1943</guid>
       <source url="https://www.dc.com/">DC</source>
     </item>
-    <item>
-      <title>Duke maps the monster class entering the public domain in 2027</title>
-      <link>https://cspd.law.duke.edu/publicdomainday/2027</link>
-      <description>Jennifer Jenkins and James Boyle survey the U.S. works opening on Jan. 1: 1931 books and films including Frankenstein, Dracula, City Lights, Babar and the first literary Shadow, plus 1926 recordings. The guide separates reusable works from trademarks and later character elements.</description>
-      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">acme-personal-20261217-public-domain-2027-duke</guid>
-      <source url="https://cspd.law.duke.edu/">Duke Center for the Study of the Public Domain</source>
-    </item>
-    <item>
-      <title>Google explains how canonical URLs consolidate duplicate pages</title>
-      <link>https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls</link>
-      <description>Google’s updated guide ranks redirects and rel=canonical as strong signals, sitemap inclusion as weaker, and recommends linking internally to the canonical version. It is a practical checklist for preventing mirrors, parameters and alternate formats from competing with the page a publisher wants indexed.</description>
-      <pubDate>Fri, 10 Jul 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">acme-personal-20261217-google-canonical-urls</guid>
-      <source url="https://developers.google.com/search/">Google Search Central</source>
-    </item>
-    <item>
-      <title>A practical field guide to buying a used Microsoft Surface</title>
-      <link>https://swappa.com/blog/used-microsoft-surface-buyers-guide/</link>
-      <description>Swappa sorts the Surface Pro, Laptop and Go lines by use case, then flags the details that turn a bargain into a headache: Intel versus Arm compatibility, detachable keyboards sold separately, battery wear, chargers, pens and Windows support dates. Current used-price examples make the tradeoffs concrete.</description>
-      <pubDate>Mon, 05 Oct 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">acme-personal-20261217-used-microsoft-surface-guide</guid>
-      <source url="https://swappa.com/blog/">Swappa Blog</source>
-    </item>
-
-
-
-
-
   </channel>
 </rss>

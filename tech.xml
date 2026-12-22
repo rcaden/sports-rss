@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/tech.xml</link>
     <description>Articles about software, publishing and the open web.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 13:51:08 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:08:44 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/tech.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Datasette gains flexible file storage and row attachments</title>
+      <link>https://simonwillison.net/2026/Dec/21/datasette-files/</link>
+      <description>Simon Willison highlights a new Datasette plugin that stores files in SQLite BLOBs, the filesystem or object storage. Uploads can attach to existing rows or create a table row per file, extending the independent data-publishing tool beyond structured records.</description>
+      <pubDate>Mon, 21 Dec 2026 20:27:00 GMT</pubDate>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/21/datasette-files/</guid>
+      <source url="https://simonwillison.net/">Simon Willison's Weblog</source>
+    </item>
+    <item>
+      <title>Senate extends Section 702 surveillance authority only temporarily</title>
+      <link>https://apnews.com/article/1f4e0091cf103a67c1c2ab66eb9794d5</link>
+      <description>The Senate approved a short extension of Section 702, postponing a deeper fight over warrantless searches of communications collected under the foreign-intelligence program. The stopgap keeps the authority alive while lawmakers remain divided over privacy safeguards.</description>
+      <pubDate>Sun, 20 Dec 2026 08:14:14 GMT</pubDate>
+      <guid isPermaLink="true">https://apnews.com/article/1f4e0091cf103a67c1c2ab66eb9794d5</guid>
+      <source url="https://apnews.com/">AP News</source>
+    </item>
+    <item>
+      <title>Could a local TV newscast become an independent online publication?</title>
+      <link>https://www.niemanlab.org/2026/12/well-see-if-local-tv-news-can-work-independent-and-online/</link>
+      <description>Corey Hutchins considers whether Denver anchor Kyle Clark and his accountability-focused “Next” team could thrive outside corporate television. Clark's audience, direct community fundraising and commitment to Colorado make the case a useful test of independent, video-first local journalism.</description>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.niemanlab.org/2026/12/well-see-if-local-tv-news-can-work-independent-and-online/</guid>
+      <source url="https://www.niemanlab.org/">Nieman Journalism Lab</source>
+    </item>
     <item>
       <title>Four million Americans enter 2027 without a vote in Congress</title>
       <link>https://www.wunc.org/2026-12-20/4-million-americans-have-no-vote-in-congress-who-represents-them</link>
@@ -104,34 +128,5 @@
       <guid isPermaLink="false">tech-video-podcasting-open-rss-thinner-2026</guid>
       <source url="https://thetube.news/">The Tube</source>
     </item>
-    <item>
-      <title>ActivityPub 1.1 enters the W3C standards track</title>
-      <link>https://www.w3.org/TR/activitypub11/</link>
-      <description>The first public working draft of ActivityPub 1.1 advances the decentralized social protocol’s client-to-server and federation layers. The draft is explicitly unfinished, but its arrival on the W3C Recommendation track gives implementers a concrete place to debate compatibility and evolve the open social web.</description>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">acme-tech-20261217-activitypub-1-1-working-draft</guid>
-      <source url="https://www.w3.org/">World Wide Web Consortium</source>
-    </item>
-    <item>
-      <title>Celebrini and Stenberg make Sharks history together</title>
-      <link>https://www.nhl.com/news/san-jose-sharks-vegas-golden-knights-game-recap-december-16-2026</link>
-      <description>Macklin Celebrini and Ivar Stenberg extended simultaneous point streaks to 11 games in San Jose’s shootout win at Vegas. They are the first NHL teammates age 20 or younger to overlap for that long, surpassing Wayne Gretzky and Jari Kurri’s 10-game overlap in 1981—a clear new milestone after the Sharks pair reached nine last week.</description>
-      <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
-      <guid isPermaLink="false">acme-tech-20261217-sharks-celebrini-stenberg-11-game-streaks</guid>
-      <source url="https://www.nhl.com/">NHL.com</source>
-    </item>
-    <item>
-      <title>Discourse joins a European push for sovereign community infrastructure</title>
-      <link>https://blog.discourse.org/2026/12/discourse-joins-open-source-consortium-selected-for-horizon-europe-funding/</link>
-      <description>Discourse says it is one of 70 open-source projects selected for a Horizon Europe grant. Starting in January, the forum platform plans to expand its self-hostable voice and video rooms and deepen Matrix integration, giving communities a more interoperable alternative to proprietary meeting and chat services.</description>
-      <source url="https://blog.discourse.org/">Discourse</source>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-2026-12-15-discourse-superapps-matrix</guid>
-    </item>
-
-
-
-
-
   </channel>
 </rss>

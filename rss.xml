@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>Three noteworthy sports stories.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 13:51:08 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:08:44 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/rss.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Klay Thompson becomes third player to reach 3,000 career 3-pointers</title>
+      <link>https://www.nba.com/news/klay-thompson-3000-career-3-pointers</link>
+      <description>Klay Thompson joined Stephen Curry and James Harden as the only NBA players with 3,000 career 3-pointers. He reached the milestone while going 4-for-4 from deep and scoring 18 points in Miami's 128-122 victory over Chicago.</description>
+      <pubDate>Tue, 22 Dec 2026 09:26:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.nba.com/news/klay-thompson-3000-career-3-pointers</guid>
+      <source url="https://www.nba.com/">NBA.com</source>
+    </item>
+    <item>
+      <title>Patriots stun Chiefs 23-20 on DeVito's late touchdown pass</title>
+      <link>https://abcnews.com/amp/Sports/wireStory/patriots-beat-chiefs-23-20-devito-henry-td-139112862</link>
+      <description>Tommy DeVito found Hunter Henry for a touchdown with eight seconds left as New England rallied past Kansas City 23-20. The Patriots improved to 8-6 after converting a fourth-and-10 on the winning drive; the Chiefs fell to 9-5.</description>
+      <pubDate>Tue, 22 Dec 2026 04:32:00 GMT</pubDate>
+      <guid isPermaLink="true">https://abcnews.com/amp/Sports/wireStory/patriots-beat-chiefs-23-20-devito-henry-td-139112862</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
+    <item>
+      <title>U.S. Soccer appoints Roberto Martínez as USMNT coach through 2030</title>
+      <link>https://www.ussoccer.com/stories/2026/12/usmnt/roberto-martinez-named-head-coach-mens-national-team</link>
+      <description>U.S. Soccer completed the move it had been negotiating, naming Roberto Martínez to lead the men's national team through the 2030 World Cup. The former Belgium and Portugal coach will relocate to Atlanta and succeeds Mauricio Pochettino.</description>
+      <pubDate>Mon, 21 Dec 2026 17:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.ussoccer.com/stories/2026/12/usmnt/roberto-martinez-named-head-coach-mens-national-team</guid>
+      <source url="https://www.ussoccer.com/">U.S. Soccer</source>
+    </item>
     <item>
       <title>Beau Greaves wins nine straight legs in stunning world darts comeback</title>
       <link>https://sports.yahoo.com/general/articles/beau-greaves-wins-9-straight-221744917.html</link>
@@ -104,33 +128,5 @@
       <guid isPermaLink="false">acme-sports-20261218-cooper-flagg-teen-triple-double</guid>
       <source url="https://abcnews.com/">ABC News</source>
     </item>
-    <item>
-      <title>Nuggets trade Aaron Gordon to Clippers in five-player deal</title>
-      <link>https://www.wsbtv.com/sports/nuggets-agree-trade/YNLP3ZHBQM5LVO5JLC6GDIJL74/</link>
-      <description>Denver broke up part of its 2023 championship core by sending Aaron Gordon and two draft picks to the Clippers for Rui Hachimura, Kris Dunn and Derrick Jones Jr. Gordon, a two-way anchor during the Nuggets' title run, gives Los Angeles another proven playoff forward while Denver adds depth and flexibility.</description>
-      <source url="https://apnews.com/">Associated Press</source>
-      <pubDate>Thu, 17 Dec 2026 04:13:00 GMT</pubDate>
-      <guid isPermaLink="false">sports-2026-12-16-aaron-gordon-clippers-trade</guid>
-    </item>
-    <item>
-      <title>FIFA rejects 64-team plan and keeps 2030 World Cup at 48</title>
-      <link>https://www.local10.com/sports/2026/12/16/fifa-shuts-down-plan-for-64-team-2030-world-cup-with-entry-quotas-agreed-for-48/</link>
-      <description>FIFA confirmed that the centennial 2030 World Cup will remain a 48-team tournament, ending a proposal to expand it to 64. The governing council also approved regional qualifying quotas for an edition staged across Spain, Portugal and Morocco, with opening centenary matches in Uruguay, Argentina and Paraguay.</description>
-      <source url="https://apnews.com/">Associated Press</source>
-      <pubDate>Wed, 16 Dec 2026 15:12:00 GMT</pubDate>
-      <guid isPermaLink="false">sports-2026-12-16-fifa-2030-world-cup-48-teams</guid>
-    </item>
-    <item>
-      <title>Scottie Scheffler matches Tiger Woods with fifth straight player-of-year award</title>
-      <link>https://www.pgatour.com/article/news/latest/2026/12/16/scottie-scheffler-named-2026-pga-tour-player-of-the-year%2C--kristoffer-reitan-voted-rookie-of-the-year</link>
-      <description>Scheffler won the PGA Tour's Jack Nicklaus Award for a fifth consecutive season, matching Tiger Woods for the longest streak since the honor began in 1990. The world No. 1 won three official events in 2026, including the FedExCup at the Tour Championship. Norway's Kristoffer Reitan was voted rookie of the year.</description>
-      <source url="https://www.pgatour.com/">PGA Tour</source>
-      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">sports-2026-12-16-scheffler-fifth-player-year</guid>
-    </item>
-
-
-
-
   </channel>
 </rss>

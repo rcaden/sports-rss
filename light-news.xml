@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/light-news.xml</link>
     <description>Positive, lighthearted and unusual current news.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 13:08:44 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:15:20 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/light-news.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Gold coins keep appearing in Pittsburgh-area Salvation Army kettles</title>
+      <link>https://www.wpxi.com/news/local/3-gold-coins-placed-salvation-army-red-kettles-across-allegheny-county/DMLC5LXQHFFBNGZVE444JXLOKQ/</link>
+      <description>Three more gold coins turned up in Salvation Army red kettles around Allegheny County, bringing the local holiday total to five. The anonymous gifts include coins valued at as much as $3,500, continuing a cheerful tradition of surprise donations.</description>
+      <pubDate>Tue, 22 Dec 2026 20:16:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.wpxi.com/news/local/3-gold-coins-placed-salvation-army-red-kettles-across-allegheny-county/DMLC5LXQHFFBNGZVE444JXLOKQ/</guid>
+      <source url="https://www.wpxi.com/">WPXI</source>
+    </item>
+    <item>
+      <title>Beavers return to Wharfedale in first release for the Yorkshire valley</title>
+      <link>https://beavertrust.org/beavers-reintroduced-on-denton-reserve-the-first-to-be-released-in-wharfedale/</link>
+      <description>A family of beavers has been released at the 2,500-acre Denton Reserve, the first such return to Wharfedale. Conservationists expect the industrious newcomers to create wetlands, slow floodwater and make more room for wildlife.</description>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://beavertrust.org/beavers-reintroduced-on-denton-reserve-the-first-to-be-released-in-wharfedale/</guid>
+      <source url="https://beavertrust.org/">Beaver Trust</source>
+    </item>
+    <item>
+      <title>NORAD volunteers prepare for another Christmas Eve tracking Santa</title>
+      <link>https://apnews.com/article/6053acbc17ac1c73cb499c1d8215a19e</link>
+      <description>More than 1,000 volunteers are ready to answer calls and update NORAD's Santa tracker on Christmas Eve. The 70-year tradition began with a misprinted department-store phone number in 1955 and drew about 440,000 calls last year.</description>
+      <pubDate>Mon, 21 Dec 2026 12:15:11 GMT</pubDate>
+      <guid isPermaLink="true">https://apnews.com/article/6053acbc17ac1c73cb499c1d8215a19e</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
     <item>
       <title>Mykonos pelican mascot tradition enters its eighth decade</title>
       <link>https://apnews.com/article/3e4f8765aade2cafd43c0637574265f4</link>
@@ -103,30 +127,6 @@
       <pubDate>Sat, 19 Dec 2026 01:58:41 GMT</pubDate>
       <guid isPermaLink="false">light-needoh-squishies-small-toy-stores-2026</guid>
       <source url="https://apnews.com/">Associated Press</source>
-    </item>
-    <item>
-      <title>Flashlight crowds send nightly “sweet dreams” to children in a hospital</title>
-      <link>https://apnews.com/article/4acfc3ce085ec82d3737b208dab18448</link>
-      <description>Hundreds gather outside Corewell Health Children’s near Detroit for a synchronized 10-minute flashlight show that pediatric patients answer from their windows. The Moonbeams for Sweet Dreams tradition runs nightly through Dec. 23; Scout troops, firefighters, bus drivers, choirs and former patients’ families have joined in.</description>
-      <pubDate>Thu, 17 Dec 2026 23:25:37 GMT</pubDate>
-      <guid isPermaLink="false">acme-light-20261218-moonbeams-sweet-dreams-hospital</guid>
-      <source url="https://apnews.com/">Associated Press</source>
-    </item>
-    <item>
-      <title>Airport crew gives a lost stuffed otter a first-class trip home</title>
-      <link>https://apnews.com/article/d02cfe3c02cdfbe44b47a9b152fe3481</link>
-      <description>After mechanic Kolton Reis found Pinky Galaxy outside Bismarck Airport, staff photographed the stuffed otter “working” on forklifts, runways and aircraft while searching for her owner. A volunteer pilot then flew Pinky 45 minutes to reunite her with 5-year-old Sophie, complete with airport souvenirs.</description>
-      <pubDate>Wed, 16 Dec 2026 19:23:30 GMT</pubDate>
-      <guid isPermaLink="false">acme-light-20261218-pinky-stuffed-otter-airport-home</guid>
-      <source url="https://apnews.com/">Associated Press</source>
-    </item>
-    <item>
-      <title>Students put Al Plowcino and Dolly Plowton on snow duty</title>
-      <link>https://apps.itd.idaho.gov/Apps/MediaManagerMVC/pressrelease/Preview/13098</link>
-      <description>Idaho transportation workers chose 12 student-submitted names for working snowplows after 668 anonymous votes. The winners include Al Plowcino, Dolly Plowton, Scoop Dawg, MissSnowItAll and two different versions of Mike Wazowski. The names will appear on trucks in all six highway districts.</description>
-      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">acme-light-20261218-idaho-snowplow-names</guid>
-      <source url="https://itd.idaho.gov/">Idaho Transportation Department</source>
     </item>
   </channel>
 </rss>

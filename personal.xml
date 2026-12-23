@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/personal.xml</link>
     <description>Noteworthy articles from across the web.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 13:08:44 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:15:20 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/personal.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>How to read graded-comic prices without being fooled by one sale</title>
+      <link>https://club.zapkapowcomics.com/blog/graded-comic-prices-how-to-read-the-market-correctly</link>
+      <description>This practical guide treats graded-comic values as ranges built from completed sales at the same grade, not fixed prices. It explains outliers, fees, page quality, newsstand premiums and grade cliffs—useful context when deciding whether a modern book is worth submitting or selling raw.</description>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://club.zapkapowcomics.com/blog/graded-comic-prices-how-to-read-the-market-correctly</guid>
+      <source url="https://club.zapkapowcomics.com/">Zap-Kapow Comics</source>
+    </item>
+    <item>
+      <title>The 1931 Dracula and Frankenstein films are about to enter the public domain</title>
+      <link>https://apnews.com/article/878e8b7627450a545c1626f94b900dc5</link>
+      <description>On Jan. 1, the Bela Lugosi Dracula and Boris Karloff Frankenstein films become public property in the United States after 95 years. The report carefully separates the newly free film elements from older novels, stage adaptations and surviving trademarks—a rich piece of copyright archaeology.</description>
+      <pubDate>Thu, 10 Dec 2026 19:52:22 GMT</pubDate>
+      <guid isPermaLink="true">https://apnews.com/article/878e8b7627450a545c1626f94b900dc5</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
+    <item>
+      <title>Cynthia Garris becomes St. Augustine's first Black mayor</title>
+      <link>https://jaxtoday.org/2026/12/08/cynthia-garris-st-augustine/</link>
+      <description>Cynthia Garris was sworn in as the first Black mayor in St. Augustine's 461-year history. The local account places the milestone in the city’s longer civil-rights story and records the Dec. 7 ceremony, the new commission and the community figures who witnessed it.</description>
+      <pubDate>Tue, 08 Dec 2026 15:40:00 GMT</pubDate>
+      <guid isPermaLink="true">https://jaxtoday.org/2026/12/08/cynthia-garris-st-augustine/</guid>
+      <source url="https://jaxtoday.org/">Jacksonville Today</source>
+    </item>
     <item>
       <title>USF guide makes midcentury copyright-renewal research more practical</title>
       <link>https://lib.usf.edu/digital-dialogs/2026/05/19/usco-virtual-card-catalog-and-search-copyright-renewals/</link>
@@ -103,30 +127,6 @@
       <pubDate>Fri, 01 May 2015 12:00:00 GMT</pubDate>
       <guid isPermaLink="false">personal-iipc-warc-deduplication-provenance</guid>
       <source url="https://netpreserve.org/">International Internet Preservation Consortium</source>
-    </item>
-    <item>
-      <title>Apple’s checklist exposes hidden problems in a used iPhone</title>
-      <link>https://support.apple.com/en-us/104999</link>
-      <description>Apple’s official preowned-iPhone checklist covers return policy, Activation Lock, parts and service history, battery health, carrier lock, cameras, buttons, speakers, microphones and display. It is a practical inspection sequence for finding trouble before loading personal data or committing to the device.</description>
-      <pubDate>Mon, 16 Mar 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-apple-used-iphone-checklist-2026</guid>
-      <source url="https://support.apple.com/">Apple Support</source>
-    </item>
-    <item>
-      <title>Image Comics records Captain Tootsie’s Savage Dragon return</title>
-      <link>https://imagecomics.com/comics/releases/savage-dragon-241</link>
-      <description>Image Comics’ page for Savage Dragon #241 documents Erik Larsen’s revival of Golden Age product pitchman Captain Tootsie. The former candy-advertising hero reappears as a government operative sent to Toronto to capture Malcolm Dragon—a useful primary-source trail for anyone tracing public-domain characters into modern comics.</description>
-      <pubDate>Wed, 02 Jan 2019 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-captain-tootsie-savage-dragon-241</guid>
-      <source url="https://imagecomics.com/">Image Comics</source>
-    </item>
-    <item>
-      <title>DC revisits the strange inventions of Fleischer’s Superman cartoons</title>
-      <link>https://www.dc.com/blog/2023/03/08/max-fleischer-s-superman-1941-1943</link>
-      <description>DC’s historical survey of the 1941–43 Fleischer Superman shorts highlights their cinematic animation, the Mechanical Monsters, Arctic Giant and Bulleteers, and the series’ lasting visual influence. It is a concise map of original screen creations that grew around a comic-book character during animation’s Golden Age.</description>
-      <pubDate>Wed, 08 Mar 2023 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-dc-fleischer-superman-1941-1943</guid>
-      <source url="https://www.dc.com/">DC</source>
     </item>
   </channel>
 </rss>

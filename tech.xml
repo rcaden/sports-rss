@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/tech.xml</link>
     <description>Articles about software, publishing and the open web.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 13:08:44 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:15:20 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/tech.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>FCC replaces local radio and TV ownership caps with case-by-case review</title>
+      <link>https://www.reuters.com/business/media-telecom/us-fcc-votes-ease-ownership-limits-local-tv-radio-stations-2026-12-17/</link>
+      <description>The FCC voted to lift fixed limits on how many local radio and television stations one company may own, moving to discretionary reviews. Broadcasters call it overdue modernization; critics warn it could reduce independent local reporting and viewpoint diversity.</description>
+      <pubDate>Thu, 17 Dec 2026 17:06:18 GMT</pubDate>
+      <guid isPermaLink="true">https://www.reuters.com/business/media-telecom/us-fcc-votes-ease-ownership-limits-local-tv-radio-stations-2026-12-17/</guid>
+      <source url="https://www.reuters.com/">Reuters</source>
+    </item>
+    <item>
+      <title>A one-click subscription experiment joins RSS with portable ATProto accounts</title>
+      <link>https://blog.louisgray.com/2026/12/how-to-add-one-click-subscribe-via.html</link>
+      <description>Louis Gray built a drop-in subscription button that lets blogs publish through RSS while readers store follows in portable ATProto accounts. It works with static sites and major publishing systems, requires no Webnerd account and has already been adopted by the Google Open Source blog.</description>
+      <pubDate>Wed, 16 Dec 2026 05:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.louisgray.com/2026/12/how-to-add-one-click-subscribe-via.html</guid>
+      <source url="https://blog.louisgray.com/">louisgray.com</source>
+    </item>
+    <item>
+      <title>Podcasting 2.0 debates whether open RSS is shrinking or returning to its roots</title>
+      <link>https://podcasts.apple.com/gb/podcast/episode-280-cridle-tickle/id1584274529?i=1000807033345</link>
+      <description>Adam Curry and Dave Jones examine claims that large shows are drifting toward closed distribution, arguing that open podcast feeds may instead become scrappier and more independent. The episode also covers feed piracy, namespace proposals, identifiers and app infrastructure.</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://podcasts.apple.com/gb/podcast/episode-280-cridle-tickle/id1584274529?i=1000807033345</guid>
+      <source url="https://podcasting2.org/">Podcasting 2.0</source>
+    </item>
     <item>
       <title>Datasette gains flexible file storage and row attachments</title>
       <link>https://simonwillison.net/2026/Dec/21/datasette-files/</link>
@@ -103,30 +127,6 @@
       <pubDate>Fri, 18 Dec 2026 04:31:02 GMT</pubDate>
       <guid isPermaLink="false">tech-sharks-locker-room-visit-regrettable-2026</guid>
       <source url="https://apnews.com/">Associated Press</source>
-    </item>
-    <item>
-      <title>Podcast platforms get one consistent set of web badges</title>
-      <link>https://podnews.net/update/buttons-and-badges</link>
-      <description>Podlink’s Nathan Gathright updated a free set of consistent podcast badges and app icons, with editable calls to action, flat and liquid-glass styles, and the refreshed Apple Podcasts mark. Podnews adopted the set across its own site—a small, useful bit of open-web infrastructure for shows distributed through many RSS apps.</description>
-      <pubDate>Thu, 17 Dec 2026 12:13:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-podlink-consistent-podcast-badges-2026</guid>
-      <source url="https://podnews.net/">Podnews</source>
-    </item>
-    <item>
-      <title>A fresh census finds RSS alive on 942 of 1,000 leading sites</title>
-      <link>https://feeder.co/knowledge-base/rss-basics/is-rss-dead/</link>
-      <description>Feeder checked the 1,000 most-followed websites and found working RSS on 942, including major newsrooms and services that generate feeds quietly. The article also documents notable losses and explains why feeds remain essential to podcast apps and independent reading even when publishers hide the familiar orange icon.</description>
-      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-feeder-state-of-rss-2026</guid>
-      <source url="https://feeder.co/">Feeder</source>
-    </item>
-    <item>
-      <title>Video platforms are thinning podcasting’s open RSS layer</title>
-      <link>https://thetube.news/platforms/podcasting-week-video-gains-ground-open-rss-feed-looks-thinner</link>
-      <description>The Tube connects several developments—Instagram’s new video show, Spotify’s video push and research showing many leading podcasts lack public feeds—to a larger migration toward platform-bound distribution. Its concise analysis frames the interoperability cost when “podcast” increasingly means video inside a single company’s app.</description>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-video-podcasting-open-rss-thinner-2026</guid>
-      <source url="https://thetube.news/">The Tube</source>
     </item>
   </channel>
 </rss>

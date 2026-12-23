@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>Three noteworthy sports stories.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 13:08:44 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:15:20 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/rss.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Sharks win fifth straight as Sherwood scores twice against Kraken</title>
+      <link>https://sports.yahoo.com/nhl/articles/sherwood-scores-two-goals-sharks-054251184.html</link>
+      <description>Kiefer Sherwood scored twice and San Jose beat Seattle 5-2 for its fifth consecutive victory, the Sharks' longest winning streak since 2018. Macklin Celebrini extended his point streak to 13 games, matching the third-longest run in franchise history.</description>
+      <pubDate>Wed, 23 Dec 2026 05:42:00 GMT</pubDate>
+      <guid isPermaLink="true">https://sports.yahoo.com/nhl/articles/sherwood-scores-two-goals-sharks-054251184.html</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
+    <item>
+      <title>Durant's attorney challenges Nike over abrupt end to lifetime deal</title>
+      <link>https://apnews.com/article/3a17f6552bf0fc4ad7907167f4539f77</link>
+      <description>Kevin Durant's attorney Alex Spiro said Nike must answer for terminating the Houston star's lifetime contract after Durant invested in the rival Futures Basketball League. The move ended a 19-year relationship that produced 19 signature shoe lines; Nike had no immediate response.</description>
+      <pubDate>Tue, 22 Dec 2026 19:06:24 GMT</pubDate>
+      <guid isPermaLink="true">https://apnews.com/article/3a17f6552bf0fc4ad7907167f4539f77</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
+    <item>
+      <title>Mexican and Venezuelan leagues open roster spots to locked-out MLB players</title>
+      <link>https://www.reuters.com/sports/mexican-venezuelan-leagues-allow-mlb-players-2027--flm-2026-12-22/</link>
+      <description>Winter leagues in Mexico and Venezuela will allow active major leaguers to play during the MLB lockout. Mexico's 20 clubs may carry six apiece and Venezuela's eight clubs four, potentially creating 152 jobs while negotiations remain stalled.</description>
+      <pubDate>Tue, 22 Dec 2026 18:28:15 GMT</pubDate>
+      <guid isPermaLink="true">https://www.reuters.com/sports/mexican-venezuelan-leagues-allow-mlb-players-2027--flm-2026-12-22/</guid>
+      <source url="https://www.reuters.com/">Reuters</source>
+    </item>
     <item>
       <title>Klay Thompson becomes third player to reach 3,000 career 3-pointers</title>
       <link>https://www.nba.com/news/klay-thompson-3000-career-3-pointers</link>
@@ -103,30 +127,6 @@
       <pubDate>Fri, 18 Dec 2026 18:19:00 GMT</pubDate>
       <guid isPermaLink="false">sports-usmnt-roberto-martinez-talks-2026</guid>
       <source url="https://www.sportsnet.ca/">Sportsnet</source>
-    </item>
-    <item>
-      <title>MLB lockout talks end for 2026 without touching the salary-cap fight</title>
-      <link>https://apnews.com/article/389dc399188b8fc2bc3b04b4c1024098</link>
-      <description>Major League Baseball and the players’ association finished their last scheduled bargaining session of 2026 without discussing the owners’ first salary-cap proposal since the 1994-95 strike. AP baseball writer Ronald Blum reports talks will resume in January, with spring training scheduled for Feb. 9 and opening day March 24.</description>
-      <pubDate>Thu, 17 Dec 2026 20:24:29 GMT</pubDate>
-      <guid isPermaLink="false">acme-sports-20261218-mlb-lockout-bargaining-pause</guid>
-      <source url="https://apnews.com/">Associated Press</source>
-    </item>
-    <item>
-      <title>Judge clears Texas Tech quarterback to play in the CFP</title>
-      <link>https://www.wowt.com/2026/12/18/texas-tech-qb-thomas-castellanos-gets-court-order-allowing-him-play-cfp-game/</link>
-      <description>A Lubbock County judge issued a temporary restraining order allowing Thomas Castellanos to face Miami in Texas Tech’s first-round playoff game. The CFP said the Red Raiders would not risk forfeiture while the order remains in force. AP writer Eric Olson reports the eligibility dispute returns for a Dec. 31 injunction hearing.</description>
-      <pubDate>Fri, 18 Dec 2026 09:27:00 GMT</pubDate>
-      <guid isPermaLink="false">acme-sports-20261218-castellanos-cfp-court-order</guid>
-      <source url="https://www.wowt.com/">WOWT</source>
-    </item>
-    <item>
-      <title>Cooper Flagg joins the NBA’s teenage triple-double club</title>
-      <link>https://abcnews.com/Sports/wireStory/cooper-flagg-gets-career-triple-double-age-19-139027473</link>
-      <description>Dallas rookie Cooper Flagg totaled 19 points, 13 rebounds and 13 assists against Philadelphia, becoming the sixth teenager in NBA history with a triple-double. The milestone came despite 10 turnovers and a 111-108 Mavericks loss; LeBron James, who never recorded one as a teenager, praised Flagg afterward.</description>
-      <pubDate>Fri, 18 Dec 2026 04:12:00 GMT</pubDate>
-      <guid isPermaLink="false">acme-sports-20261218-cooper-flagg-teen-triple-double</guid>
-      <source url="https://abcnews.com/">ABC News</source>
     </item>
   </channel>
 </rss>

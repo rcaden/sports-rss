@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>Three noteworthy sports stories.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 13:15:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:44:43 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/rss.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>MLB tells Congress it has lost money for seven straight seasons</title>
+      <link>https://apnews.com/article/mlb-lockout-8be4ccb9c1f3d5640628f6dce1890853</link>
+      <description>In a new letter to Congress, Rob Manfred defended MLB’s push for a salary cap and said the league has posted seven straight years of operating losses. MLB did not supply figures to back up that claim, and the players’ union disputes the league’s accounting of players’ revenue share.</description>
+      <pubDate>Wed, 23 Dec 2026 17:13:23 GMT</pubDate>
+      <guid isPermaLink="true">https://apnews.com/article/mlb-lockout-8be4ccb9c1f3d5640628f6dce1890853</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
+    <item>
+      <title>NBA awards Las Vegas its 31st franchise</title>
+      <link>https://www.nba.com/news/nba-board-of-governors-awards-las-vegas-expansion-team-to-nancy-and-bill-laurie</link>
+      <description>NBA owners unanimously approved an expansion team led by Nancy and Bill Laurie. Las Vegas will begin play in 2029–30, and the ownership group will build a new arena. It is the league’s first expansion award since Charlotte in 2002.</description>
+      <pubDate>Tue, 22 Dec 2026 22:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.nba.com/news/nba-board-of-governors-awards-las-vegas-expansion-team-to-nancy-and-bill-laurie</guid>
+      <source url="https://www.nba.com/">NBA</source>
+    </item>
+    <item>
+      <title>Manchester City’s appeal hearing ends in Premier League financial case</title>
+      <link>https://www.skysports.com/football/news/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches</link>
+      <description>Sky Sports’ Kaveh Solhekol reports that Manchester City’s appeal hearing has concluded. The club denies wrongdoing and is seeking to overturn a commission’s finding that it broke 114 Premier League financial rules. The appeal panel is expected to deliver its decision in January.</description>
+      <pubDate>Tue, 22 Dec 2026 08:13:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.skysports.com/football/news/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches</guid>
+      <source url="https://www.skysports.com/">Sky Sports</source>
+    </item>
     <item>
       <title>Sharks win fifth straight as Sherwood scores twice against Kraken</title>
       <link>https://sports.yahoo.com/nhl/articles/sherwood-scores-two-goals-sharks-054251184.html</link>
@@ -103,30 +127,6 @@
       <pubDate>Sun, 20 Dec 2026 04:34:00 GMT</pubDate>
       <guid isPermaLink="false">sports-bills-afc-east-title-2026-12-19</guid>
       <source url="https://www.nfl.com/">NFL.com</source>
-    </item>
-    <item>
-      <title>BYU ends Indiana’s title defense in the CFP opener</title>
-      <link>https://abcnews.com/Sports/wireStory/bachmeier-leads-10-byu-31-21-cfp-win-139055834</link>
-      <description>Bear Bachmeier produced 242 total yards and three touchdowns, and Faletau Satuala returned an interception 100 yards as BYU beat defending champion Indiana 31-21. In its first College Football Playoff appearance, BYU advanced to a New Year’s Day Peach Bowl meeting with No. 1 Georgia.</description>
-      <pubDate>Sat, 19 Dec 2026 04:26:00 GMT</pubDate>
-      <guid isPermaLink="false">sports-byu-indiana-cfp-2026-12-18</guid>
-      <source url="https://abcnews.com/">ABC News</source>
-    </item>
-    <item>
-      <title>MLB ends special Pride Night uniforms after 2026 disputes</title>
-      <link>https://apnews.com/article/e7393ad8dda3cfd035b77a2313b9b512</link>
-      <description>Commissioner Rob Manfred told all 30 clubs that MLB will no longer permit Pride Night alterations to uniforms, hats or gear, though teams may continue the events through giveaways, ceremonies and other promotions. The Associated Press obtained the memo, which follows disputes involving Giants and Dodgers players in June.</description>
-      <pubDate>Sat, 19 Dec 2026 02:34:05 GMT</pubDate>
-      <guid isPermaLink="false">sports-mlb-pride-uniform-policy-2026</guid>
-      <source url="https://apnews.com/">Associated Press</source>
-    </item>
-    <item>
-      <title>U.S. Soccer negotiates with Roberto Martínez for men’s coaching job</title>
-      <link>https://www.sportsnet.ca/soccer/article/ap-source-roberto-martinez-in-negotiations-to-take-over-as-u-s-mens-coach/</link>
-      <description>U.S. Soccer is working on a deal with Roberto Martínez to replace Mauricio Pochettino as men’s national-team coach, a person familiar with the talks told the Associated Press. Martínez coached Belgium and Portugal at three World Cups and would take over early in the cycle leading to the 2030 tournament.</description>
-      <pubDate>Fri, 18 Dec 2026 18:19:00 GMT</pubDate>
-      <guid isPermaLink="false">sports-usmnt-roberto-martinez-talks-2026</guid>
-      <source url="https://www.sportsnet.ca/">Sportsnet</source>
     </item>
   </channel>
 </rss>

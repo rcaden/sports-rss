@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/personal.xml</link>
     <description>Noteworthy articles from across the web.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 13:15:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:44:43 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/personal.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>The lumberyard that helped build Jacksonville for a century</title>
+      <link>https://jaxtoday.org/2026/12/23/the-jaxson-carolina-lumber-co/</link>
+      <description>Ennis Davis traces Carolina Lumber from the opening of its Jacksonville lumberyard in 1910 to the company’s closure in 2018. The surviving Phelps Street warehouse and the archival photos tell the story of an industrial business that supplied generations of local builders.</description>
+      <pubDate>Wed, 23 Dec 2026 19:50:00 GMT</pubDate>
+      <guid isPermaLink="true">https://jaxtoday.org/2026/12/23/the-jaxson-carolina-lumber-co/</guid>
+      <source url="https://jaxtoday.org/">Jacksonville Today</source>
+    </item>
+    <item>
+      <title>What a full WordPress migration moves—and what it overwrites</title>
+      <link>https://wordpress.com/support/import/import-using-all-in-one-migration/</link>
+      <description>WordPress.com’s guide, reviewed Dec. 23, walks through moving a site with its plugins, theme and users intact. It explains how to prepare the old site, check account and encoding settings, and avoid a nasty surprise: importing the backup replaces the entire destination site.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wordpress.com/support/import/import-using-all-in-one-migration/</guid>
+      <source url="https://wordpress.com/support/">WordPress.com Support</source>
+    </item>
+    <item>
+      <title>What it takes to publish a scoped application in the ServiceNow Store</title>
+      <link>https://www.servicenow.com/docs/r/application-development/t_PublishAppsToTheServiceNowStore.html</link>
+      <description>ServiceNow’s publishing checklist separates Store requirements from the mechanics of pushing a build: the application must be privately scoped and certified, the publisher must be in the partner program, and a delegated developer needs the appropriate publishing permission. Global-scope apps are not eligible.</description>
+      <pubDate>Thu, 12 Mar 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.servicenow.com/docs/r/application-development/t_PublishAppsToTheServiceNowStore.html</guid>
+      <source url="https://www.servicenow.com/docs/">ServiceNow Documentation</source>
+    </item>
     <item>
       <title>How to read graded-comic prices without being fooled by one sale</title>
       <link>https://club.zapkapowcomics.com/blog/graded-comic-prices-how-to-read-the-market-correctly</link>
@@ -103,30 +127,6 @@
       <pubDate>Sun, 20 Nov 2022 12:00:00 GMT</pubDate>
       <guid isPermaLink="false">personal-1991-comic-images-x-force-checklist</guid>
       <source url="https://www.tradercracks.com/">Trader Cracks</source>
-    </item>
-    <item>
-      <title>HP confirms the 90-watt supply for both EliteDesk minis</title>
-      <link>https://support.hp.com/us-en/product/setup-user-guides/ac-adapter-90w/model/7805776</link>
-      <description>HP’s compatibility list explicitly includes both the EliteDesk 800 G5 Desktop Mini and 800 G6 Desktop Mini. That makes the genuine 90-watt Desktop Mini adapter the clean one-charger answer for the two identical G5 units and the G6 from the auction, without relying on a physically compatible third-party tip.</description>
-      <pubDate>Wed, 16 Sep 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-hp-desktop-mini-90w-compatibility</guid>
-      <source url="https://support.hp.com/">HP Support</source>
-    </item>
-    <item>
-      <title>Dell’s OptiPlex 7050 manual turns blink patterns into diagnoses</title>
-      <link>https://www.dell.com/support/product-details/en-us/product/optiplex-7050-micro/resources/manuals</link>
-      <description>Dell’s updated owner’s manual collects the OptiPlex 7050 Micro specifications, preboot SupportAssist checks and power-LED diagnostic codes in one place. It is the best starting point for triaging the pallet machines: record each blink code, run the F12 diagnostics when a unit posts and separate adapter problems from board, memory or storage failures.</description>
-      <pubDate>Thu, 13 Apr 2023 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-dell-optiplex-7050-micro-manual</guid>
-      <source url="https://www.dell.com/">Dell Support</source>
-    </item>
-    <item>
-      <title>Web archivists explain how deduplication can preserve provenance</title>
-      <link>https://iipc.github.io/warc-specifications/specifications/warc-format/meetings/2015-05-01-IIPC-GA-WARC-Meeting-Minutes/</link>
-      <description>IIPC’s WARC workshop minutes point to a standard method for representing duplicate captures with revisit records rather than erasing them. For the Opensource.com mirror, the useful distinction is between removing redundant presentation copies from the rebuilt site and retaining archive records that preserve original target URLs, capture times and provenance.</description>
-      <pubDate>Fri, 01 May 2015 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-iipc-warc-deduplication-provenance</guid>
-      <source url="https://netpreserve.org/">International Internet Preservation Consortium</source>
     </item>
   </channel>
 </rss>

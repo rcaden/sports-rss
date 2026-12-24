@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/tech.xml</link>
     <description>Articles about software, publishing and the open web.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 13:15:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:44:43 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/tech.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>NetNewsWire tries a custom Mac toolbar after 24 years</title>
+      <link>https://inessential.com/2026/12/22/netnewswire-7-5-beta-and-custom.html</link>
+      <description>Brent Simmons explains why the NetNewsWire 7.5 beta replaces the standard Mac toolbar: the feed reader’s developer wanted fewer translucent effects and more control over how the interface looks. The beta also refreshes the default article theme and keeps the old one as an option.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://inessential.com/2026/12/22/netnewswire-7-5-beta-and-custom.html</guid>
+      <source url="https://inessential.com/">inessential</source>
+    </item>
+    <item>
+      <title>Ben Werdmuller makes the case for letting newsrooms experiment</title>
+      <link>https://werd.io/predictions-for-journalism/</link>
+      <description>Writing about Nieman Lab’s annual predictions, Ben Werdmuller argues that newsrooms cannot rebuild trust by guessing what communities want. He calls for trying new services and business models, and highlights colleagues who argue for funding experiments even when many are likely to fail.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://werd.io/predictions-for-journalism/</guid>
+      <source url="https://werd.io/">Ben Werdmuller</source>
+    </item>
+    <item>
+      <title>Why Kodak is bringing back microfilm</title>
+      <link>https://www.thenationalnews.com/future/technology/2026/12/15/is-kodak-bringing-back-microfilm/</link>
+      <description>Kodak is returning to microfilm manufacturing, with a new range due in 2027. The National explains why archivists still want a copy that can be read with light and magnification: digital copies are convenient to search and share, but film can stay readable without the hardware or software used to make it.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.thenationalnews.com/future/technology/2026/12/15/is-kodak-bringing-back-microfilm/</guid>
+      <source url="https://www.thenationalnews.com/">The National</source>
+    </item>
     <item>
       <title>FCC replaces local radio and TV ownership caps with case-by-case review</title>
       <link>https://www.reuters.com/business/media-telecom/us-fcc-votes-ease-ownership-limits-local-tv-radio-stations-2026-12-17/</link>
@@ -103,30 +127,6 @@
       <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="false">tech-xkcd-internet-friends-tidbits-2026</guid>
       <source url="https://tidbits.com/">TidBITS</source>
-    </item>
-    <item>
-      <title>Press-freedom count finds 341 journalists jailed worldwide</title>
-      <link>https://cpj.org/2026/12/number-of-jailed-journalists-climbs-to-341-in-2026-the-majority-on-anti-state-charges/</link>
-      <description>The Committee to Protect Journalists counted 341 reporters imprisoned for their work on Dec. 1, the sixth consecutive year above 300. More than half face anti-state charges, and 30% report health problems linked to mistreatment or denied care—a stark measure of governments recasting journalism as a national-security threat.</description>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-cpj-341-jailed-journalists-2026</guid>
-      <source url="https://cpj.org/">Committee to Protect Journalists</source>
-    </item>
-    <item>
-      <title>RSS Grabber finds, tests and exports a site’s feeds</title>
-      <link>https://chromewebstore.google.com/detail/rss-grabber-find-test-fee/meglbljeehpjhcjpfaidgonlkcldkndg</link>
-      <description>A new browser extension discovers RSS, Atom and JSON feeds on a site, checks whether they work and remain current, scans every open tab, and exports the results as OPML. It also tests podcast enclosures and directory tags—exactly the sort of small, practical bridge that keeps feed discovery usable on the modern web.</description>
-      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-rss-grabber-feed-testing-opml-2026</guid>
-      <source url="https://chromewebstore.google.com/">Chrome Web Store</source>
-    </item>
-    <item>
-      <title>Sharks call a controversial locker-room visit “regrettable”</title>
-      <link>https://apnews.com/article/8eee3cb8c5de88e07b10ee265549c8df</link>
-      <description>The San Jose Sharks apologized after rapper Tekashi 6ix9ine entered the locker room following Wednesday’s shootout win in Las Vegas. Barclay Goodrow said he invited the guest without knowing his criminal history; the club called the episode regrettable and said it did not reflect the organization’s standards.</description>
-      <pubDate>Fri, 18 Dec 2026 04:31:02 GMT</pubDate>
-      <guid isPermaLink="false">tech-sharks-locker-room-visit-regrettable-2026</guid>
-      <source url="https://apnews.com/">Associated Press</source>
     </item>
   </channel>
 </rss>

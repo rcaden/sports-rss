@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/light-news.xml</link>
     <description>Positive, lighthearted and unusual current news.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 13:15:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:44:43 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/light-news.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Surfing Santa keeps a family Christmas tradition afloat in Seal Beach</title>
+      <link>https://apnews.com/article/christmas-santa-southern-california-surfing-2950b6130a1d624900d3e41ae1608dd5</link>
+      <description>Longboarder Michael Pless Jr. paddled out in a red wetsuit and Santa cap as spectators watched from Seal Beach Pier. He inherited the holiday gig from his father, who started it in the late 1960s. Unlike the elder Surfing Santa, he grows his own beard for the occasion.</description>
+      <pubDate>Thu, 24 Dec 2026 02:48:12 GMT</pubDate>
+      <guid isPermaLink="true">https://apnews.com/article/christmas-santa-southern-california-surfing-2950b6130a1d624900d3e41ae1608dd5</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
+    <item>
+      <title>An Arizona neighborhood lights up 13 houses for Christmas on Comstock</title>
+      <link>https://abcnews.com/amp/Sports/wireStory/110000-lights-family-jets-austin-mcnamara-helps-arizona-139153895</link>
+      <description>More than 110,000 synchronized lights stretch across 13 homes in Gilbert, Arizona. The display started with the family of New York Jets punter Austin McNamara and grew into a holiday outing that people can enjoy on foot or from their cars.</description>
+      <pubDate>Wed, 23 Dec 2026 20:23:00 GMT</pubDate>
+      <guid isPermaLink="true">https://abcnews.com/amp/Sports/wireStory/110000-lights-family-jets-austin-mcnamara-helps-arizona-139153895</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
+    <item>
+      <title>Florida sanctuary chimpanzee thrives after a first-of-its-kind pacemaker</title>
+      <link>https://apnews.com/article/3ade8d82bb0fa8f0a39d4d9150b16be3</link>
+      <description>Roger, a 35-year-old chimpanzee at a Fort Pierce sanctuary, has recovered from an August operation to implant a leadless pacemaker. The veterinary team waited several months before announcing the result. His veterinarian says he is back to leading his group.</description>
+      <pubDate>Tue, 22 Dec 2026 19:50:47 GMT</pubDate>
+      <guid isPermaLink="true">https://apnews.com/article/3ade8d82bb0fa8f0a39d4d9150b16be3</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
     <item>
       <title>Gold coins keep appearing in Pittsburgh-area Salvation Army kettles</title>
       <link>https://www.wpxi.com/news/local/3-gold-coins-placed-salvation-army-red-kettles-across-allegheny-county/DMLC5LXQHFFBNGZVE444JXLOKQ/</link>
@@ -103,30 +127,6 @@
       <pubDate>Wed, 16 Dec 2026 03:59:00 GMT</pubDate>
       <guid isPermaLink="false">light-lucy-taylor-105-winter-prom-2026</guid>
       <source url="https://www.cbsnews.com/">CBS Philadelphia</source>
-    </item>
-    <item>
-      <title>Rhode Island artisans turn sheets of brass into White House history</title>
-      <link>https://apnews.com/article/fb1447587d8cfabcdd3f1611b96064fa</link>
-      <description>ChemArt has made the official White House ornament for 45 years, transforming etched brass into hand-assembled keepsakes. The 2026 design marks America’s 250th birthday with a tiny, readable Declaration of Independence printed on linen and framed in 24-karat gold.</description>
-      <pubDate>Fri, 18 Dec 2026 20:38:24 GMT</pubDate>
-      <guid isPermaLink="false">light-white-house-ornament-factory-2026</guid>
-      <source url="https://apnews.com/">Associated Press</source>
-    </item>
-    <item>
-      <title>Prague’s crooked Christmas trees make imperfection the point</title>
-      <link>https://apnews.com/article/4d186258ecaccc5ab6f10ef938a92010</link>
-      <description>Two Czech brothers sell crooked, sparse and even double-trunked trees removed during routine forest thinning. Their “boycott of perfection” gives 3,000 locally cut trees a second purpose, costs shoppers far less than farm-grown imports and has become so popular the volunteer crew can barely keep up.</description>
-      <pubDate>Fri, 18 Dec 2026 14:33:24 GMT</pubDate>
-      <guid isPermaLink="false">light-prague-imperfect-christmas-trees-2026</guid>
-      <source url="https://apnews.com/">Associated Press</source>
-    </item>
-    <item>
-      <title>NeeDoh squishies give small toy stores a second Christmas</title>
-      <link>https://apnews.com/article/7a6a11365db27c4cd3b6c00866fb14e9</link>
-      <description>The simple squeeze toys have defied the usual six-to-nine-month life of a craze, driving lines, sellouts and nearly 1,000 daily visits to a parent-built stock tracker. One independent toy retailer says NeeDoh helped push annual transactions toward 100,000—more than double its usual total.</description>
-      <pubDate>Sat, 19 Dec 2026 01:58:41 GMT</pubDate>
-      <guid isPermaLink="false">light-needoh-squishies-small-toy-stores-2026</guid>
-      <source url="https://apnews.com/">Associated Press</source>
     </item>
   </channel>
 </rss>

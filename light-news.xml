@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/light-news.xml</link>
     <description>Positive, lighthearted and unusual current news.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 13:44:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:54:07 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/light-news.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Lagos turns December homecomings into a citywide music season</title>
+      <link>https://apnews.com/article/efe88e69af7aad7d0ba737003d8dbdf7</link>
+      <description>December in Lagos brings diaspora visitors home for Afrobeats concerts, listening parties and late-night sets. The AP follows DJ Axara between gigs and explains how a season of family visits became a monthlong fixture on the city’s music calendar.</description>
+      <pubDate>Wed, 23 Dec 2026 19:24:25 GMT</pubDate>
+      <guid isPermaLink="true">https://apnews.com/article/efe88e69af7aad7d0ba737003d8dbdf7</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
+    <item>
+      <title>Orphaned Florida panther finds a companion at Sanford zoo</title>
+      <link>https://www.upi.com/Odd_News/2026/12/23/florida-panther-zoo/1161798052654/</link>
+      <description>The Central Florida Zoo introduced Miccochoobe, a five-month-old Florida panther rescued in Collier County. Micco lost a front leg after a vehicle strike and is now getting to know Peppercorn, another orphaned panther in the zoo’s care.</description>
+      <pubDate>Wed, 23 Dec 2026 19:24:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.upi.com/Odd_News/2026/12/23/florida-panther-zoo/1161798052654/</guid>
+      <source url="https://www.upi.com/">UPI</source>
+    </item>
+    <item>
+      <title>An Ojibwe storyteller explains what a dreamcatcher carries</title>
+      <link>https://apnews.com/article/ebd6ca5ebff48feccd616133e7ea5d0d</link>
+      <description>For the AP’s American Objects series, Red Cliff Band storyteller and maker Michael Charette traces the dreamcatcher to Ojibwe traditions of comforting children at night. He explains how the web, hoop and feathers carry stories even when he makes one from modern materials.</description>
+      <pubDate>Wed, 23 Dec 2026 17:08:34 GMT</pubDate>
+      <guid isPermaLink="true">https://apnews.com/article/ebd6ca5ebff48feccd616133e7ea5d0d</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
     <item>
       <title>Surfing Santa keeps a family Christmas tradition afloat in Seal Beach</title>
       <link>https://apnews.com/article/christmas-santa-southern-california-surfing-2950b6130a1d624900d3e41ae1608dd5</link>
@@ -103,30 +127,6 @@
       <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://www.bangor.ac.uk/news/2026-12-16-one-of-the-worlds-rarest-sharks-rediscovered-on-youtube-after-a-100-year-mystery</guid>
       <source url="https://www.bangor.ac.uk/">Bangor University</source>
-    </item>
-    <item>
-      <title>Every animal at a Maryland shelter gets a holiday present</title>
-      <link>https://www.washingtonpost.com/lifestyle/2026/12/18/this-shelter-gave-holiday-gifts-all-169-animals-even-birds-turtles/</link>
-      <description>Volunteers delivered species-appropriate gifts to all 169 residents of a Montgomery County shelter: catnip and toys for cats, bones and stuffed animals for dogs, parsley-filled balls for turtles, bells for birds and vegetables for guinea pigs. The annual celebration makes sure even animals awaiting homes get a holiday.</description>
-      <pubDate>Fri, 18 Dec 2026 10:00:00 GMT</pubDate>
-      <guid isPermaLink="false">light-maryland-shelter-gifts-169-animals-2026</guid>
-      <source url="https://www.washingtonpost.com/">The Washington Post</source>
-    </item>
-    <item>
-      <title>Four macaw chicks offer hope for a bird gone from Argentina’s wild</title>
-      <link>https://happynewsoftheday.com/animals/blue-winged-macaw-four-chicks-temaiken-argentina/</link>
-      <description>Fundación Temaikèn has raised four blue-winged macaw chicks in its second breeding season, twice last year’s total. The species has not been recorded in Argentina’s wild for nearly 40 years; the birds will help conservationists refine breeding and training for a hoped-for return to the Misiones rainforest.</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">light-argentina-blue-winged-macaw-chicks-2026</guid>
-      <source url="https://happynewsoftheday.com/">Happy News of the Day</source>
-    </item>
-    <item>
-      <title>Philadelphia care home crowns a 105-year-old prom queen</title>
-      <link>https://www.cbsnews.com/philadelphia/news/lucy-taylor-105th-birthday-philadelphia/</link>
-      <description>Lucy Taylor marked her 105th birthday in a beaded gown, tiara and gold sash as her Philadelphia nursing home staged a winter-wonderland prom. Staff spent the weekend finding formal clothes for residents, while neighbors and the city contributed food, a DJ and a photo booth so the whole home could celebrate.</description>
-      <pubDate>Wed, 16 Dec 2026 03:59:00 GMT</pubDate>
-      <guid isPermaLink="false">light-lucy-taylor-105-winter-prom-2026</guid>
-      <source url="https://www.cbsnews.com/">CBS Philadelphia</source>
     </item>
   </channel>
 </rss>

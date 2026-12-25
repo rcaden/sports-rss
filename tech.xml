@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/tech.xml</link>
     <description>Articles about software, publishing and the open web.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 13:44:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:54:07 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/tech.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Hachette acquires the music-book catalog of Omnibus Press</title>
+      <link>https://www.hachette.co.uk/huk-news/2026/12/22/hachette-uk-acquires-omnibus-press/</link>
+      <description>The music publisher founded in 1972 is moving from Wise Music Group to Orion’s White Rabbit imprint. The deal includes the backlist and already contracted new titles, bringing decades of books on artists including Freddie Mercury, Kate Bush and Keith Moon into Hachette’s distribution network.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.hachette.co.uk/huk-news/2026/12/22/hachette-uk-acquires-omnibus-press/</guid>
+      <source url="https://www.hachette.co.uk/">Hachette UK</source>
+    </item>
+    <item>
+      <title>Floorp explains how a small team pays to ship a browser</title>
+      <link>https://blog.floorp.app/en/development/261220-economics-of-an-open-source-browser/</link>
+      <description>A Floorp developer traces the cost of an urgent browser update through builds, code signing and testing on three operating systems. The post explains what release-note ads and recurring donations pay for, and why opening the notes and allowing ads should be separate choices.</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.floorp.app/en/development/261220-economics-of-an-open-source-browser/</guid>
+      <source url="https://blog.floorp.app/en/">Floorp Blog</source>
+    </item>
+    <item>
+      <title>How newsrooms could take back control of their hosting</title>
+      <link>https://www.niemanlab.org/2026/12/the-year-journalism-builds-its-own-tech-stack/</link>
+      <description>Courtney Radsch argues that newsrooms can reduce dependence on the same tech companies they cover by sharing infrastructure. She points to the Journalism Cloud Alliance’s shared hosting work and explains how steep fees for moving data can make it hard for outlets to switch providers.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.niemanlab.org/2026/12/the-year-journalism-builds-its-own-tech-stack/</guid>
+      <source url="https://www.niemanlab.org/">Nieman Journalism Lab</source>
+    </item>
     <item>
       <title>NetNewsWire tries a custom Mac toolbar after 24 years</title>
       <link>https://inessential.com/2026/12/22/netnewswire-7-5-beta-and-custom.html</link>
@@ -103,30 +127,6 @@
       <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://blog.mozilla.org/netpolicy/2026/12/14/a-safer-web-shouldnt-mean-a-less-private-one/</guid>
       <source url="https://blog.mozilla.org/">Mozilla</source>
-    </item>
-    <item>
-      <title>Two young Sharks push matching point streaks to 12 games</title>
-      <link>https://www.nhl.com/news/san-jose-sharks-vancouver-canucks-game-recap-december-19-2026</link>
-      <description>Macklin Celebrini and rookie Ivar Stenberg extended their point streaks to 12 games as San Jose beat Vancouver 2-1 for its fourth straight win. Their simultaneous runs are an NHL record for two players age 20 or younger; Stenberg also tied the longest point streak by a Swedish rookie.</description>
-      <pubDate>Sun, 20 Dec 2026 07:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-sharks-celebrini-stenberg-12-game-streaks-2026</guid>
-      <source url="https://www.nhl.com/">NHL.com</source>
-    </item>
-    <item>
-      <title>Independent podcast studio pays creators £1.25 million in a growth year</title>
-      <link>https://podnews.net/update/wrapup-stats-26</link>
-      <description>Podmasters says long-form listening and viewing rose 69% to 87 million in 2026 while the independent network paid £1.25 million to podcasters. The result is a useful counterpoint to consolidation: a creator-focused studio can scale across open audio distribution and video without becoming a giant platform.</description>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-podmasters-creator-payout-growth-2026</guid>
-      <source url="https://podnews.net/">Podnews</source>
-    </item>
-    <item>
-      <title>xkcd maps 30 years of internet friendship in one long scroll</title>
-      <link>https://tidbits.com/2026/12/17/xkcds-internet-friends-is-a-scroll-through-an-online-history/</link>
-      <description>Adam Engst examines Randall Munroe’s “Internet Friends,” a sweeping comic that runs from dial-up forums and IRC through social platforms and back toward a web of trust. Its central argument—that the people who made the early internet humane can still find one another—turns computing nostalgia into a practical open-web challenge.</description>
-      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">tech-xkcd-internet-friends-tidbits-2026</guid>
-      <source url="https://tidbits.com/">TidBITS</source>
     </item>
   </channel>
 </rss>

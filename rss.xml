@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>Three noteworthy sports stories.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 13:44:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:54:07 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/rss.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Knicks and Karl-Anthony Towns agree to a reported $220 million extension</title>
+      <link>https://www.nba.com/news/knicks-extend-karl-anthony-towns</link>
+      <description>ESPN’s Shams Charania reported that Karl-Anthony Towns agreed to a four-year extension through 2030–31, citing his agent Jessica Holtz. The All-Star center helped end the Knicks’ 53-year championship drought and has opened this season with double-doubles in all 28 games he has played.</description>
+      <pubDate>Fri, 25 Dec 2026 00:29:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.nba.com/news/knicks-extend-karl-anthony-towns</guid>
+      <source url="https://www.nba.com/">NBA</source>
+    </item>
+    <item>
+      <title>NFL playoff stakes share the Christmas stage with the NBA</title>
+      <link>https://www.reuters.com/sports/nba-nfl-pack-christmas-day-with-eight-game-feast-2026-12-24/</link>
+      <description>The Christmas schedule pairs five NBA games with three NFL matchups. The Bears can clinch a playoff berth against Green Bay, and the Buffalo–Denver winner will hold the AFC’s top seed entering the final week. In basketball, LeBron James faces the Lakers in Los Angeles for the first time as a 76er.</description>
+      <pubDate>Thu, 24 Dec 2026 17:37:31 GMT</pubDate>
+      <guid isPermaLink="true">https://www.reuters.com/sports/nba-nfl-pack-christmas-day-with-eight-game-feast-2026-12-24/</guid>
+      <source url="https://www.reuters.com/">Reuters</source>
+    </item>
+    <item>
+      <title>Anis Lounifi, Africa’s first world judo champion, dies at 48</title>
+      <link>https://ijf.org/news/the-judo-family-mourns-anis-lounifi-africa-s-first-world-champion</link>
+      <description>The International Judo Federation announced the death of Tunisian judoka Anis Lounifi, who won the under-60-kilogram world title in Munich in 2001. The two-time Olympian later coached Tunisia’s national team and was inducted into the federation’s Hall of Fame.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://ijf.org/news/the-judo-family-mourns-anis-lounifi-africa-s-first-world-champion</guid>
+      <source url="https://ijf.org/">International Judo Federation</source>
+    </item>
     <item>
       <title>MLB tells Congress it has lost money for seven straight seasons</title>
       <link>https://apnews.com/article/mlb-lockout-8be4ccb9c1f3d5640628f6dce1890853</link>
@@ -103,30 +127,6 @@
       <pubDate>Sun, 20 Dec 2026 02:08:00 GMT</pubDate>
       <guid isPermaLink="true">https://sports.yahoo.com/nba/articles/nba-fines-bucks-15m-team-020819782.html</guid>
       <source url="https://apnews.com/">AP News</source>
-    </item>
-    <item>
-      <title>Senate sends sweeping college-sports overhaul to the president</title>
-      <link>https://apnews.com/article/97d175c45cdc117b49c986e8622997bf</link>
-      <description>The Senate gave final approval to the Protect College Sports Act, 71-27, sending it to President Trump after the House passed a revised bill. The measure would set national compensation and transfer rules, constrain booster spending and grant colleges limited antitrust protection—a decisive new step after the House vote.</description>
-      <pubDate>Sun, 20 Dec 2026 06:46:15 GMT</pubDate>
-      <guid isPermaLink="false">sports-college-sports-act-senate-final-2026-12-20</guid>
-      <source url="https://apnews.com/">Associated Press</source>
-    </item>
-    <item>
-      <title>Miami survives Texas Tech in a two-overtime CFP classic</title>
-      <link>https://abcnews.com/amp/Sports/wireStory/mensah-miami-survive-top-castellanos-texas-tech-35-139069693</link>
-      <description>Darian Mensah threw for 360 yards and found Cooper Barkate for a 3-yard touchdown in the second overtime as Miami edged Texas Tech 35-33. The Hurricanes erased deficits late in regulation and the first overtime, then stopped a two-point try to earn a Fiesta Bowl date with unbeaten Utah.</description>
-      <pubDate>Sun, 20 Dec 2026 05:10:00 GMT</pubDate>
-      <guid isPermaLink="false">sports-miami-texas-tech-cfp-2ot-2026-12-20</guid>
-      <source url="https://abcnews.com/">ABC News</source>
-    </item>
-    <item>
-      <title>Bills rally past Bears to reclaim the AFC East</title>
-      <link>https://www.nfl.com/news/bills-clinch-afc-east-playoff-berth-win-bears</link>
-      <description>Josh Allen threw four touchdown passes as Buffalo erased a 14-point deficit and beat Chicago 34-28. The 12-2 Bills secured their sixth AFC East title in seven years and an eighth straight playoff berth, while setting up a Christmas Day trip to Denver with the conference’s top seed at stake.</description>
-      <pubDate>Sun, 20 Dec 2026 04:34:00 GMT</pubDate>
-      <guid isPermaLink="false">sports-bills-afc-east-title-2026-12-19</guid>
-      <source url="https://www.nfl.com/">NFL.com</source>
     </item>
   </channel>
 </rss>

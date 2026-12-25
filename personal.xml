@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/personal.xml</link>
     <description>Noteworthy articles from across the web.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 13:44:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:54:07 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/personal.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Multispectral photos identify a stolen first edition of Copernicus</title>
+      <link>https://mnk.pl/en/experts-from-the-national-museum-in-krakow-helped-to-recover-copernicuss-work/</link>
+      <description>A 1543 first edition stolen from a Kraków library in 1998 is returning to Poland. Museum specialists examined the volume in London and recovered traces of ownership marks and old annotations, identifying the specific copy rather than merely confirming the edition.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://mnk.pl/en/experts-from-the-national-museum-in-krakow-helped-to-recover-copernicuss-work/</guid>
+      <source url="https://mnk.pl/en/">National Museum in Kraków</source>
+    </item>
+    <item>
+      <title>Symfony releases maintenance updates for its HTML sanitizer</title>
+      <link>https://symfony.com/blog/a-week-of-symfony-1042-december-14-20-2026</link>
+      <description>Symfony’s weekly roundup links to maintenance releases for five branches, including updates to the HTML Sanitizer in the 6.4, 7.4, 8.1 and 8.2 lines. It’s a handy starting point for checking whether a deployed sanitizer is on a patched version without changing framework branches.</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://symfony.com/blog/a-week-of-symfony-1042-december-14-20-2026</guid>
+      <source url="https://symfony.com/blog/">Symfony Blog</source>
+    </item>
+    <item>
+      <title>A tour of the frozen feature list for JDK 28</title>
+      <link>https://inside.java/newscast/118/</link>
+      <description>Nicolai Parlog sorts the JDK 28 feature freeze into changes ready to use and features still in preview or incubation. Highlights include finalized structured concurrency, improvements to ZGC, and an incubating JSON API for developers deciding what to try in their own code.</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://inside.java/newscast/118/</guid>
+      <source url="https://inside.java/">Inside.java</source>
+    </item>
     <item>
       <title>The lumberyard that helped build Jacksonville for a century</title>
       <link>https://jaxtoday.org/2026/12/23/the-jaxson-carolina-lumber-co/</link>
@@ -103,30 +127,6 @@
       <pubDate>Thu, 30 Jun 2022 12:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://www.copyright.gov/policy/publishersprotections/202206-Publishers-Protections-Study.pdf</guid>
       <source url="https://www.copyright.gov/">U.S. Copyright Office</source>
-    </item>
-    <item>
-      <title>St. Augustine’s preservation archive opens a practical research path</title>
-      <link>https://governorshouselibrary.wordpress.com/2026/11/09/researching-ufhsa-governors-house-library/</link>
-      <description>The Governor’s House Library explains how to search its digitized Historic St. Augustine collection, use finding aids and request physical boxes from the Preservation Board’s 1959-1997 records. Photographs, architectural drawings and research files document the city’s built environment; offsite material requires ten business days’ notice.</description>
-      <pubDate>Mon, 09 Nov 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-st-augustine-governors-house-research-guide-2026</guid>
-      <source url="https://governorshouselibrary.wordpress.com/">UFHSA Governor’s House Library</source>
-    </item>
-    <item>
-      <title>Apple shows how to export originals instead of losing photo history</title>
-      <link>https://support.apple.com/en-me/108306</link>
-      <description>Apple’s current archival guide gives the safest route for preserving an iCloud photo library: choose Download and Keep Originals, then use Export Unmodified Original to an external drive. It also warns that Shared Album copies may be lower resolution and omit comments or likes—an important distinction when capture dates and provenance matter.</description>
-      <pubDate>Mon, 14 Sep 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-apple-export-unmodified-icloud-originals-2026</guid>
-      <source url="https://support.apple.com/">Apple Support</source>
-    </item>
-    <item>
-      <title>A complete field guide decodes the 1991 X-Force card set</title>
-      <link>https://www.tradercracks.com/1991-comic-images-x-force-trading-cards-checklist</link>
-      <description>Ryan Cracknell’s checklist identifies all 90 Comic Images cards, from No. 2 “The Vulture” through Deadpool’s first standard-release card at No. 60. It explains that the fronts reuse Rob Liefeld comic art, notes the 1,000 signed cards and separates the ordinary base set from the scarce autograph—useful facts for building the set without chasing invented rarities.</description>
-      <pubDate>Sun, 20 Nov 2022 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">personal-1991-comic-images-x-force-checklist</guid>
-      <source url="https://www.tradercracks.com/">Trader Cracks</source>
     </item>
   </channel>
 </rss>

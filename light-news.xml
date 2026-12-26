@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/light-news.xml</link>
     <description>Positive, lighthearted and unusual current news.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 13:54:07 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 13:08:57 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/light-news.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>A retired ambulance becomes a sleigh for a community toy drive</title>
+      <link>https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/</link>
+      <description>A crew at Lease End turned a 1990 Ford ambulance into a rolling Christmas display, complete with lights and a snow machine. Local businesses helped fill it with gifts for families served by a United Way holiday program.</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/</guid>
+      <source url="https://www.goodnewsnetwork.org/">Good News Network</source>
+    </item>
+    <item>
+      <title>A Japanese robot solves a puzzle cube in 81 milliseconds</title>
+      <link>https://www.upi.com/Odd_News/2026/12/24/japan-guinness-world-records-robot-puzzle-cube/9321798117045/</link>
+      <description>Mitsubishi Electric reclaimed the Guinness robot speed record for solving a 3×3 cube. Its machine took 0.081 seconds, shaving 22 milliseconds off the mark set by a Purdue University team in 2025.</description>
+      <pubDate>Thu, 24 Dec 2026 13:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.upi.com/Odd_News/2026/12/24/japan-guinness-world-records-robot-puzzle-cube/9321798117045/</guid>
+      <source url="https://www.upi.com/">UPI</source>
+    </item>
+    <item>
+      <title>Sunken forests off Mozambique shelter reef communities</title>
+      <link>https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/</link>
+      <description>Remnants of ancient coastal forests have become underwater peat reefs off Mozambique. Surveys found juvenile fish, lobsters and other marine life around the submerged deposits, highlighting a habitat that can be easy to overlook on a sandy coastline.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/</guid>
+      <source url="https://www.goodnewsnetwork.org/">Good News Network</source>
+    </item>
     <item>
       <title>Lagos turns December homecomings into a citywide music season</title>
       <link>https://apnews.com/article/efe88e69af7aad7d0ba737003d8dbdf7</link>
@@ -103,30 +127,6 @@
       <pubDate>Mon, 21 Dec 2026 04:17:19 GMT</pubDate>
       <guid isPermaLink="true">https://apnews.com/article/737bd827cd36c55c119cad5fa4cd7cc6</guid>
       <source url="https://apnews.com/">AP News</source>
-    </item>
-    <item>
-      <title>Three Kentucky inmates rescue a family from a burning home</title>
-      <link>https://www.cbsnews.com/news/kentucky-inmates-rescue-family-burning-home/</link>
-      <description>Kevin Dennis, George Ridener and Michael Talley were headed to a recycling work detail when they spotted a burning house in Russellville. They ran inside, carried out two young children, helped their grandmother escape and gave the children their jackets. No one was injured.</description>
-      <pubDate>Sat, 19 Dec 2026 02:14:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.cbsnews.com/news/kentucky-inmates-rescue-family-burning-home/</guid>
-      <source url="https://www.cbsnews.com/">CBS News</source>
-    </item>
-    <item>
-      <title>Army ants perform first aid in the middle of battle</title>
-      <link>https://www.uni-wuerzburg.de/en/news-and-events/news/detail/news/army-ants-wound-care/</link>
-      <description>Researchers in Costa Rica found army ants treating injured nestmates in two stages: licking wounds during raids that can last more than 12 hours, then applying antimicrobial secretions back at their mobile nest. Smaller workers performed 80% of the care, and the recovered ants returned to later raids.</description>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.uni-wuerzburg.de/en/news-and-events/news/detail/news/army-ants-wound-care/</guid>
-      <source url="https://www.uni-wuerzburg.de/">University of Würzburg</source>
-    </item>
-    <item>
-      <title>Rare shark seen alive after a century-long mystery</title>
-      <link>https://www.bangor.ac.uk/news/2026-12-16-one-of-the-worlds-rarest-sharks-rediscovered-on-youtube-after-a-100-year-mystery</link>
-      <description>A Bangor University researcher found phone videos showing living smoothtooth blacktip sharks in Oman and Kuwait, including groups of up to 20. The species had long been known mostly from a 1902 specimen and later fish-market finds; the footage now gives conservationists clues about its habitat and behavior.</description>
-      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.bangor.ac.uk/news/2026-12-16-one-of-the-worlds-rarest-sharks-rediscovered-on-youtube-after-a-100-year-mystery</guid>
-      <source url="https://www.bangor.ac.uk/">Bangor University</source>
     </item>
   </channel>
 </rss>

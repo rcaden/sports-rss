@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>Three noteworthy sports stories.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 13:54:07 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 13:08:42 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/rss.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>LeBron and Bronny James become the NBA’s first father-son opponents</title>
+      <link>https://www.reuters.com/sports/lebron-wins-game-bronny-wins-moment-christmas-family-feud-2026-12-26/</link>
+      <description>In his first game back in Los Angeles as a 76er, LeBron James had 24 points and 12 rebounds in a 126–104 win. The Christmas matchup made NBA history when Lakers guard Bronny James defended his father late in the fourth quarter and forced a miss.</description>
+      <pubDate>Sat, 26 Dec 2026 01:38:46 GMT</pubDate>
+      <guid isPermaLink="true">https://www.reuters.com/sports/lebron-wins-game-bronny-wins-moment-christmas-family-feud-2026-12-26/</guid>
+      <source url="https://www.reuters.com/">Reuters</source>
+    </item>
+    <item>
+      <title>Late Josh Allen touchdown puts Buffalo in command of the AFC race</title>
+      <link>https://www.reuters.com/sports/nfl/bills-beat-broncos-dramatic-fashion-close-afcs-no1-seed--flm-2026-12-26/</link>
+      <description>Josh Allen found DJ Moore for a 46-yard touchdown with 1:10 left to give Buffalo a 24–20 win at Denver. The Bills can clinch the AFC’s top seed if Jacksonville loses Sunday; the Broncos’ NFL-record run of 18 straight one-score wins is over.</description>
+      <pubDate>Sat, 26 Dec 2026 01:06:03 GMT</pubDate>
+      <guid isPermaLink="true">https://www.reuters.com/sports/nfl/bills-beat-broncos-dramatic-fashion-close-afcs-no1-seed--flm-2026-12-26/</guid>
+      <source url="https://www.reuters.com/">Reuters</source>
+    </item>
+    <item>
+      <title>Manchester United enters the festive fixtures bottom at Christmas</title>
+      <link>https://www.beinsports.com/en-us/soccer/premier-league/articles/the-2026-premier-league-boxing-day-schedule-2026-12-25</link>
+      <description>Manchester United sat last in the top flight on Christmas for the first time in 90 years. United host Nottingham Forest on Sunday after a seven-game Boxing Day slate, with first-place Arsenal due to face Crystal Palace later in the round.</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.beinsports.com/en-us/soccer/premier-league/articles/the-2026-premier-league-boxing-day-schedule-2026-12-25</guid>
+      <source url="https://www.beinsports.com/en-us/">beIN SPORTS</source>
+    </item>
     <item>
       <title>Knicks and Karl-Anthony Towns agree to a reported $220 million extension</title>
       <link>https://www.nba.com/news/knicks-extend-karl-anthony-towns</link>
@@ -103,30 +127,6 @@
       <pubDate>Mon, 21 Dec 2026 17:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://www.ussoccer.com/stories/2026/12/usmnt/roberto-martinez-named-head-coach-mens-national-team</guid>
       <source url="https://www.ussoccer.com/">U.S. Soccer</source>
-    </item>
-    <item>
-      <title>Beau Greaves wins nine straight legs in stunning world darts comeback</title>
-      <link>https://sports.yahoo.com/general/articles/beau-greaves-wins-9-straight-221744917.html</link>
-      <description>Beau Greaves erased a two-set deficit by winning nine consecutive legs to beat Gabriel Clemens 3-2 at the PDC World Championship. The 22-year-old became only the second woman to reach the tournament's third round, matching Fallon Sherrock's 2019 run.</description>
-      <pubDate>Sun, 20 Dec 2026 22:17:00 GMT</pubDate>
-      <guid isPermaLink="true">https://sports.yahoo.com/general/articles/beau-greaves-wins-9-straight-221744917.html</guid>
-      <source url="https://apnews.com/">AP News</source>
-    </item>
-    <item>
-      <title>Jaguars grind past Texans to repeat as AFC South champions</title>
-      <link>https://www.reuters.com/sports/nfl/jaguars-clinch-second-afc-south-title-row-they-outlast-texans--flm-2026-12-20/</link>
-      <description>Jacksonville clinched a second straight AFC South title with a 16-10 win over Houston despite playing without Trevor Lawrence. The defense forced three turnovers that produced 10 points, while rookie Bhayshul Tuten supplied the Jaguars' only touchdown on a 70-yard run.</description>
-      <pubDate>Sun, 20 Dec 2026 21:41:47 GMT</pubDate>
-      <guid isPermaLink="true">https://www.reuters.com/sports/nfl/jaguars-clinch-second-afc-south-title-row-they-outlast-texans--flm-2026-12-20/</guid>
-      <source url="https://www.reuters.com/">Reuters</source>
-    </item>
-    <item>
-      <title>NBA strips Bucks of two first-round picks in cap-circumvention case</title>
-      <link>https://sports.yahoo.com/nba/articles/nba-fines-bucks-15m-team-020819782.html</link>
-      <description>The NBA fined Milwaukee $15 million, took its 2031 and 2032 first-round picks and suspended general manager Jon Horst through Aug. 31, 2027. The league found the Bucks promised Gary Trent Jr. a future deal after he accepted a below-market contract in 2025; his four-year, $64 million agreement was voided.</description>
-      <pubDate>Sun, 20 Dec 2026 02:08:00 GMT</pubDate>
-      <guid isPermaLink="true">https://sports.yahoo.com/nba/articles/nba-fines-bucks-15m-team-020819782.html</guid>
-      <source url="https://apnews.com/">AP News</source>
     </item>
   </channel>
 </rss>

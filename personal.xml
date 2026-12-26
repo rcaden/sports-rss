@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/personal.xml</link>
     <description>Noteworthy articles from across the web.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 13:54:07 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 13:10:14 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/personal.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>When 1931 newspaper comics enter the public domain</title>
+      <link>https://www.dailycartoonist.com/index.php/2026/12/16/wayback-whensday-1931-goes-public-domain-in-2027/</link>
+      <description>D.D. Degg looks past the familiar names to see what the 1931 newspaper comics pages will yield on January 1. His examples include Popeye-era Thimble Theatre and an important wrinkle for researchers: he notes that the earliest Dick Tracy strips were never renewed, so they did not have to wait for 2027.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.dailycartoonist.com/index.php/2026/12/16/wayback-whensday-1931-goes-public-domain-in-2027/</guid>
+      <source url="https://www.dailycartoonist.com/">The Daily Cartoonist</source>
+    </item>
+    <item>
+      <title>Library of Congress adds 25 titles to the National Film Registry</title>
+      <link>https://blogs.loc.gov/now-see-hear/2026/12/announcing-the-2026-national-film-registry/</link>
+      <description>The 2026 class pairs Ray Harryhausen’s Jason and the Argonauts with discoveries from much earlier film history, including the 1906 stencil-colored Three American Beauties. The Library of Congress explains what it selected for preservation and why, offering a viewing list that stretches well beyond the familiar Hollywood titles.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://blogs.loc.gov/now-see-hear/2026/12/announcing-the-2026-national-film-registry/</guid>
+      <source url="https://blogs.loc.gov/now-see-hear/">Library of Congress</source>
+    </item>
+    <item>
+      <title>Jacksonville opens the Laura Street Trio for a public look inside</title>
+      <link>https://jaxtoday.org/2026/12/23/laura-street-trio-open-house/</link>
+      <description>Jacksonville Today reports that the December 28 open house at the Laura Street Trio will go ahead despite vandalism. It’s a chance to see inside a cluster of historic downtown buildings that have figured in years of redevelopment debate, and to get a better sense of what preservation would involve.</description>
+      <pubDate>Wed, 23 Dec 2026 16:39:00 GMT</pubDate>
+      <guid isPermaLink="true">https://jaxtoday.org/2026/12/23/laura-street-trio-open-house/</guid>
+      <source url="https://jaxtoday.org/">Jacksonville Today</source>
+    </item>
     <item>
       <title>Multispectral photos identify a stolen first edition of Copernicus</title>
       <link>https://mnk.pl/en/experts-from-the-national-museum-in-krakow-helped-to-recover-copernicuss-work/</link>
@@ -103,30 +127,6 @@
       <pubDate>Fri, 07 Aug 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://jaxpubliclibrary.org/blog/bring-local-history-life-search-historical-newspapers-online</guid>
       <source url="https://jaxpubliclibrary.org/">Jacksonville Public Library</source>
-    </item>
-    <item>
-      <title>PHP ships security updates across every supported branch</title>
-      <link>https://www.php.net/news/2026-12-17-1/php-8-2-37-php-8-3-38-php-8-4-29-php-8-5-14-and-php-8-6-1-released</link>
-      <description>PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1 are security releases, and the PHP team urges users of every supported branch to upgrade. The advisory is especially timely for a plain-PHP service: PHP 8.2 reaches end of life on Dec. 31, making a supported-version plan as important as applying the patches.</description>
-      <pubDate>Thu, 17 Dec 2026 14:30:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.php.net/news/2026-12-17-1/php-8-2-37-php-8-3-38-php-8-4-29-php-8-5-14-and-php-8-6-1-released</guid>
-      <source url="https://www.php.net/">PHP</source>
-    </item>
-    <item>
-      <title>Google documents how author profile pages should identify a creator</title>
-      <link>https://developers.google.com/search/docs/appearance/structured-data/profile-page</link>
-      <description>Google's updated ProfilePage guide treats an author page or a blog's About Me page as a valid use case. It recommends one Person as the main entity, with a real name, description, image and sameAs links where appropriate; Article markup can point back to that profile. The page includes deploy, test and Search Console monitoring steps.</description>
-      <pubDate>Tue, 08 Sep 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://developers.google.com/search/docs/appearance/structured-data/profile-page</guid>
-      <source url="https://developers.google.com/search/">Google Search Central</source>
-    </item>
-    <item>
-      <title>Copyright Office report explains who owns freelance newspaper articles</title>
-      <link>https://www.copyright.gov/policy/publishersprotections/202206-Publishers-Protections-Study.pdf</link>
-      <description>This Copyright Office study sharply distinguishes a newspaper's copyright in a collective issue from ownership of each contribution. A freelance article can be made for hire only when it fits a statutory category and the parties expressly agree in signed writing; otherwise rights initially vest in the writer unless transferred. That framework is a useful starting point for an unpublished column archive.</description>
-      <pubDate>Thu, 30 Jun 2022 12:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.copyright.gov/policy/publishersprotections/202206-Publishers-Protections-Study.pdf</guid>
-      <source url="https://www.copyright.gov/">U.S. Copyright Office</source>
     </item>
   </channel>
 </rss>

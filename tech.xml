@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/tech.xml</link>
     <description>Articles about software, publishing and the open web.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 13:54:07 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 13:10:30 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/tech.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>FreshRSS can now follow changes to plain-text files</title>
+      <link>https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.1</link>
+      <description>The self-hosted reader can compare successive versions of a plain-text file and show what changed, even when the publisher offers no feed. Version 1.31.1 also improves keyboard navigation, lets readers mute a whole category at once, and fixes problems with the GReader and Fever interfaces.</description>
+      <pubDate>Thu, 24 Dec 2026 13:58:00 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.1</guid>
+      <source url="https://freshrss.org/">FreshRSS</source>
+    </item>
+    <item>
+      <title>Harry Duran traces podcasting’s independent roots</title>
+      <link>https://www.thepodosphere.com/blog/podcasting-pioneers</link>
+      <description>Duran answers a Hollywood power list with a history of the people who built podcasting outside the studios. He starts with Dave Winer and Adam Curry, then widens the lens to toolmakers, teachers and hosts such as Ginger Campbell, who spent 17 years making neuroscience accessible through Brain Science.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.thepodosphere.com/blog/podcasting-pioneers</guid>
+      <source url="https://www.thepodosphere.com/">The Podosphere</source>
+    </item>
+    <item>
+      <title>The local decisions Palo Alto will live with in 2027</title>
+      <link>https://www.paloaltoonline.com/palo-alto-news/2026/12/24/year-in-review-palo-altos-burning-questions-2/</link>
+      <description>The Palo Alto Weekly revisits school budget cuts, housing near Caltrain and the city’s decision to replace its license-plate camera vendor. Its own reporting found that outside agencies had queried the cameras thousands of times without the local police department being notified.</description>
+      <pubDate>Thu, 24 Dec 2026 16:15:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.paloaltoonline.com/palo-alto-news/2026/12/24/year-in-review-palo-altos-burning-questions-2/</guid>
+      <source url="https://www.paloaltoonline.com/">Palo Alto Online</source>
+    </item>
     <item>
       <title>Hachette acquires the music-book catalog of Omnibus Press</title>
       <link>https://www.hachette.co.uk/huk-news/2026/12/22/hachette-uk-acquires-omnibus-press/</link>
@@ -103,30 +127,6 @@
       <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://www.niemanlab.org/2026/12/well-see-if-local-tv-news-can-work-independent-and-online/</guid>
       <source url="https://www.niemanlab.org/">Nieman Journalism Lab</source>
-    </item>
-    <item>
-      <title>Four million Americans enter 2027 without a vote in Congress</title>
-      <link>https://www.wunc.org/2026-12-20/4-million-americans-have-no-vote-in-congress-who-represents-them</link>
-      <description>Residents of Washington, D.C., and five U.S. territories have House delegates who can serve on committees and introduce bills but cannot vote on final passage; they also have no senators. Five incoming delegates explain how they use constituent service, coalition building and committee work to represent roughly four million structurally disenfranchised Americans.</description>
-      <pubDate>Sun, 20 Dec 2026 10:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.wunc.org/2026-12-20/4-million-americans-have-no-vote-in-congress-who-represents-them</guid>
-      <source url="https://www.wunc.org/">WUNC</source>
-    </item>
-    <item>
-      <title>W3C pushes web apps toward user-controlled storage</title>
-      <link>https://www.w3.org/blog/2026/linked-web-storage-towards-a-more-decentralized-web/</link>
-      <description>The rechartered Linked Web Storage Working Group is separating data storage, identity, access control and application logic so users can change services without abandoning their data. Building on Solid, the group plans wide review in early 2027 and aims for standards that let independent services interoperate instead of binding an app to one provider.</description>
-      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.w3.org/blog/2026/linked-web-storage-towards-a-more-decentralized-web/</guid>
-      <source url="https://www.w3.org/">W3C</source>
-    </item>
-    <item>
-      <title>Mozilla proposes anti-abuse checks that do not track everyone</title>
-      <link>https://blog.mozilla.org/netpolicy/2026/12/14/a-safer-web-shouldnt-mean-a-less-private-one/</link>
-      <description>Mozilla argues that fighting bots and fraud should not make browser fingerprinting the web's default identity system. Its Private Access Control Tokens proposal would use anonymous credentials to prove eligibility without linking visits across sites, while open standards would keep the mechanism usable across browsers instead of placing it under one vendor's control.</description>
-      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.mozilla.org/netpolicy/2026/12/14/a-safer-web-shouldnt-mean-a-less-private-one/</guid>
-      <source url="https://blog.mozilla.org/">Mozilla</source>
     </item>
   </channel>
 </rss>

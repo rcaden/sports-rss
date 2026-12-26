@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>News about startups and companies building applications for the ServiceNow platform.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 13:54:07 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 13:11:35 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/servicenow.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Moveworks starts limited rollout of its ServiceNow Catalog Interpreter</title>
+      <link>https://community.moveworks.com/tool-studio-6/catalog-interpreter-faq-4031</link>
+      <description>Moveworks set December 17 for the first customer cohort. The app converts ServiceNow catalog forms into chat-based requests that are filed back in ServiceNow. Administrators review and test each conversion; if the original form changes later, the tool flags it for review instead of silently replacing the live version.</description>
+      <pubDate>Wed, 18 Nov 2026 22:02:00 GMT</pubDate>
+      <guid isPermaLink="true">https://community.moveworks.com/tool-studio-6/catalog-interpreter-faq-4031</guid>
+      <source url="https://community.moveworks.com/">Moveworks Community</source>
+    </item>
+    <item>
+      <title>Tanium makes Exposure Management generally available for ServiceNow</title>
+      <link>https://docs.tanium.com/en/release-notes/servicenow/tanium-exposure-management</link>
+      <description>Tanium moved its Exposure Management integration out of private preview on December 16 with version 1.0.35. The release adds support for ServiceNow Brazil. The integration brings Tanium endpoint data into ServiceNow’s configuration records and can use the National Vulnerability Database to populate vulnerability information.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://docs.tanium.com/en/release-notes/servicenow/tanium-exposure-management</guid>
+      <source url="https://docs.tanium.com/">Tanium Documentation</source>
+    </item>
+    <item>
+      <title>Citrix adds Brazil support to its ServiceNow ITSM Adapter</title>
+      <link>https://docs.citrix.com/us/en/citrix-itsm-adapter-service/whats-new.html</link>
+      <description>Citrix added ServiceNow Brazil compatibility to its ITSM Adapter in December. The update has two parts for customers planning an upgrade: Citrix rolls out the cloud service in waves, while ServiceNow administrators upgrade the Citrix connector on their own instances.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://docs.citrix.com/us/en/citrix-itsm-adapter-service/whats-new.html</guid>
+      <source url="https://docs.citrix.com/">Citrix Product Documentation</source>
+    </item>
     <item>
       <title>BT to operate ServiceNow’s first UK Sovereign Partner Cloud</title>
       <link>https://investor.servicenow.com/news/news-details/2026/BT-announced-as-the-UKs-first-Sovereign-Partner-Cloud-provider-of-ServiceNow/default.aspx</link>

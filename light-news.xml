@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/light-news.xml</link>
     <description>Positive, lighthearted and unusual current news.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 13:08:57 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 13:16:37 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/light-news.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Scotland’s stargazers make a case for protecting the Highlands’ dark skies</title>
+      <link>https://www.theguardian.com/uk-news/2026/dec/26/astronomers-stargazers-dark-sky-reserve-scottish-highlands</link>
+      <description>Amateur and professional astronomers are backing what would be Britain’s largest dark-sky reserve. The proposed reserve would span several areas in the northwestern Highlands, where the Milky Way is visible without a telescope. Organizers are talking with local communities before seeking formal designation.</description>
+      <pubDate>Sat, 26 Dec 2026 10:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.theguardian.com/uk-news/2026/dec/26/astronomers-stargazers-dark-sky-reserve-scottish-highlands</guid>
+      <source url="https://www.theguardian.com/">The Guardian</source>
+    </item>
+    <item>
+      <title>Wham! takes Britain’s Christmas number one for a third time</title>
+      <link>https://www.officialcharts.com/chart-news/wham-last-christmas-number-1-2026/</link>
+      <description>More than four decades after its release, Last Christmas has topped the UK singles chart at Christmas for the third time, following wins in 2023 and 2024. The Official Charts Company says no other recording has taken the holiday top spot three times.</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.officialcharts.com/chart-news/wham-last-christmas-number-1-2026/</guid>
+      <source url="https://www.officialcharts.com/">Official Charts Company</source>
+    </item>
+    <item>
+      <title>A new Pantanal refuge connects protected jaguar habitat</title>
+      <link>https://www.rainforesttrust.org/our-impact/rainforest-news/rainforest-trust-helps-secure-vital-jaguar-conservation-corridor-in-brazil/</link>
+      <description>Brazil’s Mato Grosso state established a roughly 111,000-acre refuge linking two protected areas in the Pantanal wetlands. Conservation partners say closing that gap helps connect a much larger wildlife corridor that stretches into Bolivia, giving jaguars more room to roam.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.rainforesttrust.org/our-impact/rainforest-news/rainforest-trust-helps-secure-vital-jaguar-conservation-corridor-in-brazil/</guid>
+      <source url="https://www.rainforesttrust.org/">Rainforest Trust</source>
+    </item>
     <item>
       <title>A retired ambulance becomes a sleigh for a community toy drive</title>
       <link>https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/</link>
@@ -103,30 +127,6 @@
       <pubDate>Mon, 21 Dec 2026 12:15:11 GMT</pubDate>
       <guid isPermaLink="true">https://apnews.com/article/6053acbc17ac1c73cb499c1d8215a19e</guid>
       <source url="https://apnews.com/">Associated Press</source>
-    </item>
-    <item>
-      <title>Mykonos pelican mascot tradition enters its eighth decade</title>
-      <link>https://apnews.com/article/3e4f8765aade2cafd43c0637574265f4</link>
-      <description>A rescued pelican named Petros became an unlikely Mykonos celebrity in the mid-1950s, and successors have kept the tradition alive for roughly 70 years. The island's current pelicans still roam the waterfront, pose for visitors and embody a mascot story that began with one injured bird.</description>
-      <pubDate>Tue, 22 Dec 2026 05:04:23 GMT</pubDate>
-      <guid isPermaLink="true">https://apnews.com/article/3e4f8765aade2cafd43c0637574265f4</guid>
-      <source url="https://apnews.com/">AP News</source>
-    </item>
-    <item>
-      <title>Rescued sea turtle Charlie returns to the Florida Keys</title>
-      <link>https://media.visitfloridakeys.com/home-for-the-holidays-rescued-sea-turtle-beats-the-christmas-travel-rush/</link>
-      <description>Charlie, a green sea turtle whose tumors had blocked his vision, was released off Key West after six months of rehabilitation. Surgery restored his sight, and caregivers said he was tumor-free before his Dec. 21 return to the ocean.</description>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://media.visitfloridakeys.com/home-for-the-holidays-rescued-sea-turtle-beats-the-christmas-travel-rush/</guid>
-      <source url="https://media.visitfloridakeys.com/">Florida Keys News Bureau</source>
-    </item>
-    <item>
-      <title>Winter solstice sunset revives an ancient Indiana alignment</title>
-      <link>https://apnews.com/article/737bd827cd36c55c119cad5fa4cd7cc6</link>
-      <description>About 200 people gathered at Angel Mounds to watch the winter-solstice sun set behind an earthwork built by the Mississippian people roughly 1,000 years ago. The observance paired the striking alignment with tribal perspectives on the preserved Indiana site.</description>
-      <pubDate>Mon, 21 Dec 2026 04:17:19 GMT</pubDate>
-      <guid isPermaLink="true">https://apnews.com/article/737bd827cd36c55c119cad5fa4cd7cc6</guid>
-      <source url="https://apnews.com/">AP News</source>
     </item>
   </channel>
 </rss>

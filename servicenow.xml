@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>News about startups and companies building applications for the ServiceNow platform.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 13:11:35 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 13:18:39 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/servicenow.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>EmployeeWorks changes its Store plugins and adds reusable topic microsites</title>
+      <link>https://www.servicenow.com/community/sn-employeeworks-blog/what-s-new-in-servicenow-employeeworks-web-app-december-2026/ba-p/3630823</link>
+      <description>The December web app release lets content teams republish Employee Center Pro microsites on EmployeeWorks topic pages. The Extended web app now uses plugin ID sn_ex_emp_hub_mw_adv; its former Store entry has become a shared backend dependency. The release also adds advance delegation and a dedicated Favorites page.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.servicenow.com/community/sn-employeeworks-blog/what-s-new-in-servicenow-employeeworks-web-app-december-2026/ba-p/3630823</guid>
+      <source url="https://www.servicenow.com/community/">ServiceNow Community</source>
+    </item>
+    <item>
+      <title>Microsoft adds a live connector for ServiceNow incidents and requests</title>
+      <link>https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/microsoft-copilot-connectors-update-november-2026/4580344</link>
+      <description>Microsoft’s new admin-published connector can retrieve live ServiceNow incident and request details and let users act on them, including adding work notes. It connects to the customer’s ServiceNow ITSM server, unlike earlier connectors that index content into Microsoft Graph.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/microsoft-copilot-connectors-update-november-2026/4580344</guid>
+      <source url="https://techcommunity.microsoft.com/">Microsoft Community Hub</source>
+    </item>
+    <item>
+      <title>ServiceNow opens its Craft Sharing Protocol to partner developers</title>
+      <link>https://www.servicenow.com/uk/blogs/2026/announcing-craft-sharing-protocol-csp</link>
+      <description>ServiceNow released an early specification and reference implementation for sharing reusable fixes, rules and procedures between compatible tools. Teams can host their own repositories and control what gets shared. Box, Chargebee and Replit are among 29 design partners named for the rollout.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.servicenow.com/uk/blogs/2026/announcing-craft-sharing-protocol-csp</guid>
+      <source url="https://www.servicenow.com/">ServiceNow Blog</source>
+    </item>
     <item>
       <title>Moveworks starts limited rollout of its ServiceNow Catalog Interpreter</title>
       <link>https://community.moveworks.com/tool-studio-6/catalog-interpreter-faq-4031</link>

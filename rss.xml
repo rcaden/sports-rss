@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>Three noteworthy sports stories.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 13:08:42 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 13:16:18 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/rss.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Manchester City cuts Arsenal’s lead with Boxing Day win at Newcastle</title>
+      <link>https://www.reuters.com/sports/soccer/brighton-go-second-with-thrashing-fulham-2026-12-26/</link>
+      <description>Erling Haaland and Jérémy Doku scored in a 2–1 win that moved City within three points of Arsenal before the leaders’ Sunday match. Brighton briefly took second place by beating Fulham 4–0 and finished Boxing Day third, only a point behind City.</description>
+      <pubDate>Sat, 26 Dec 2026 17:32:46 GMT</pubDate>
+      <guid isPermaLink="true">https://www.reuters.com/sports/soccer/brighton-go-second-with-thrashing-fulham-2026-12-26/</guid>
+      <source url="https://www.reuters.com/">Reuters</source>
+    </item>
+    <item>
+      <title>James Madison caps a 10-win season by beating Pitt at Fenway</title>
+      <link>https://sunbeltsports.org/news/2026/12/26/football-james-madison-never-trails-en-route-to-wasabi-fenway-bowl-title.aspx</link>
+      <description>JC Evans threw for three touchdowns and ran for another as the Dukes beat Pitt 31–17 at Fenway Park. The Sun Belt says it was the league’s first bowl victory over a team from an autonomy conference. James Madison finished 10–3.</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://sunbeltsports.org/news/2026/12/26/football-james-madison-never-trails-en-route-to-wasabi-fenway-bowl-title.aspx</guid>
+      <source url="https://sunbeltsports.org/">Sun Belt Conference</source>
+    </item>
+    <item>
+      <title>Macklin Celebrini ties Sharks point-streak record and beats Vegas in shootout</title>
+      <link>https://frontend.d3.nhle.com/news/vegas-golden-knights-san-jose-sharks-game-recap-december-26-2026</link>
+      <description>Celebrini’s assist gave him points in 14 straight games, matching Erik Karlsson’s San Jose record. He then scored the only shootout goal in a 4–3 comeback win over Vegas, the Sharks’ sixth straight victory.</description>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://frontend.d3.nhle.com/news/vegas-golden-knights-san-jose-sharks-game-recap-december-26-2026</guid>
+      <source url="https://www.nhl.com/">NHL.com</source>
+    </item>
     <item>
       <title>LeBron and Bronny James become the NBA’s first father-son opponents</title>
       <link>https://www.reuters.com/sports/lebron-wins-game-bronny-wins-moment-christmas-family-feud-2026-12-26/</link>
@@ -103,30 +127,6 @@
       <pubDate>Tue, 22 Dec 2026 18:28:15 GMT</pubDate>
       <guid isPermaLink="true">https://www.reuters.com/sports/mexican-venezuelan-leagues-allow-mlb-players-2027--flm-2026-12-22/</guid>
       <source url="https://www.reuters.com/">Reuters</source>
-    </item>
-    <item>
-      <title>Klay Thompson becomes third player to reach 3,000 career 3-pointers</title>
-      <link>https://www.nba.com/news/klay-thompson-3000-career-3-pointers</link>
-      <description>Klay Thompson joined Stephen Curry and James Harden as the only NBA players with 3,000 career 3-pointers. He reached the milestone while going 4-for-4 from deep and scoring 18 points in Miami's 128-122 victory over Chicago.</description>
-      <pubDate>Tue, 22 Dec 2026 09:26:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.nba.com/news/klay-thompson-3000-career-3-pointers</guid>
-      <source url="https://www.nba.com/">NBA.com</source>
-    </item>
-    <item>
-      <title>Patriots stun Chiefs 23-20 on DeVito's late touchdown pass</title>
-      <link>https://abcnews.com/amp/Sports/wireStory/patriots-beat-chiefs-23-20-devito-henry-td-139112862</link>
-      <description>Tommy DeVito found Hunter Henry for a touchdown with eight seconds left as New England rallied past Kansas City 23-20. The Patriots improved to 8-6 after converting a fourth-and-10 on the winning drive; the Chiefs fell to 9-5.</description>
-      <pubDate>Tue, 22 Dec 2026 04:32:00 GMT</pubDate>
-      <guid isPermaLink="true">https://abcnews.com/amp/Sports/wireStory/patriots-beat-chiefs-23-20-devito-henry-td-139112862</guid>
-      <source url="https://apnews.com/">Associated Press</source>
-    </item>
-    <item>
-      <title>U.S. Soccer appoints Roberto Martínez as USMNT coach through 2030</title>
-      <link>https://www.ussoccer.com/stories/2026/12/usmnt/roberto-martinez-named-head-coach-mens-national-team</link>
-      <description>U.S. Soccer completed the move it had been negotiating, naming Roberto Martínez to lead the men's national team through the 2030 World Cup. The former Belgium and Portugal coach will relocate to Atlanta and succeeds Mauricio Pochettino.</description>
-      <pubDate>Mon, 21 Dec 2026 17:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.ussoccer.com/stories/2026/12/usmnt/roberto-martinez-named-head-coach-mens-national-team</guid>
-      <source url="https://www.ussoccer.com/">U.S. Soccer</source>
     </item>
   </channel>
 </rss>

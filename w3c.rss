@@ -5,9 +5,315 @@
     <link>https://rcaden.github.io/sports-rss/w3c.rss</link>
     <description>Reports on substantive changes in W3C GitHub repositories.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:58:40 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 10:01:12 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/w3c.rss" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>WebDriver BiDi Adds Emulation Results to Its Result Union</title>
+      <link>https://github.com/w3c/webdriver-bidi/commits/main/</link>
+      <description>&lt;p&gt;The WebDriver BiDi draft adds SetNetworkConditionsResult and SetScreenSettingsOverrideResult to the EmulationResult union. This aligns the overall result type with the two emulation commands already described by the protocol.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/webdriver-bidi/commit/4322b4ab7c536ee69bd25d60ed5793aeab7885df&quot;&gt;webdriver-bidi 4322b4ab7c&lt;/a&gt;.&lt;/p&gt;</description>
+      <category>WebDriver BiDi</category>
+      <category>Emulation</category>
+      <category>Draft</category>
+      <pubDate>Mon, 28 Dec 2026 07:18:48 GMT</pubDate>
+      <guid isPermaLink="false">github.com/w3c/webdriver-bidi/commit/4322b4ab7c536ee69bd25d60ed5793aeab7885df</guid>
+    </item>
+    <item>
+      <title>YAML-LD Draft Makes Remote YAML Context Support Optional</title>
+      <link>https://github.com/w3c/yaml-ld/commits/main/</link>
+      <description>&lt;p&gt;The YAML-LD editor’s draft now says processors may support remotely loaded context documents serialized as YAML, including nested contexts and @import. JSON remains the recommended interoperable format, and a note points to a separate JSON-LD API proposal for HTTP publication. The test suite was revised to remove a mandatory rejection case. This is draft work, not a claim that implementations already support remote YAML contexts.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/yaml-ld/commit/acbed3e0044ad1695c4a4f721c93bfa654391d61&quot;&gt;yaml-ld acbed3e004&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/yaml-ld/commit/8d51c3b87c373486aacccfbfc4a0fb276a475b37&quot;&gt;yaml-ld 8d51c3b87c&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/yaml-ld/commit/c93c5c1c28656d596af8c40c1b2cb956832a8631&quot;&gt;yaml-ld c93c5c1c28&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/yaml-ld/commit/ad34e77511f21df9095b6eb131e4614b8da0d3bb&quot;&gt;yaml-ld ad34e77511&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/yaml-ld/commit/f2b297a3c277f0b84b4dca33089ce20f61adb51c&quot;&gt;yaml-ld f2b297a3c2&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/yaml-ld/commit/3e053b9a880655bd56b097a42d87fcbf82602410&quot;&gt;yaml-ld 3e053b9a88&lt;/a&gt;.&lt;/p&gt;</description>
+      <category>Linked Data</category>
+      <category>YAML-LD</category>
+      <category>Draft</category>
+      <pubDate>Sat, 26 Dec 2026 10:52:59 GMT</pubDate>
+      <guid isPermaLink="false">github.com/w3c/yaml-ld/commit/acbed3e0044ad1695c4a4f721c93bfa654391d61</guid>
+    </item>
+    <item>
+      <title>Event Timing Draft Reworks Interaction IDs and Paint Reporting</title>
+      <link>https://github.com/w3c/event-timing/commits/main/</link>
+      <description>&lt;p&gt;A series of Event Timing and Paint Timing draft edits refines when keyboard, pointer, and click interactions receive IDs, how unfinished pointerdowns are resolved, and when event entries flush at task or render boundaries. Paint Timing now calls Event Timing reporting directly and supplies a fallback render time when paint timing is ineligible. These interlocking algorithms aim to keep interaction measurements coherent across focus changes, interrupted input, and rendering.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/event-timing/commit/82a38b1cd5b4a15c9aaee337a961aa5bff290486&quot;&gt;event-timing 82a38b1cd5&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/event-timing/commit/f05ad7e045e5f9e89a9bafac691132938990c340&quot;&gt;event-timing f05ad7e045&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/event-timing/commit/99e3021ed2240382db01a43f97649fc222e90283&quot;&gt;event-timing 99e3021ed2&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/event-timing/commit/db5c3ea70dd343cf5d97e37ad284c6406b7421a6&quot;&gt;event-timing db5c3ea70d&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/event-timing/commit/17b8fb27801ecc7e49a4af6f884ce9f17d46cdbf&quot;&gt;event-timing 17b8fb2780&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/event-timing/commit/26f981bb98479335f96713e8ffa99aa81fe67e25&quot;&gt;event-timing 26f981bb98&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/paint-timing/commit/692426a61862cdcb9f6237186bf3ee10f30fe32a&quot;&gt;paint-timing 692426a618&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/event-timing/commit/e94e254dc98040cdbd16b6cb026b3855558b1651&quot;&gt;event-timing e94e254dc9&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/event-timing/commit/1f2c2106ea66f54ae8f23eb7712407dc23639a4e&quot;&gt;event-timing 1f2c2106ea&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/event-timing/commit/e3e7716d94e79f7c68cd761cd7e3159fd62e1e51&quot;&gt;event-timing e3e7716d94&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/event-timing/commit/8cc065c6f4eae5fe8771aa285cb420f044e60cd5&quot;&gt;event-timing 8cc065c6f4&lt;/a&gt;.&lt;/p&gt;</description>
+      <category>Web Performance</category>
+      <category>Event Timing</category>
+      <category>Draft</category>
+      <pubDate>Fri, 25 Dec 2026 16:36:59 GMT</pubDate>
+      <guid isPermaLink="false">github.com/w3c/event-timing/commit/82a38b1cd5b4a15c9aaee337a961aa5bff290486</guid>
+    </item>
+    <item>
+      <title>CSS Viewport Segments Algorithm Identifies Its Document</title>
+      <link>https://github.com/w3c/csswg-drafts/commits/main/</link>
+      <description>&lt;p&gt;The CSS Viewport draft now explicitly binds the Viewport’s associated Document before checking whether it is fully active and finding its top-level traversable. The same edit clarifies the stacked rectangles used for viewport segments. This tightens the draft algorithm for segmented displays.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/csswg-drafts/commit/166b3585cbc53e59dc5e251c24d215309f2e9e54&quot;&gt;csswg-drafts 166b3585cb&lt;/a&gt;.&lt;/p&gt;</description>
+      <category>CSS</category>
+      <category>Viewport</category>
+      <category>Draft</category>
+      <pubDate>Wed, 23 Dec 2026 22:10:08 GMT</pubDate>
+      <guid isPermaLink="false">github.com/w3c/csswg-drafts/commit/166b3585cbc53e59dc5e251c24d215309f2e9e54</guid>
+    </item>
+    <item>
+      <title>CSS Transforms Initializes 3D Recomposition Matrix</title>
+      <link>https://github.com/w3c/csswg-drafts/commits/main/</link>
+      <description>&lt;p&gt;The CSS Transforms Level 2 draft now specifies that 3D transform recomposition begins with an identity matrix. The explicit initialization removes an undefined starting state from the algorithm used to combine decomposed transforms.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/csswg-drafts/commit/55c4857259530767501864c327e79d492dadd72f&quot;&gt;csswg-drafts 55c4857259&lt;/a&gt;.&lt;/p&gt;</description>
+      <category>CSS</category>
+      <category>Transforms</category>
+      <category>Draft</category>
+      <pubDate>Wed, 23 Dec 2026 22:02:58 GMT</pubDate>
+      <guid isPermaLink="false">github.com/w3c/csswg-drafts/commit/55c4857259530767501864c327e79d492dadd72f</guid>
+    </item>
+    <item>
+      <title>CSS Typed OM Draft Fixes Clamp and Numeric Sum Algorithms</title>
+      <link>https://github.com/w3c/css-houdini-drafts/commits/main/</link>
+      <description>&lt;p&gt;CSS Typed OM draft edits define how CSSMathClamp produces a sum value, make CSSNumericValue.toSum accumulate converted rather than original unit values, and use the literal percentHint key in type information. The corrections clarify results for CSS math objects and compatible-unit conversion.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/css-houdini-drafts/commit/bc8158437ef5ddada4180f045c762a40df245446&quot;&gt;css-houdini-drafts bc8158437e&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/css-houdini-drafts/commit/f695b33f10b47d55bacfb3d430c91f9912affdfe&quot;&gt;css-houdini-drafts f695b33f10&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/css-houdini-drafts/commit/b158736de3a844bd912f5c791c2524146098295e&quot;&gt;css-houdini-drafts b158736de3&lt;/a&gt;.&lt;/p&gt;</description>
+      <category>CSS</category>
+      <category>Typed OM</category>
+      <category>Draft</category>
+      <pubDate>Wed, 23 Dec 2026 22:01:16 GMT</pubDate>
+      <guid isPermaLink="false">github.com/w3c/css-houdini-drafts/commit/bc8158437ef5ddada4180f045c762a40df245446</guid>
+    </item>
+    <item>
+      <title>Web Animations Draft Corrects Timeline and Range Parsing</title>
+      <link>https://github.com/w3c/csswg-drafts/commits/main/</link>
+      <description>&lt;p&gt;Web Animations Level 2 now tests the new timeline, rather than an unrelated variable, when determining a destination timeline type. It also parses rangeStart strings with animation-range-start grammar instead of animation-range-end. These are small but behavior-relevant algorithm corrections in the draft.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/csswg-drafts/commit/35569abe2e25d4bf23ba4e833e0dee1a166b6d3b&quot;&gt;csswg-drafts 35569abe2e&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/csswg-drafts/commit/8695f69ce81d7beaa6965b9f896b5f717f27c14b&quot;&gt;csswg-drafts 8695f69ce8&lt;/a&gt;.&lt;/p&gt;</description>
+      <category>Web Animations</category>
+      <category>CSS</category>
+      <category>Draft</category>
+      <pubDate>Wed, 23 Dec 2026 21:42:57 GMT</pubDate>
+      <guid isPermaLink="false">github.com/w3c/csswg-drafts/commit/35569abe2e25d4bf23ba4e833e0dee1a166b6d3b</guid>
+    </item>
+    <item>
+      <title>WebDriver Refines Pointer, Wheel, and Keyboard Action Algorithms</title>
+      <link>https://github.com/w3c/webdriver/commits/master/</link>
+      <description>&lt;p&gt;WebDriver draft edits carry browsing-context and pointer-source arguments through pointer moves, track accumulated wheel deltas, accept viewport or element origins for scrolling, and pass action options through Element Send Keys dispatch. Together they repair underspecified input-action paths that automation implementations need to follow consistently.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/webdriver/commit/ae188d867ae849e2c7318228b4113305819f7f6e&quot;&gt;webdriver ae188d867a&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/webdriver/commit/de2abbe3be7cd748608586cba5540b018009beba&quot;&gt;webdriver de2abbe3be&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/webdriver/commit/c7c5c7edfea32a96b97edf0d279a10defab15d7e&quot;&gt;webdriver c7c5c7edfe&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/webdriver/commit/911f75b95db4c68a9cb1bd82b3aa3ac29d3b56a6&quot;&gt;webdriver 911f75b95d&lt;/a&gt;.&lt;/p&gt;</description>
+      <category>WebDriver</category>
+      <category>Browser Automation</category>
+      <category>Draft</category>
+      <pubDate>Wed, 23 Dec 2026 13:16:49 GMT</pubDate>
+      <guid isPermaLink="false">github.com/w3c/webdriver/commit/ae188d867ae849e2c7318228b4113305819f7f6e</guid>
+    </item>
+    <item>
+      <title>WebDriver BiDi Clarifies Screenshot Defaults and Rectangles</title>
+      <link>https://github.com/w3c/webdriver-bidi/commits/main/</link>
+      <description>&lt;p&gt;Screenshot algorithms in the WebDriver BiDi draft now handle an omitted format or quality explicitly, defaulting to PNG with undefined quality. They also pass the document and origin in the right order and propagate errors while finding viewport rectangles for element captures. The changes narrow ambiguity in captureScreenshot processing.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/webdriver-bidi/commit/486647fd48cd5544aa62553814913d41443a572a&quot;&gt;webdriver-bidi 486647fd48&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/webdriver-bidi/commit/2e02d12eff930cc2bf90fe481f13da98dd00cba7&quot;&gt;webdriver-bidi 2e02d12eff&lt;/a&gt;.&lt;/p&gt;</description>
+      <category>WebDriver BiDi</category>
+      <category>Browser Automation</category>
+      <category>Draft</category>
+      <pubDate>Wed, 23 Dec 2026 11:45:23 GMT</pubDate>
+      <guid isPermaLink="false">github.com/w3c/webdriver-bidi/commit/486647fd48cd5544aa62553814913d41443a572a</guid>
+    </item>
+    <item>
+      <title>WoT Scripting API Uses Each Property’s Own Schema in Bulk Writes</title>
+      <link>https://github.com/w3c/wot-scripting-api/commits/main/</link>
+      <description>&lt;p&gt;The Web of Things Scripting API draft corrects writeMultipleProperties() so each property value is processed against the schema for that property’s key. It also states that an exception rejects the promise and stops the operation. The edit closes an ambiguity in the draft bulk-write algorithm.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/wot-scripting-api/commit/553490f7f9d24bf8736d21e15f89ce649aaae3f2&quot;&gt;wot-scripting-api 553490f7f9&lt;/a&gt;.&lt;/p&gt;</description>
+      <category>Web of Things</category>
+      <category>Scripting API</category>
+      <category>Draft</category>
+      <pubDate>Wed, 23 Dec 2026 08:40:01 GMT</pubDate>
+      <guid isPermaLink="false">github.com/w3c/wot-scripting-api/commit/553490f7f9d24bf8736d21e15f89ce649aaae3f2</guid>
+    </item>
+    <item>
+      <title>Event Timing Tightens Target Selectors and Privacy Discussion</title>
+      <link>https://github.com/w3c/event-timing/commits/main/</link>
+      <description>&lt;p&gt;The Event Timing draft now returns an empty targetSelector for targets inside a shadow tree and more carefully constructs selectors for ordinary nodes. Its security discussion also expands treatment of timing granularity, interactionId, targetSelector, and the PaintTimingMixin. These are specification changes to the proposed reporting model.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/event-timing/commit/7cf75cc4d1e8b1b5991a162abaa83e70a29841e8&quot;&gt;event-timing 7cf75cc4d1&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/event-timing/commit/76cc08ccb53a0db5da52d67c24981a419538c3d7&quot;&gt;event-timing 76cc08ccb5&lt;/a&gt;.&lt;/p&gt;</description>
+      <category>Web Performance</category>
+      <category>Privacy</category>
+      <category>Draft</category>
+      <pubDate>Wed, 23 Dec 2026 02:32:42 GMT</pubDate>
+      <guid isPermaLink="false">github.com/w3c/event-timing/commit/7cf75cc4d1e8b1b5991a162abaa83e70a29841e8</guid>
+    </item>
+    <item>
+      <title>CSS Validator Removes Shared Selector Style State</title>
+      <link>https://github.com/w3c/css-validator/commits/main/</link>
+      <description>&lt;p&gt;The W3C CSS Validator changed selector style state from a static class field to instance state. The accompanying constructor changes address interference when checks using different CSS profiles run in parallel, making results less dependent on other requests being processed at the same time.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/css-validator/commit/8e9da56459ff47b979b6137cb20471501a2b9d92&quot;&gt;css-validator 8e9da56459&lt;/a&gt;.&lt;/p&gt;</description>
+      <category>CSS Validator</category>
+      <category>Developer Tools</category>
+      <pubDate>Tue, 22 Dec 2026 23:02:48 GMT</pubDate>
+      <guid isPermaLink="false">github.com/w3c/css-validator/commit/8e9da56459ff47b979b6137cb20471501a2b9d92</guid>
+    </item>
+    <item>
+      <title>SHACL UI Draft Reframes Language Resolution as Negotiation</title>
+      <link>https://github.com/w3c/data-shapes/commits/gh-pages/</link>
+      <description>&lt;p&gt;The SHACL UI editor’s draft renames its language-resolution concept to language negotiation and links it to the W3C internationalization glossary. The edit emphasizes choosing and ordering RDF values in a preferred language for display. It is terminology and model clarification in an unfinished UI specification.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/data-shapes/commit/04b809f84b27286ae2407cf3503f85667d1f8798&quot;&gt;data-shapes 04b809f84b&lt;/a&gt;.&lt;/p&gt;</description>
+      <category>SHACL</category>
+      <category>Internationalization</category>
+      <category>Draft</category>
+      <pubDate>Tue, 22 Dec 2026 19:58:53 GMT</pubDate>
+      <guid isPermaLink="false">github.com/w3c/data-shapes/commit/04b809f84b27286ae2407cf3503f85667d1f8798</guid>
+    </item>
+    <item>
+      <title>Permissions Policy Draft Uses Declared-Policy Records Consistently</title>
+      <link>https://github.com/w3c/webappsec-permissions-policy/commits/main/</link>
+      <description>&lt;p&gt;Permissions Policy algorithms now construct and inspect a declared-policy record, including its declarations map, when processing response headers and checking feature availability. A missing header becomes an empty parsed map rather than returning early. The edits make the draft’s policy data model consistent through parsing and evaluation.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/webappsec-permissions-policy/commit/9139a18dd5e1f0de8b96ba636e79784b80170721&quot;&gt;webappsec-permissions-policy 9139a18dd5&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/webappsec-permissions-policy/commit/9dbd5cf36960519b2e3b5268e48539656dabb6c4&quot;&gt;webappsec-permissions-policy 9dbd5cf369&lt;/a&gt;.&lt;/p&gt;</description>
+      <category>Permissions Policy</category>
+      <category>Web Security</category>
+      <category>Draft</category>
+      <pubDate>Tue, 22 Dec 2026 19:33:21 GMT</pubDate>
+      <guid isPermaLink="false">github.com/w3c/webappsec-permissions-policy/commit/9139a18dd5e1f0de8b96ba636e79784b80170721</guid>
+    </item>
+    <item>
+      <title>Geolocation Draft Constrains Watch IDs to Web IDL long</title>
+      <link>https://github.com/w3c/geolocation/commits/main/</link>
+      <description>&lt;p&gt;The Geolocation draft changes watch-position identifiers from unsigned long to long in its internal definitions and algorithms. The positive IDs are now specified within the signed Web IDL range expected by the API, avoiding a mismatch at the boundary.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/geolocation/commit/5daa4ed7849e603ee8b0f984c3fc09b3d644453a&quot;&gt;geolocation 5daa4ed784&lt;/a&gt;.&lt;/p&gt;</description>
+      <category>Geolocation</category>
+      <category>Web API</category>
+      <category>Draft</category>
+      <pubDate>Tue, 22 Dec 2026 17:36:52 GMT</pubDate>
+      <guid isPermaLink="false">github.com/w3c/geolocation/commit/5daa4ed7849e603ee8b0f984c3fc09b3d644453a</guid>
+    </item>
+    <item>
+      <title>CSS Validator Hardens XML Parsing and Escapes Output by Default</title>
+      <link>https://github.com/w3c/css-validator/commits/main/</link>
+      <description>&lt;p&gt;The CSS Validator now supplies an empty entity for unrecognized external DTDs and configures XML parser security controls. Separately, its Velocity templates use output-format-specific escaping on insertion rather than relying on individual references to be escaped manually. These changes reduce unsafe parsing and output-handling paths; they do not by themselves establish that every deployment is secure.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/css-validator/commit/364d6fa55ee69c1c322bf08ec1197153b13b0e3a&quot;&gt;css-validator 364d6fa55e&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/css-validator/commit/168025856da58e172e78309140d9786f3f735e87&quot;&gt;css-validator 168025856d&lt;/a&gt;.&lt;/p&gt;</description>
+      <category>CSS Validator</category>
+      <category>Security</category>
+      <pubDate>Tue, 22 Dec 2026 17:04:21 GMT</pubDate>
+      <guid isPermaLink="false">github.com/w3c/css-validator/commit/364d6fa55ee69c1c322bf08ec1197153b13b0e3a</guid>
+    </item>
+    <item>
+      <title>Container Timing Draft Broadens Contentful Paint Accounting</title>
+      <link>https://github.com/w3c/container-timing/commits/main/</link>
+      <description>&lt;p&gt;The experimental Container Timing specification now counts every contentful repaint, including content that moves into previously unpainted areas, while keeping Largest Contentful Paint candidate rules for its LCP field. It accepts painted SVG and MathML elements, computes the LCP candidate once per frame, and moves Container Timing processing immediately after LCP reporting. Documentation and security discussion were updated after an origin trial. This remains an evolving draft API.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/container-timing/commit/e8fa9db0504e1bc7c6ba44591d7286bac589f247&quot;&gt;container-timing e8fa9db050&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/container-timing/commit/ea3fced75cfd61cce0f632445d10b9c0ba7d022a&quot;&gt;container-timing ea3fced75c&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/container-timing/commit/c6a2684c9cff01e6bc028474cb733538dab7ca3a&quot;&gt;container-timing c6a2684c9c&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/container-timing/commit/dcb25e6976c8cb2e597fad2754657c96104b9545&quot;&gt;container-timing dcb25e6976&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/container-timing/commit/f567cd8595af2175ac6f4da0db556b0826189560&quot;&gt;container-timing f567cd8595&lt;/a&gt;.&lt;/p&gt;</description>
+      <category>Web Performance</category>
+      <category>Container Timing</category>
+      <category>Draft</category>
+      <pubDate>Tue, 22 Dec 2026 16:08:44 GMT</pubDate>
+      <guid isPermaLink="false">github.com/w3c/container-timing/commit/e8fa9db0504e1bc7c6ba44591d7286bac589f247</guid>
+    </item>
+    <item>
+      <title>Webref Fails CSS Curation on Unknown Shorthand Longhands</title>
+      <link>https://github.com/w3c/webref/commits/main/</link>
+      <description>&lt;p&gt;Webref’s CSS curation now rejects shorthand definitions that refer to unknown longhand or reset-only subproperties, rather than quietly producing an incomplete expansion. Tests cover the failure and preserve specification order for known longhands, improving the quality of machine-readable CSS data.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/webref/commit/42172296fc7ba3ba4113f20ef2ff990c35ca83e9&quot;&gt;webref 42172296fc&lt;/a&gt;.&lt;/p&gt;</description>
+      <category>Webref</category>
+      <category>CSS</category>
+      <category>Developer Tools</category>
+      <pubDate>Tue, 22 Dec 2026 14:18:58 GMT</pubDate>
+      <guid isPermaLink="false">github.com/w3c/webref/commit/42172296fc7ba3ba4113f20ef2ff990c35ca83e9</guid>
+    </item>
+    <item>
+      <title>Reffy Extracts ECMAScript Instance Properties</title>
+      <link>https://github.com/w3c/reffy/commits/main/</link>
+      <description>&lt;p&gt;Reffy’s ECMAScript preprocessing now recognizes properties listed under headings such as “Properties of Array Instances” and records them as attributes scoped to their instance type. This lets downstream reference data include entries such as Array length that were previously skipped.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/reffy/commit/09e843aa0e91098c2cfb87b200db275ca863c937&quot;&gt;reffy 09e843aa0e&lt;/a&gt;.&lt;/p&gt;</description>
+      <category>Reffy</category>
+      <category>Web Specifications</category>
+      <category>Developer Tools</category>
+      <pubDate>Tue, 22 Dec 2026 14:08:06 GMT</pubDate>
+      <guid isPermaLink="false">github.com/w3c/reffy/commit/09e843aa0e91098c2cfb87b200db275ca863c937</guid>
+    </item>
+    <item>
+      <title>Strudy Handles Cyclic Web IDL and Nested CSS At-Rules</title>
+      <link>https://github.com/w3c/strudy/commits/main/</link>
+      <description>&lt;p&gt;Strudy’s specification checks now guard against circular Web IDL inheritance instead of recursively walking forever. Its CSS syntax checks also traverse subsidiary at-rules as well as descriptors and values. Both changes improve diagnostics for irregular machine-readable specification data.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/strudy/commit/27e2e00d7d8ba43db9206e1d71be529478c753e9&quot;&gt;strudy 27e2e00d7d&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/strudy/commit/f03f3e9dc3ba178205a73298c65ecec7fdaa9092&quot;&gt;strudy f03f3e9dc3&lt;/a&gt;.&lt;/p&gt;</description>
+      <category>Strudy</category>
+      <category>Web IDL</category>
+      <category>Developer Tools</category>
+      <pubDate>Tue, 22 Dec 2026 11:06:03 GMT</pubDate>
+      <guid isPermaLink="false">github.com/w3c/strudy/commit/27e2e00d7d8ba43db9206e1d71be529478c753e9</guid>
+    </item>
+    <item>
+      <title>CSS Scrollbars Level 2 Gets an Initial Editor’s Draft Outline</title>
+      <link>https://github.com/w3c/csswg-drafts/commits/main/</link>
+      <description>&lt;p&gt;CSS Working Group drafts gained an outline for CSS Scrollbars Styling Level 2, framed as a diff specification over Level 1. The early editor’s draft introduces scrollbar-inset as a way to influence scrollbar length, with unresolved issues still in the text. It is a starting proposal, not a finished browser feature.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/csswg-drafts/commit/36d05684a4da0ce98ace15e7f7c17b6ad8ee09af&quot;&gt;csswg-drafts 36d05684a4&lt;/a&gt;.&lt;/p&gt;</description>
+      <category>CSS</category>
+      <category>Scrollbars</category>
+      <category>Proposal</category>
+      <pubDate>Tue, 22 Dec 2026 08:17:00 GMT</pubDate>
+      <guid isPermaLink="false">github.com/w3c/csswg-drafts/commit/36d05684a4da0ce98ace15e7f7c17b6ad8ee09af</guid>
+    </item>
+    <item>
+      <title>DID Resolution Draft Clarifies Handler Choice and Identifier Equivalence</title>
+      <link>https://github.com/w3c/did-resolution/commits/main/</link>
+      <description>&lt;p&gt;The DID Resolution draft now says a DID-enabled application configures handlers for dereferencing strategies and may choose among several based on context. Another edit moves normative DID-method requirements for canonicalId and equivalentId out of the resolution text and points to DID Core. The changes clarify responsibility between applications and method specifications.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/did-resolution/commit/2ad606fd640c93b1fd921fa377fb31985947c8ce&quot;&gt;did-resolution 2ad606fd64&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/did-resolution/commit/0b6d5bdeb029cabf373bee92bbedee06e0c7b52b&quot;&gt;did-resolution 0b6d5bdeb0&lt;/a&gt;.&lt;/p&gt;</description>
+      <category>Decentralized Identity</category>
+      <category>DID</category>
+      <category>Draft</category>
+      <pubDate>Mon, 21 Dec 2026 21:26:20 GMT</pubDate>
+      <guid isPermaLink="false">github.com/w3c/did-resolution/commit/2ad606fd640c93b1fd921fa377fb31985947c8ce</guid>
+    </item>
+    <item>
+      <title>View Transitions Draft Clarifies Visibility and Cross-Document Roots</title>
+      <link>https://github.com/w3c/csswg-drafts/commits/main/</link>
+      <description>&lt;p&gt;The View Transitions Level 2 draft now determines unresolved content-visibility: auto proximity before choosing captured elements. It also stops cross-document transition setup when either document lacks a document element. Both changes clarify edge cases in transition capture and initialization.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/csswg-drafts/commit/8207dd07c3087ae94353f243981685d2cdf873f0&quot;&gt;csswg-drafts 8207dd07c3&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/csswg-drafts/commit/0377e14457a7c44aa43bc8cffc618d6d8f58e6d8&quot;&gt;csswg-drafts 0377e14457&lt;/a&gt;.&lt;/p&gt;</description>
+      <category>CSS</category>
+      <category>View Transitions</category>
+      <category>Draft</category>
+      <pubDate>Mon, 21 Dec 2026 20:29:58 GMT</pubDate>
+      <guid isPermaLink="false">github.com/w3c/csswg-drafts/commit/8207dd07c3087ae94353f243981685d2cdf873f0</guid>
+    </item>
+    <item>
+      <title>RDF Test Manifest Can Follow Link-Header Redirects</title>
+      <link>https://github.com/w3c/rdf-tests/commits/main/</link>
+      <description>&lt;p&gt;The RDF test manifest vocabulary adds mf:followLinkTypeRedirect, a request property naming the Link relation to follow to the intended content. Service Description tests use it with service-desc, making HTTP Link-header redirect behavior expressible in the test metadata.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/rdf-tests/commit/d50a26826f57e04c356d5c30f47fc03125d2a370&quot;&gt;rdf-tests d50a26826f&lt;/a&gt;.&lt;/p&gt;</description>
+      <category>RDF</category>
+      <category>Test Suites</category>
+      <pubDate>Mon, 21 Dec 2026 19:41:05 GMT</pubDate>
+      <guid isPermaLink="false">github.com/w3c/rdf-tests/commit/d50a26826f57e04c356d5c30f47fc03125d2a370</guid>
+    </item>
+    <item>
+      <title>WebAuthn Explainer Proposes WebDriver Tests for Credential Upgrades</title>
+      <link>https://github.com/w3c/webauthn/commits/main/</link>
+      <description>&lt;p&gt;A WebAuthn algorithm-upgrades explainer proposes backward-compatible virtual-authenticator controls for testing multiple credentials per user and RP. Its proposed maximumCredentialCount defaults to one, while Add Credential and Get Credentials would expose shadowed credentials; extension toggles are also contemplated. These are proposed automation updates, not shipped WebDriver commands.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/webauthn/commit/2769f8cc0573b64b46c466ed3c84b087f59f74d3&quot;&gt;webauthn 2769f8cc05&lt;/a&gt;.&lt;/p&gt;</description>
+      <category>WebAuthn</category>
+      <category>WebDriver</category>
+      <category>Proposal</category>
+      <pubDate>Mon, 21 Dec 2026 19:07:52 GMT</pubDate>
+      <guid isPermaLink="false">github.com/w3c/webauthn/commit/2769f8cc0573b64b46c466ed3c84b087f59f74d3</guid>
+    </item>
+    <item>
+      <title>CSS Images Draft Includes Every cross-fade() Item</title>
+      <link>https://github.com/w3c/csswg-drafts/commits/main/</link>
+      <description>&lt;p&gt;The CSS Images Level 4 draft fixes cross-fade() natural-dimension calculations by appending constructed image and color items to the working list. Without those steps, the algorithm could treat a populated cross-fade as empty or omit input items from later calculations.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/csswg-drafts/commit/daa02eaa5f179a7ecc59f4dc73d31e5deb2f77d2&quot;&gt;csswg-drafts daa02eaa5f&lt;/a&gt;.&lt;/p&gt;</description>
+      <category>CSS</category>
+      <category>Images</category>
+      <category>Draft</category>
+      <pubDate>Mon, 21 Dec 2026 18:47:35 GMT</pubDate>
+      <guid isPermaLink="false">github.com/w3c/csswg-drafts/commit/daa02eaa5f179a7ecc59f4dc73d31e5deb2f77d2</guid>
+    </item>
+    <item>
+      <title>Geometry Draft Fixes 3D DOMMatrix String Serialization</title>
+      <link>https://github.com/w3c/csswg-drafts/commits/main/</link>
+      <description>&lt;p&gt;The Geometry draft’s 3D DOMMatrix string-serialization steps now include the third column before the fourth. The previous sequence repeated fourth-column values in those positions; the correction aligns the written matrix with its actual components.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/csswg-drafts/commit/92daafa1e9150ed62e39102b565ac16213e9e697&quot;&gt;csswg-drafts 92daafa1e9&lt;/a&gt;.&lt;/p&gt;</description>
+      <category>Geometry</category>
+      <category>DOMMatrix</category>
+      <category>Draft</category>
+      <pubDate>Mon, 21 Dec 2026 18:46:47 GMT</pubDate>
+      <guid isPermaLink="false">github.com/w3c/csswg-drafts/commit/92daafa1e9150ed62e39102b565ac16213e9e697</guid>
+    </item>
+    <item>
+      <title>CSS HDR Color Example Stops Scaling Absolute XYZ Twice</title>
+      <link>https://github.com/w3c/csswg-drafts/commits/main/</link>
+      <description>&lt;p&gt;The CSS Color HDR draft adjusts its XYZ-to-ICtCp sample code to pass absolute XYZ values directly to the conversion matrix. The old example multiplied by reference white again, which would distort the calculation. This is a correction to illustrative code in an evolving draft.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/csswg-drafts/commit/f1a475832a52e595a7e3f0a630e3cbcd4daa8b03&quot;&gt;csswg-drafts f1a475832a&lt;/a&gt;.&lt;/p&gt;</description>
+      <category>CSS</category>
+      <category>HDR Color</category>
+      <category>Draft</category>
+      <pubDate>Mon, 21 Dec 2026 18:05:13 GMT</pubDate>
+      <guid isPermaLink="false">github.com/w3c/csswg-drafts/commit/f1a475832a52e595a7e3f0a630e3cbcd4daa8b03</guid>
+    </item>
+    <item>
+      <title>Largest Contentful Paint Uses USVString for URL</title>
+      <link>https://github.com/w3c/largest-contentful-paint/commits/main/</link>
+      <description>&lt;p&gt;The Largest Contentful Paint draft changes the url attribute of LargestContentfulPaint from DOMString to USVString. That aligns the exposed URL string with Web IDL’s Unicode scalar-value handling; the change is in the interface definition, not a new metric.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/largest-contentful-paint/commit/7fa0b531dd670d17d1b1228e5c4169fa10599487&quot;&gt;largest-contentful-paint 7fa0b531dd&lt;/a&gt;.&lt;/p&gt;</description>
+      <category>Web Performance</category>
+      <category>Largest Contentful Paint</category>
+      <category>Draft</category>
+      <pubDate>Mon, 21 Dec 2026 14:49:51 GMT</pubDate>
+      <guid isPermaLink="false">github.com/w3c/largest-contentful-paint/commit/7fa0b531dd670d17d1b1228e5c4169fa10599487</guid>
+    </item>
+    <item>
+      <title>CSS Validator Reports Unknown @charset Names as Errors</title>
+      <link>https://github.com/w3c/css-validator-testsuite/commits/main/</link>
+      <description>&lt;p&gt;An invalid charset name in a CSS @charset rule now creates a validation error instead of being silently ignored. New tests cover both unknown and known charset names across validation profiles.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/css-validator-testsuite/commit/ebf0a40733db300a31bf1b26f45c4bae1b8b7b27&quot;&gt;css-validator-testsuite ebf0a40733&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/css-validator/commit/ca6bc46f90211fc3df32dc71f57b46ca7c85e21f&quot;&gt;css-validator ca6bc46f90&lt;/a&gt;.&lt;/p&gt;</description>
+      <category>CSS Validator</category>
+      <category>CSS</category>
+      <pubDate>Mon, 21 Dec 2026 14:16:28 GMT</pubDate>
+      <guid isPermaLink="false">github.com/w3c/css-validator-testsuite/commit/ebf0a40733db300a31bf1b26f45c4bae1b8b7b27</guid>
+    </item>
+    <item>
+      <title>WebDriver BiDi Rejects javascript: Navigation URLs</title>
+      <link>https://github.com/w3c/webdriver-bidi/commits/main/</link>
+      <description>&lt;p&gt;The WebDriver BiDi draft now requires browsingContext.navigate to return an invalid-argument error for a URL whose scheme is javascript. The new check is placed after URL parsing and before constructing the navigation request, making the command’s treatment of script URLs explicit.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/webdriver-bidi/commit/e492efede4a26a8f10099c95897781fe57d7b288&quot;&gt;webdriver-bidi e492efede4&lt;/a&gt;.&lt;/p&gt;</description>
+      <category>WebDriver BiDi</category>
+      <category>Security</category>
+      <category>Draft</category>
+      <pubDate>Mon, 21 Dec 2026 11:21:39 GMT</pubDate>
+      <guid isPermaLink="false">github.com/w3c/webdriver-bidi/commit/e492efede4a26a8f10099c95897781fe57d7b288</guid>
+    </item>
     <item>
       <title>WebDriver Adds a scrollIntoView Input Action</title>
       <link>https://github.com/w3c/webdriver-bidi/commits/main/</link>
@@ -223,285 +529,6 @@
       <category>Draft Specification</category>
       <pubDate>Thu, 17 Dec 2026 17:45:26 GMT</pubDate>
       <guid isPermaLink="false">github.com/w3c/dapt/commit/27ad43a22ee5e3aad85c2c787359cd179c930026</guid>
-    </item>
-    <item>
-      <title>VC Forgery Defense Adds Release-Candidate Vocabulary Context</title>
-      <link>https://github.com/w3c/vc-forgery-defense/commits/main/</link>
-      <description>&lt;p&gt;The Verifiable Credential Forgery Defense draft adds a protected v1rc1 JSON-LD context, finalizes term references, and sets up vocabulary publication scripts. This is release-candidate preparation, not evidence of final publication.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/vc-forgery-defense/commit/c015591f83fdc5a9869807a1c5a78d32dad1552b&quot;&gt;vc-forgery-defense c015591f83&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/vc-forgery-defense/commit/8158045a018895eb6d94b255f1436cbca299aef4&quot;&gt;vc-forgery-defense 8158045a01&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/vc-forgery-defense/commit/d37b63d3cfd1a3c571345c8c72de6620305d8af9&quot;&gt;vc-forgery-defense d37b63d3cf&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>Verifiable Credentials</category>
-      <category>Draft Specification</category>
-      <pubDate>Thu, 17 Dec 2026 17:35:21 GMT</pubDate>
-      <guid isPermaLink="false">github.com/w3c/vc-forgery-defense/commit/c015591f83fdc5a9869807a1c5a78d32dad1552b</guid>
-    </item>
-    <item>
-      <title>RDF Semantics Updates Closure and Entailment Rules</title>
-      <link>https://github.com/w3c/rdf-semantics/commits/main/</link>
-      <description>&lt;p&gt;The RDF Semantics draft revises its generalized RDFS closure definition and corrects an E-entailment statement. The edits tighten formal reasoning rules used to interpret RDF graphs.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/rdf-semantics/commit/93107d41f008d8ed949ec55c97ee2708d5696d67&quot;&gt;rdf-semantics 93107d41f0&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/rdf-semantics/commit/c41164014ac44f9d47cf687fb4bfa92fbb56b6a6&quot;&gt;rdf-semantics c41164014a&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>RDF</category>
-      <category>Semantics</category>
-      <pubDate>Thu, 17 Dec 2026 17:20:28 GMT</pubDate>
-      <guid isPermaLink="false">github.com/w3c/rdf-semantics/commit/93107d41f008d8ed949ec55c97ee2708d5696d67</guid>
-    </item>
-    <item>
-      <title>Scoped View Transitions Tighten Capture and Ordering</title>
-      <link>https://github.com/w3c/csswg-drafts/commits/main/</link>
-      <description>&lt;p&gt;CSS View Transitions Level 2 now skips transitions whose root disconnects or starts inside an active ancestor transition, invokes update callbacks in creation order, and clarifies scoping, size containment, and clipping during capture. The coordinated edits reduce conflicting nested transitions.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/csswg-drafts/commit/455f26d6f412d5d658451e2d742bd69bba282c09&quot;&gt;csswg-drafts 455f26d6f4&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/csswg-drafts/commit/14e06c854d1d7f21d48fa08fb9c48132f9f05568&quot;&gt;csswg-drafts 14e06c854d&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/csswg-drafts/commit/1865b4cc731d3bb88ac1e9895888a2aac953e7ac&quot;&gt;csswg-drafts 1865b4cc73&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/csswg-drafts/commit/11ad09909ce77d4c535424b3ed7b0d3dc1082747&quot;&gt;csswg-drafts 11ad09909c&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/csswg-drafts/commit/1aafc5178fea4bca16ae32ec97db3aa2f5656a94&quot;&gt;csswg-drafts 1aafc5178f&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/csswg-drafts/commit/b3d593ae424ec5ec078a1774a93d40a0a9a1cd4b&quot;&gt;csswg-drafts b3d593ae42&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/csswg-drafts/commit/230700f952be99eea35387bd1366ef96f3a2cc13&quot;&gt;csswg-drafts 230700f952&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>CSS</category>
-      <category>View Transitions</category>
-      <pubDate>Thu, 17 Dec 2026 16:48:22 GMT</pubDate>
-      <guid isPermaLink="false">github.com/w3c/csswg-drafts/commit/455f26d6f412d5d658451e2d742bd69bba282c09</guid>
-    </item>
-    <item>
-      <title>WebRTC Extensions Tracks DTLS 1.3 and Hybrid Key Exchange</title>
-      <link>https://github.com/w3c/webrtc-extensions/commits/main/</link>
-      <description>&lt;p&gt;The WebRTC Extensions repository documents current DTLS 1.3 support and preliminary X25519MLKEM768 hybrid key-exchange status across implementations. This is implementation-status reporting, not a new WebRTC mandate.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/webrtc-extensions/commit/ec542d061650dfd26a9e5592bf1f9aa81d154d3b&quot;&gt;webrtc-extensions ec542d0616&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/webrtc-extensions/commit/38cb6e80663a10ab11639d08dfa8a38ced3d80f3&quot;&gt;webrtc-extensions 38cb6e8066&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>WebRTC</category>
-      <category>Interoperability</category>
-      <pubDate>Thu, 17 Dec 2026 16:14:04 GMT</pubDate>
-      <guid isPermaLink="false">github.com/w3c/webrtc-extensions/commit/ec542d061650dfd26a9e5592bf1f9aa81d154d3b</guid>
-    </item>
-    <item>
-      <title>Recognized Entities Test Suite Accepts Any Verification Endpoint</title>
-      <link>https://github.com/w3c/vc-recognized-entities-test-suite/commits/main/</link>
-      <description>&lt;p&gt;The Recognized Entities conformance suite changes its verifier registration to accept a general verification endpoint rather than requiring an exchange endpoint. Implementers can submit a recognized-entities VP verifier more directly.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/vc-recognized-entities-test-suite/commit/f98b314aa844cdeb465c6591a68d5e1a8548670c&quot;&gt;vc-recognized-entities-test-suite f98b314aa8&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/vc-recognized-entities-test-suite/commit/1cddeee25f0b07623be7e1a7158c2f99bb98b3e0&quot;&gt;vc-recognized-entities-test-suite 1cddeee25f&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>Verifiable Credentials</category>
-      <category>Conformance Tests</category>
-      <pubDate>Thu, 17 Dec 2026 15:49:53 GMT</pubDate>
-      <guid isPermaLink="false">github.com/w3c/vc-recognized-entities-test-suite/commit/f98b314aa844cdeb465c6591a68d5e1a8548670c</guid>
-    </item>
-    <item>
-      <title>WoT Industrial Bindings Incorporate Working Group Review</title>
-      <link>https://github.com/w3c/wot-binding-templates/commits/main/</link>
-      <description>&lt;p&gt;The Web of Things binding templates revise Beckhoff ADS and Mitsubishi MC Protocol drafts after group review, including tighter identifier patterns and corrected links. The bindings remain draft descriptions of industrial protocols.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/wot-binding-templates/commit/99d5abc853d73dca77891a782a1c708714160da5&quot;&gt;wot-binding-templates 99d5abc853&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>Web of Things</category>
-      <category>Draft Specification</category>
-      <pubDate>Thu, 17 Dec 2026 14:32:21 GMT</pubDate>
-      <guid isPermaLink="false">github.com/w3c/wot-binding-templates/commit/99d5abc853d73dca77891a782a1c708714160da5</guid>
-    </item>
-    <item>
-      <title>SVG Playground Probes Turbulence and Synthesized ViewBoxes</title>
-      <link>https://github.com/w3c/svg-playground/commits/main/</link>
-      <description>&lt;p&gt;SVG Playground adds browser probes for feTurbulence gradient vectors and for synthesized viewBox behavior when SVG is used as an image. These experiments gather evidence for open SVG and Filter Effects questions, not final resolutions.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/svg-playground/commit/4674ec6778c7b62842f96b9208d8782fe08f6449&quot;&gt;svg-playground 4674ec6778&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/svg-playground/commit/7c406a1c87fb5961539da577249ebaa8bce8e14f&quot;&gt;svg-playground 7c406a1c87&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>SVG</category>
-      <category>Interoperability</category>
-      <pubDate>Thu, 17 Dec 2026 14:22:28 GMT</pubDate>
-      <guid isPermaLink="false">github.com/w3c/svg-playground/commit/4674ec6778c7b62842f96b9208d8782fe08f6449</guid>
-    </item>
-    <item>
-      <title>CSS Image Animation Example Honors Reduced Motion</title>
-      <link>https://github.com/w3c/csswg-drafts/commits/main/</link>
-      <description>&lt;p&gt;The CSS Image Animation draft changes its example so animated images pause only when prefers-reduced-motion requests reduced motion. The example now demonstrates opt-in respect for the user&amp;apos;s setting rather than pausing unconditionally.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/csswg-drafts/commit/f81b96c66b44e44d937b17d479133b1496d4f774&quot;&gt;csswg-drafts f81b96c66b&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>CSS</category>
-      <category>Accessibility</category>
-      <pubDate>Thu, 17 Dec 2026 13:10:17 GMT</pubDate>
-      <guid isPermaLink="false">github.com/w3c/csswg-drafts/commit/f81b96c66b44e44d937b17d479133b1496d4f774</guid>
-    </item>
-    <item>
-      <title>Paint Timing Mixins Coordinate Render and Presentation Times</title>
-      <link>https://github.com/w3c/paint-timing/commits/main/</link>
-      <description>&lt;p&gt;Paint Timing adds renderTime and refines presentation handling, including aborted presentations, while Element Timing, LCP, Container Timing, and Long Animation Frames adopt or flush the shared timing data. These cross-specification edits aim to keep paint-derived entries and navigation IDs consistent.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/paint-timing/commit/045a4f525bcb5fe744ae473377eb2c1fcfe296fb&quot;&gt;paint-timing 045a4f525b&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/long-animation-frames/commit/4342a3cf7b26d715502115e038912d2ffa4e6f9b&quot;&gt;long-animation-frames 4342a3cf7b&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/largest-contentful-paint/commit/ab81d8179670e1a5957ecaa3389945227154a004&quot;&gt;largest-contentful-paint ab81d81796&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/element-timing/commit/456963cae8a979a74679c3f7cac2969284de5799&quot;&gt;element-timing 456963cae8&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/paint-timing/commit/beb17eac7541782c021fcb4f9168164de312bff9&quot;&gt;paint-timing beb17eac75&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>Web Performance</category>
-      <category>Specification</category>
-      <pubDate>Thu, 17 Dec 2026 12:51:52 GMT</pubDate>
-      <guid isPermaLink="false">github.com/w3c/paint-timing/commit/045a4f525bcb5fe744ae473377eb2c1fcfe296fb</guid>
-    </item>
-    <item>
-      <title>MathML Adds lang with HTML-Like Semantics</title>
-      <link>https://github.com/w3c/mathml/commits/main/</link>
-      <description>&lt;p&gt;MathML Core adds a lang attribute with semantics aligned to HTML lang, and the main MathML draft lists it among recognized attributes. Authors can identify the language of mathematical content for rendering and accessibility.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/mathml/commit/c670f3747f9fa476a41f77a6c94c1759aea7e568&quot;&gt;mathml c670f3747f&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/mathml-core/commit/5acfeced07cbf28aab6d81588c5ca832ccd8bd1f&quot;&gt;mathml-core 5acfeced07&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>MathML</category>
-      <category>Internationalization</category>
-      <pubDate>Thu, 17 Dec 2026 10:03:42 GMT</pubDate>
-      <guid isPermaLink="false">github.com/w3c/mathml/commit/c670f3747f9fa476a41f77a6c94c1759aea7e568</guid>
-    </item>
-    <item>
-      <title>CSS Line Clamping Avoids Hyphenation at Ellipsis Breaks</title>
-      <link>https://github.com/w3c/csswg-drafts/commits/main/</link>
-      <description>&lt;p&gt;CSS Overflow Level 4 now says a hyphenation character is not inserted when content is force-broken to make room for a block ellipsis. This clarifies the visible result of clamped lines.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/csswg-drafts/commit/d5f3affeb2c1120ab1e7711ebb3c82de2ece8577&quot;&gt;csswg-drafts d5f3affeb2&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>CSS</category>
-      <category>Draft Specification</category>
-      <pubDate>Thu, 17 Dec 2026 10:00:40 GMT</pubDate>
-      <guid isPermaLink="false">github.com/w3c/csswg-drafts/commit/d5f3affeb2c1120ab1e7711ebb3c82de2ece8577</guid>
-    </item>
-    <item>
-      <title>SHACL UI Draft Defines Renderer Inputs and Nested Components</title>
-      <link>https://github.com/w3c/data-shapes/commits/gh-pages/</link>
-      <description>&lt;p&gt;The SHACL UI draft defines renderer inputs and rules for resolving focus nodes and node shapes, generating node UI components, and nesting them inside property components. It also limits sh:group and sh:order cardinality and identifies ill-formed shape combinations.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/data-shapes/commit/cb1f9f5c766aadeba8b0c5d21e4a3d42c5297f03&quot;&gt;data-shapes cb1f9f5c76&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/data-shapes/commit/649a6cbe7f2f3498fd23d0931fe2f68cfd06b462&quot;&gt;data-shapes 649a6cbe7f&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/data-shapes/commit/696e8d3f5ecbaebb52942f449aa29071a69ea08f&quot;&gt;data-shapes 696e8d3f5e&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/data-shapes/commit/4845ee71debcd4d7adb5dcd5c72f45661ac499b1&quot;&gt;data-shapes 4845ee71de&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/data-shapes/commit/698ee1958d8c2a980b1c9adc4bbd534d2e1a7288&quot;&gt;data-shapes 698ee1958d&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/data-shapes/commit/0bfc2b9a1d1f401c33035ae36e83456ce3054728&quot;&gt;data-shapes 0bfc2b9a1d&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>SHACL</category>
-      <category>Draft Specification</category>
-      <pubDate>Thu, 17 Dec 2026 08:13:31 GMT</pubDate>
-      <guid isPermaLink="false">github.com/w3c/data-shapes/commit/cb1f9f5c766aadeba8b0c5d21e4a3d42c5297f03</guid>
-    </item>
-    <item>
-      <title>MathML Makes Alphanumeric Equivalence a Recommendation</title>
-      <link>https://github.com/w3c/mathml/commits/main/</link>
-      <description>&lt;p&gt;MathML changes mathematical alphanumeric equivalence from a stronger requirement to a should-level recommendation. This adjusts conformance expectations for processors that interpret styled mathematical characters.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/mathml/commit/c3e31b463b3190f4d340dccac64e99607f8dcf2a&quot;&gt;mathml c3e31b463b&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>MathML</category>
-      <category>Specification</category>
-      <pubDate>Thu, 17 Dec 2026 07:53:50 GMT</pubDate>
-      <guid isPermaLink="false">github.com/w3c/mathml/commit/c3e31b463b3190f4d340dccac64e99607f8dcf2a</guid>
-    </item>
-    <item>
-      <title>ARIA Practices Accordion Example Respects Reduced Motion</title>
-      <link>https://github.com/w3c/aria-practices/commits/main/</link>
-      <description>&lt;p&gt;The ARIA Practices accordion example adds expand-and-collapse animation when motion is permitted and leaves it off when the user prefers reduced motion. It demonstrates an accessible motion pattern without changing ARIA itself.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/aria-practices/commit/cd214bd34a458293874367971d546c7c08c0e5d7&quot;&gt;aria-practices cd214bd34a&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>Accessibility</category>
-      <category>Examples</category>
-      <pubDate>Wed, 16 Dec 2026 20:24:42 GMT</pubDate>
-      <guid isPermaLink="false">github.com/w3c/aria-practices/commit/cd214bd34a458293874367971d546c7c08c0e5d7</guid>
-    </item>
-    <item>
-      <title>W3C Threat Modeling Guide Clarifies Trust Boundaries</title>
-      <link>https://github.com/w3c/threat-modeling-guide/commits/main/</link>
-      <description>&lt;p&gt;The Threat Modeling Guide says a trust boundary should show a change in authority, privilege, responsibility, or assumption. It advises splitting diagram elements when a boundary otherwise appears to cut through one, making analyses easier to interpret.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/threat-modeling-guide/commit/d93f0df258c09e0bb4ad5b2f3cea66b80f29d212&quot;&gt;threat-modeling-guide d93f0df258&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>Security</category>
-      <category>Guidance</category>
-      <pubDate>Wed, 16 Dec 2026 17:27:00 GMT</pubDate>
-      <guid isPermaLink="false">github.com/w3c/threat-modeling-guide/commit/d93f0df258c09e0bb4ad5b2f3cea66b80f29d212</guid>
-    </item>
-    <item>
-      <title>DID Core Refines Relative URLs and Identifier Reuse</title>
-      <link>https://github.com/w3c/did/commits/main/</link>
-      <description>&lt;p&gt;The DID draft adds method requirements for equivalentId and canonicalId, defines relative DID URL resolution and service identifiers, and expands guidance on fragment reuse and verification-method selection. It also notes that service types can define dereferencing behavior. These are draft interoperability and security clarifications.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/did/commit/6ce0c4c0a814e7dc7e02d9563924c006f0f324a5&quot;&gt;did 6ce0c4c0a8&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/did/commit/937892715ae08e2054a7a1bb33dc8ceb2efff443&quot;&gt;did 937892715a&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/did/commit/d7996e90aa8e3ba37e0d26eeb863501c002cd520&quot;&gt;did d7996e90aa&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/did/commit/ee093cbe1fc7707118b85cbab66c3fbf2cb4945c&quot;&gt;did ee093cbe1f&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/did/commit/69d39ca310b7da274237dc06a143037e17f6a443&quot;&gt;did 69d39ca310&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/did/commit/77a00fd014582cc24342378770e647eccf3f7bad&quot;&gt;did 77a00fd014&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/did/commit/eaeeb1c6b56fd8243990a69f9cc1f4cdefefeb1a&quot;&gt;did eaeeb1c6b5&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>Decentralized Identifiers</category>
-      <category>Draft Specification</category>
-      <pubDate>Wed, 16 Dec 2026 17:23:20 GMT</pubDate>
-      <guid isPermaLink="false">github.com/w3c/did/commit/6ce0c4c0a814e7dc7e02d9563924c006f0f324a5</guid>
-    </item>
-    <item>
-      <title>VC Data Integrity Defines proofEncoding Values</title>
-      <link>https://github.com/w3c/vc-data-integrity/commits/main/</link>
-      <description>&lt;p&gt;Data Integrity now defines allowed proofEncoding values explicitly and renames base64 to base64url to match the actual encoding. The change makes cryptosuite proof serialization less ambiguous.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/vc-data-integrity/commit/5151aecd148ecdcc4667603198c1cf89844bbe2e&quot;&gt;vc-data-integrity 5151aecd14&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>Verifiable Credentials</category>
-      <category>Cryptography</category>
-      <pubDate>Wed, 16 Dec 2026 17:08:32 GMT</pubDate>
-      <guid isPermaLink="false">github.com/w3c/vc-data-integrity/commit/5151aecd148ecdcc4667603198c1cf89844bbe2e</guid>
-    </item>
-    <item>
-      <title>View Transition Types and Completion Results Gain Clearer Rules</title>
-      <link>https://github.com/w3c/csswg-drafts/commits/main/</link>
-      <description>&lt;p&gt;CSS View Transitions Level 2 refines :active-view-transition-type() parsing, reserves none and -ua- names, and clarifies computed style for nonexistent pseudos. ViewTransition.finished now resolves with a ViewTransitionResult, with its completion scheduled in its own task after animations finish.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/csswg-drafts/commit/1c047e3532e52351f6badc1ca828b42f97846122&quot;&gt;csswg-drafts 1c047e3532&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/csswg-drafts/commit/ffb0df697d1db572e7627a9a5d73e9729715429f&quot;&gt;csswg-drafts ffb0df697d&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/csswg-drafts/commit/11f4e10fa4ef5de6b627a24d29a1571425b64f7e&quot;&gt;csswg-drafts 11f4e10fa4&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/csswg-drafts/commit/5c4c7d3f93966a4ffd64313e73c85042d3d7021e&quot;&gt;csswg-drafts 5c4c7d3f93&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/csswg-drafts/commit/6bbb0e1a29b89e1a876f80e67df832c44256dbb7&quot;&gt;csswg-drafts 6bbb0e1a29&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>CSS</category>
-      <category>View Transitions</category>
-      <pubDate>Wed, 16 Dec 2026 16:30:30 GMT</pubDate>
-      <guid isPermaLink="false">github.com/w3c/csswg-drafts/commit/1c047e3532e52351f6badc1ca828b42f97846122</guid>
-    </item>
-    <item>
-      <title>BBS Verifiable Credential Draft Repairs Derived-Proof Algorithms</title>
-      <link>https://github.com/w3c/vc-di-bbs/commits/main/</link>
-      <description>&lt;p&gt;The BBS cryptosuite draft wires declared inputs into derived-proof verification, corrects label-map calls, and aligns holder-binding pseudonym terminology. These changes address algorithm completeness in draft selective-disclosure proofs.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/vc-di-bbs/commit/9cfa2e26d12be9967342a65957e52edefc05f1d2&quot;&gt;vc-di-bbs 9cfa2e26d1&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/vc-di-bbs/commit/fec2e18f6e2d340eb1b17e25518db7ea5d66e8bc&quot;&gt;vc-di-bbs fec2e18f6e&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/vc-di-bbs/commit/c62a53cd635e8ab72546f2dd28fb50c07ba00e98&quot;&gt;vc-di-bbs c62a53cd63&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>Verifiable Credentials</category>
-      <category>Cryptography</category>
-      <pubDate>Wed, 16 Dec 2026 15:49:07 GMT</pubDate>
-      <guid isPermaLink="false">github.com/w3c/vc-di-bbs/commit/9cfa2e26d12be9967342a65957e52edefc05f1d2</guid>
-    </item>
-    <item>
-      <title>ARIA Mapping Drafts Clarify display and role none</title>
-      <link>https://github.com/w3c/aria/commits/main/</link>
-      <description>&lt;p&gt;CSS-AAM adds mappings for the CSS display property, while ARIA clarifies constraints around role none and global ARIA attributes. Together these draft changes sharpen how visual display and semantic suppression affect accessibility exposure.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/aria/commit/a35174b61cd244086aaec4df72e1129ec523045c&quot;&gt;aria a35174b61c&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/aria/commit/a4cafc305fd2c31b855bc762f78a586feb7a7001&quot;&gt;aria a4cafc305f&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>Accessibility</category>
-      <category>ARIA</category>
-      <pubDate>Wed, 16 Dec 2026 08:12:38 GMT</pubDate>
-      <guid isPermaLink="false">github.com/w3c/aria/commit/a35174b61cd244086aaec4df72e1129ec523045c</guid>
-    </item>
-    <item>
-      <title>Chinese Layout Requirements Clarifies Fullwidth Period Use</title>
-      <link>https://github.com/w3c/clreq/commits/gh-pages/</link>
-      <description>&lt;p&gt;Chinese Layout Requirements updates its discussion of U+FF0E FULLWIDTH FULL STOP versus U+3002 IDEOGRAPHIC FULL STOP. The clarification helps distinguish punctuation forms in Chinese text layout.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/clreq/commit/1b2ea2ca0bf7e75c51577bc05a9e86059cb00ee1&quot;&gt;clreq 1b2ea2ca0b&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>Internationalization</category>
-      <category>Chinese</category>
-      <pubDate>Wed, 16 Dec 2026 02:23:52 GMT</pubDate>
-      <guid isPermaLink="false">github.com/w3c/clreq/commit/1b2ea2ca0bf7e75c51577bc05a9e86059cb00ee1</guid>
-    </item>
-    <item>
-      <title>WebDriver BiDi Adds File Dialog Behavior Command</title>
-      <link>https://github.com/w3c/webdriver-bidi/commits/main/</link>
-      <description>&lt;p&gt;WebDriver BiDi introduces browser.setFileDialogBehavior so automation clients can configure how file dialogs are handled. The command defines global configuration updates and reset behavior.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/webdriver-bidi/commit/657d00d559fbf6d307632b50c4fe8a0879a1c3f8&quot;&gt;webdriver-bidi 657d00d559&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>WebDriver</category>
-      <category>Specification</category>
-      <pubDate>Tue, 15 Dec 2026 15:32:52 GMT</pubDate>
-      <guid isPermaLink="false">github.com/w3c/webdriver-bidi/commit/657d00d559fbf6d307632b50c4fe8a0879a1c3f8</guid>
-    </item>
-    <item>
-      <title>Linked Web Storage Refines Its ODRL and OAuth Profiles</title>
-      <link>https://github.com/w3c/lws-protocol/commits/main/</link>
-      <description>&lt;p&gt;Linked Web Storage adjusts its access profile to be a valid ODRL profile and removes an OAuth-profile dependency from Core, leaving authorization requirements in the dedicated OAuth document. The draft split clarifies which layer owns access rules.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/lws-protocol/commit/c7e94f055ce0161971047e58751f711c9e3a2862&quot;&gt;lws-protocol c7e94f055c&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/lws-protocol/commit/44b065799c62401f29d87bd8af84f659760d2cc1&quot;&gt;lws-protocol 44b065799c&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>Linked Web Storage</category>
-      <category>Draft Specification</category>
-      <pubDate>Tue, 15 Dec 2026 15:18:33 GMT</pubDate>
-      <guid isPermaLink="false">github.com/w3c/lws-protocol/commit/c7e94f055ce0161971047e58751f711c9e3a2862</guid>
-    </item>
-    <item>
-      <title>Native App Payment Handler Drafts Move Under W3C</title>
-      <link>https://github.com/w3c/native-app-payment-handler/commits/main/</link>
-      <description>&lt;p&gt;The native-app-payment-handler repository imports initial specification drafts into W3C hosting and sets up publication configuration. This is an early draft and repository transition, not a finalized payment API.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/native-app-payment-handler/commit/a869f9e951c91d9510945c9aca5fe0d45e57b4d3&quot;&gt;native-app-payment-handler a869f9e951&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>Payments</category>
-      <category>Draft Specification</category>
-      <pubDate>Tue, 15 Dec 2026 14:50:11 GMT</pubDate>
-      <guid isPermaLink="false">github.com/w3c/native-app-payment-handler/commit/a869f9e951c91d9510945c9aca5fe0d45e57b4d3</guid>
-    </item>
-    <item>
-      <title>WebRTC RTP Transport Draft Adds Packet Send Status</title>
-      <link>https://github.com/w3c/webrtc-rtptransport/commits/main/</link>
-      <description>&lt;p&gt;The RTP Transport draft adds RtcPacketSendStatus to distinguish a packet locally sent from one rejected or otherwise not sent. The status describes local transport outcome, not remote receipt or acknowledgment.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/webrtc-rtptransport/commit/7ebd5197caa62efb8ee3555b44f41b572b569eff&quot;&gt;webrtc-rtptransport 7ebd5197ca&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>WebRTC</category>
-      <category>Draft Specification</category>
-      <pubDate>Tue, 15 Dec 2026 14:11:55 GMT</pubDate>
-      <guid isPermaLink="false">github.com/w3c/webrtc-rtptransport/commit/7ebd5197caa62efb8ee3555b44f41b572b569eff</guid>
-    </item>
-    <item>
-      <title>DID Resolution Tests Expand to 21 Methods</title>
-      <link>https://github.com/w3c/did-resolution-test-suite/commits/main/</link>
-      <description>&lt;p&gt;The DID Resolution test suite adds ThisDID and example identifiers for 21 DID methods, with a longer test timeout. The broader inputs help detect method-specific resolution behavior and not-found responses.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/did-resolution-test-suite/commit/6b41d984706a5070d4d818ae7515957567ba5e21&quot;&gt;did-resolution-test-suite 6b41d98470&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>Decentralized Identifiers</category>
-      <category>Conformance Tests</category>
-      <pubDate>Tue, 15 Dec 2026 11:18:08 GMT</pubDate>
-      <guid isPermaLink="false">github.com/w3c/did-resolution-test-suite/commit/6b41d984706a5070d4d818ae7515957567ba5e21</guid>
-    </item>
-    <item>
-      <title>SVG Path Segments Gain an Index</title>
-      <link>https://github.com/w3c/svgwg/commits/main/</link>
-      <description>&lt;p&gt;The SVG Paths draft adds a zero-based index attribute to SVGPathSegment, identifying the segment&amp;apos;s position in a path. The addition helps callers relate returned segment objects to original path data.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/svgwg/commit/d34127e2c13bd29b46735ec152617db995210cd6&quot;&gt;svgwg d34127e2c1&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>SVG</category>
-      <category>Draft Specification</category>
-      <pubDate>Tue, 15 Dec 2026 00:41:10 GMT</pubDate>
-      <guid isPermaLink="false">github.com/w3c/svgwg/commit/d34127e2c13bd29b46735ec152617db995210cd6</guid>
-    </item>
-    <item>
-      <title>EdDSA Verifiable Credential Draft Adds Ed448 Cryptosuites</title>
-      <link>https://github.com/w3c/vc-di-eddsa/commits/main/</link>
-      <description>&lt;p&gt;The EdDSA Data Integrity draft adds eddsa-rdfc-2026 and eddsa-jcs-2026 cryptosuites using Ed448, with examples and test material. These are draft cryptosuite additions rather than a completed Recommendation.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/vc-di-eddsa/commit/07cb4c563ede1ab4bbffeaeb3d233f9845beae11&quot;&gt;vc-di-eddsa 07cb4c563e&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>Verifiable Credentials</category>
-      <category>Cryptography</category>
-      <pubDate>Tue, 15 Dec 2026 00:07:36 GMT</pubDate>
-      <guid isPermaLink="false">github.com/w3c/vc-di-eddsa/commit/07cb4c563ede1ab4bbffeaeb3d233f9845beae11</guid>
-    </item>
-    <item>
-      <title>Device-Bound Session Credentials Tighten Scope and Expiration</title>
-      <link>https://github.com/w3c/webappsec-dbsc/commits/main/</link>
-      <description>&lt;p&gt;The DBSC draft compares scope rules with serialized URL paths, rejects expired sessions when looking them up, and adds ES384 as a supported signing algorithm. These changes make session matching and cryptographic options more precise.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/webappsec-dbsc/commit/ba7f54c8ae573a1bc4426292c096a52e24adb895&quot;&gt;webappsec-dbsc ba7f54c8ae&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/webappsec-dbsc/commit/3df818963b57a73e7c4a2aeb151a59ef1930330d&quot;&gt;webappsec-dbsc 3df818963b&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/webappsec-dbsc/commit/5ff1b58749fde73734f72b5fc7230834dcd60f8e&quot;&gt;webappsec-dbsc 5ff1b58749&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/webappsec-dbsc/commit/9731a0c9d31cfcb9c22c76a57ba10472fdf10303&quot;&gt;webappsec-dbsc 9731a0c9d3&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>Web Security</category>
-      <category>Draft Specification</category>
-      <pubDate>Mon, 14 Dec 2026 22:28:23 GMT</pubDate>
-      <guid isPermaLink="false">github.com/w3c/webappsec-dbsc/commit/ba7f54c8ae573a1bc4426292c096a52e24adb895</guid>
-    </item>
-    <item>
-      <title>Filter Effects Draft Narrows filter() Argument Grammar</title>
-      <link>https://github.com/w3c/csswg-drafts/commits/main/</link>
-      <description>&lt;p&gt;Filter Effects removes the string argument form from filter(), leaving an image plus a filter-value list. The draft grammar now excludes a form no longer intended for the function.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/csswg-drafts/commit/f23f03e358f0b742c604cf89cfc17a31af800cb0&quot;&gt;csswg-drafts f23f03e358&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>CSS</category>
-      <category>Filter Effects</category>
-      <pubDate>Mon, 14 Dec 2026 19:43:25 GMT</pubDate>
-      <guid isPermaLink="false">github.com/w3c/csswg-drafts/commit/f23f03e358f0b742c604cf89cfc17a31af800cb0</guid>
-    </item>
-    <item>
-      <title>VC ECDSA Draft Adds 2026 Cryptosuites</title>
-      <link>https://github.com/w3c/vc-di-ecdsa/commits/main/</link>
-      <description>&lt;p&gt;The ECDSA Data Integrity draft adds ecdsa-2026, ecdsa-jcs-2026, and selective-disclosure ecdsa-sd-2026 suites with accompanying test vectors. These are draft cryptographic profiles for implementers to evaluate.&lt;/p&gt;&lt;p&gt;Changes: &lt;a href=&quot;https://github.com/w3c/vc-di-ecdsa/commit/ffa5f74f88f3ba50fcbd11f7bbd358ba5c804ae6&quot;&gt;vc-di-ecdsa ffa5f74f88&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/vc-di-ecdsa/commit/d81449cdbb0f271b4ee1f31b92cb23ea41ae0790&quot;&gt;vc-di-ecdsa d81449cdbb&lt;/a&gt;; &lt;a href=&quot;https://github.com/w3c/vc-di-ecdsa/commit/1f4a7e558daef541d8e69acb23828bac22dd4d09&quot;&gt;vc-di-ecdsa 1f4a7e558d&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>Verifiable Credentials</category>
-      <category>Cryptography</category>
-      <pubDate>Mon, 14 Dec 2026 18:23:02 GMT</pubDate>
-      <guid isPermaLink="false">github.com/w3c/vc-di-ecdsa/commit/ffa5f74f88f3ba50fcbd11f7bbd358ba5c804ae6</guid>
     </item>
   </channel>
 </rss>

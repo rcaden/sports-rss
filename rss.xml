@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>Three noteworthy sports stories.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 13:16:18 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:25:16 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/rss.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Jaguars rally past Cowboys to stay in the AFC’s top-seed race</title>
+      <link>https://www.jaguars.com/news/game-report-2026-week-16-jaguars-30-cowboys-24</link>
+      <description>Trevor Lawrence returned to throw two touchdown passes and Cam Little hit three field goals from beyond 50 yards in Jacksonville’s 30–24 win at Dallas. The AFC South champions improved to 11–4 after falling behind in the second half.</description>
+      <pubDate>Mon, 28 Dec 2026 04:45:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.jaguars.com/news/game-report-2026-week-16-jaguars-30-cowboys-24</guid>
+      <source url="https://www.jaguars.com/">Jacksonville Jaguars</source>
+    </item>
+    <item>
+      <title>Rashford scores as Manchester United climbs out of the relegation zone</title>
+      <link>https://www.reuters.com/sports/soccer/rashford-helps-fire-man-utd-out-drop-zone-joao-pedro-treble-lifts-chelsea-2026-12-27/</link>
+      <description>Bottom at Christmas, United moved above the drop zone with a 2–0 win over Nottingham Forest. Youri Tielemans broke the deadlock and Marcus Rashford added his first goal for the club in more than two years.</description>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.reuters.com/sports/soccer/rashford-helps-fire-man-utd-out-drop-zone-joao-pedro-treble-lifts-chelsea-2026-12-27/</guid>
+      <source url="https://www.reuters.com/">Reuters</source>
+    </item>
+    <item>
+      <title>Women get their own Four Hills ski jumping tournament</title>
+      <link>https://fis100.fis-ski.com/ski-jumping/news/2026-27/historic-debut-awaits-who-will-win-the-first-women-s-four-hills-tournament-</link>
+      <description>The first women’s Four Hills Tournament opens Monday in Oberstdorf, Germany. The series adds stops in Garmisch-Partenkirchen, Innsbruck and Bischofshofen, with the inaugural Golden Eagle going to the jumper with the best total across all four hills.</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://fis100.fis-ski.com/ski-jumping/news/2026-27/historic-debut-awaits-who-will-win-the-first-women-s-four-hills-tournament-</guid>
+      <source url="https://www.fis-ski.com/">International Ski and Snowboard Federation</source>
+    </item>
     <item>
       <title>Manchester City cuts Arsenal’s lead with Boxing Day win at Newcastle</title>
       <link>https://www.reuters.com/sports/soccer/brighton-go-second-with-thrashing-fulham-2026-12-26/</link>
@@ -103,30 +127,6 @@
       <pubDate>Tue, 22 Dec 2026 08:13:00 GMT</pubDate>
       <guid isPermaLink="true">https://www.skysports.com/football/news/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches</guid>
       <source url="https://www.skysports.com/">Sky Sports</source>
-    </item>
-    <item>
-      <title>Sharks win fifth straight as Sherwood scores twice against Kraken</title>
-      <link>https://sports.yahoo.com/nhl/articles/sherwood-scores-two-goals-sharks-054251184.html</link>
-      <description>Kiefer Sherwood scored twice and San Jose beat Seattle 5-2 for its fifth consecutive victory, the Sharks' longest winning streak since 2018. Macklin Celebrini extended his point streak to 13 games, matching the third-longest run in franchise history.</description>
-      <pubDate>Wed, 23 Dec 2026 05:42:00 GMT</pubDate>
-      <guid isPermaLink="true">https://sports.yahoo.com/nhl/articles/sherwood-scores-two-goals-sharks-054251184.html</guid>
-      <source url="https://apnews.com/">Associated Press</source>
-    </item>
-    <item>
-      <title>Durant's attorney challenges Nike over abrupt end to lifetime deal</title>
-      <link>https://apnews.com/article/3a17f6552bf0fc4ad7907167f4539f77</link>
-      <description>Kevin Durant's attorney Alex Spiro said Nike must answer for terminating the Houston star's lifetime contract after Durant invested in the rival Futures Basketball League. The move ended a 19-year relationship that produced 19 signature shoe lines; Nike had no immediate response.</description>
-      <pubDate>Tue, 22 Dec 2026 19:06:24 GMT</pubDate>
-      <guid isPermaLink="true">https://apnews.com/article/3a17f6552bf0fc4ad7907167f4539f77</guid>
-      <source url="https://apnews.com/">Associated Press</source>
-    </item>
-    <item>
-      <title>Mexican and Venezuelan leagues open roster spots to locked-out MLB players</title>
-      <link>https://www.reuters.com/sports/mexican-venezuelan-leagues-allow-mlb-players-2027--flm-2026-12-22/</link>
-      <description>Winter leagues in Mexico and Venezuela will allow active major leaguers to play during the MLB lockout. Mexico's 20 clubs may carry six apiece and Venezuela's eight clubs four, potentially creating 152 jobs while negotiations remain stalled.</description>
-      <pubDate>Tue, 22 Dec 2026 18:28:15 GMT</pubDate>
-      <guid isPermaLink="true">https://www.reuters.com/sports/mexican-venezuelan-leagues-allow-mlb-players-2027--flm-2026-12-22/</guid>
-      <source url="https://www.reuters.com/">Reuters</source>
     </item>
   </channel>
 </rss>

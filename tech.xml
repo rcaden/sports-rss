@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/tech.xml</link>
     <description>Articles about software, publishing and the open web.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 13:17:29 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:26:55 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/tech.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Hot in OP3 finds podcasts that punch above their weight locally</title>
+      <link>https://podnews.net/update/hot-in-op3</link>
+      <description>The new discovery site uses open download data to find shows that are unusually popular in a state or country. Instead of another global listening chart, it gives readers a way to find both locally produced shows and shows that have caught on with listeners in a particular place.</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://podnews.net/update/hot-in-op3</guid>
+      <source url="https://podnews.net/">Podnews</source>
+    </item>
+    <item>
+      <title>A homemade Commodore 64 laptop is getting a real C64 motherboard</title>
+      <link>https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/</link>
+      <description>Kevin Noki’s first Portable 64 imagined an eighties Commodore laptop using a Raspberry Pi. The original now sits in a Cologne computer museum. For his second build, he’s restoring an original Commodore motherboard and keyboard and working out how to run them from a portable power bank.</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/</guid>
+      <source url="https://hackaday.com/">Hackaday</source>
+    </item>
+    <item>
+      <title>Techdirt asks readers to help keep its reporting easy to read</title>
+      <link>https://www.techdirt.com/2026/12/24/support-techdirt-we-dont-make-you-fight-the-site-to-read-it/</link>
+      <description>Mike Masnick makes a case for supporting an independent outlet that does not put a paywall between readers and its reporting or bury stories under mobile ads. The fundraising note is also an argument that how a news site treats its readers is part of what they pay to support.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.techdirt.com/2026/12/24/support-techdirt-we-dont-make-you-fight-the-site-to-read-it/</guid>
+      <source url="https://www.techdirt.com/">Techdirt</source>
+    </item>
     <item>
       <title>An independent blogger builds an RSS feed for his reading list</title>
       <link>https://www.newsonaut.com/articles/my-linked-list-is-ready-for-your-perusal</link>
@@ -103,30 +127,6 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://www.thenationalnews.com/future/technology/2026/12/15/is-kodak-bringing-back-microfilm/</guid>
       <source url="https://www.thenationalnews.com/">The National</source>
-    </item>
-    <item>
-      <title>FCC replaces local radio and TV ownership caps with case-by-case review</title>
-      <link>https://www.reuters.com/business/media-telecom/us-fcc-votes-ease-ownership-limits-local-tv-radio-stations-2026-12-17/</link>
-      <description>The FCC voted to lift fixed limits on how many local radio and television stations one company may own, moving to discretionary reviews. Broadcasters call it overdue modernization; critics warn it could reduce independent local reporting and viewpoint diversity.</description>
-      <pubDate>Thu, 17 Dec 2026 17:06:18 GMT</pubDate>
-      <guid isPermaLink="true">https://www.reuters.com/business/media-telecom/us-fcc-votes-ease-ownership-limits-local-tv-radio-stations-2026-12-17/</guid>
-      <source url="https://www.reuters.com/">Reuters</source>
-    </item>
-    <item>
-      <title>A one-click subscription experiment joins RSS with portable ATProto accounts</title>
-      <link>https://blog.louisgray.com/2026/12/how-to-add-one-click-subscribe-via.html</link>
-      <description>Louis Gray built a drop-in subscription button that lets blogs publish through RSS while readers store follows in portable ATProto accounts. It works with static sites and major publishing systems, requires no Webnerd account and has already been adopted by the Google Open Source blog.</description>
-      <pubDate>Wed, 16 Dec 2026 05:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.louisgray.com/2026/12/how-to-add-one-click-subscribe-via.html</guid>
-      <source url="https://blog.louisgray.com/">louisgray.com</source>
-    </item>
-    <item>
-      <title>Podcasting 2.0 debates whether open RSS is shrinking or returning to its roots</title>
-      <link>https://podcasts.apple.com/gb/podcast/episode-280-cridle-tickle/id1584274529?i=1000807033345</link>
-      <description>Adam Curry and Dave Jones examine claims that large shows are drifting toward closed distribution, arguing that open podcast feeds may instead become scrappier and more independent. The episode also covers feed piracy, namespace proposals, identifiers and app infrastructure.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://podcasts.apple.com/gb/podcast/episode-280-cridle-tickle/id1584274529?i=1000807033345</guid>
-      <source url="https://podcasting2.org/">Podcasting 2.0</source>
     </item>
   </channel>
 </rss>

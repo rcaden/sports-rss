@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/personal.xml</link>
     <description>Noteworthy articles from across the web.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 13:17:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:26:14 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/personal.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>The St. Augustine waterfront site where diners used to feed fish</title>
+      <link>https://www.jaxdailyrecord.com/news/2026/oct/06/the-wharf-to-feature-seafood-focused-menu-oyster-bar/</link>
+      <description>Sheldon Gardner traces what is replacing the Santa Maria, the long-running bayfront restaurant that let diners drop food to fish beneath their tables. The original building was demolished after the restaurant closed in 2015. Its successor, The Wharf, is built on pilings on the same site just south of the Bridge of Lions.</description>
+      <pubDate>Tue, 06 Oct 2026 09:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.jaxdailyrecord.com/news/2026/oct/06/the-wharf-to-feature-seafood-focused-menu-oyster-bar/</guid>
+      <source url="https://www.jaxdailyrecord.com/">Jacksonville Daily Record</source>
+    </item>
+    <item>
+      <title>How to document the edition of an old book you want to reprint</title>
+      <link>https://blog.triumphuspress.com/public-domain-2027/</link>
+      <description>Triumphus Press compares actual publication dates with the years printed on title pages, using old Copyright Office catalogs to resolve mismatches. Its checklist is useful beyond any one year: save the catalog record and check whether the illustrations, translation or introduction came from a later edition.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.triumphuspress.com/public-domain-2027/</guid>
+      <source url="https://blog.triumphuspress.com/">Triumphus Press Blog</source>
+    </item>
+    <item>
+      <title>WordPress 7.2 gives old posts another way to find readers</title>
+      <link>https://wordpress.org/news/2026/12/vince/</link>
+      <description>Adding /?random to a WordPress 7.2 site opens a randomly selected published post. Site owners can narrow the selection to a category, tag or author. The same release adds consistent form styling and support for PHP 8.6.</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wordpress.org/news/2026/12/vince/</guid>
+      <source url="https://wordpress.org/news/">WordPress News</source>
+    </item>
     <item>
       <title>Before podcast apps, an MP3 player carried its own downloader</title>
       <link>https://www.wired.com/2006/05/exclusive-info-</link>
@@ -103,30 +127,6 @@
       <pubDate>Thu, 12 Mar 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://www.servicenow.com/docs/r/application-development/t_PublishAppsToTheServiceNowStore.html</guid>
       <source url="https://www.servicenow.com/docs/">ServiceNow Documentation</source>
-    </item>
-    <item>
-      <title>How to read graded-comic prices without being fooled by one sale</title>
-      <link>https://club.zapkapowcomics.com/blog/graded-comic-prices-how-to-read-the-market-correctly</link>
-      <description>This practical guide treats graded-comic values as ranges built from completed sales at the same grade, not fixed prices. It explains outliers, fees, page quality, newsstand premiums and grade cliffs—useful context when deciding whether a modern book is worth submitting or selling raw.</description>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://club.zapkapowcomics.com/blog/graded-comic-prices-how-to-read-the-market-correctly</guid>
-      <source url="https://club.zapkapowcomics.com/">Zap-Kapow Comics</source>
-    </item>
-    <item>
-      <title>The 1931 Dracula and Frankenstein films are about to enter the public domain</title>
-      <link>https://apnews.com/article/878e8b7627450a545c1626f94b900dc5</link>
-      <description>On Jan. 1, the Bela Lugosi Dracula and Boris Karloff Frankenstein films become public property in the United States after 95 years. The report carefully separates the newly free film elements from older novels, stage adaptations and surviving trademarks—a rich piece of copyright archaeology.</description>
-      <pubDate>Thu, 10 Dec 2026 19:52:22 GMT</pubDate>
-      <guid isPermaLink="true">https://apnews.com/article/878e8b7627450a545c1626f94b900dc5</guid>
-      <source url="https://apnews.com/">Associated Press</source>
-    </item>
-    <item>
-      <title>Cynthia Garris becomes St. Augustine's first Black mayor</title>
-      <link>https://jaxtoday.org/2026/12/08/cynthia-garris-st-augustine/</link>
-      <description>Cynthia Garris was sworn in as the first Black mayor in St. Augustine's 461-year history. The local account places the milestone in the city’s longer civil-rights story and records the Dec. 7 ceremony, the new commission and the community figures who witnessed it.</description>
-      <pubDate>Tue, 08 Dec 2026 15:40:00 GMT</pubDate>
-      <guid isPermaLink="true">https://jaxtoday.org/2026/12/08/cynthia-garris-st-augustine/</guid>
-      <source url="https://jaxtoday.org/">Jacksonville Today</source>
     </item>
   </channel>
 </rss>

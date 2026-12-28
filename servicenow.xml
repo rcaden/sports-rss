@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>News about startups and companies building applications for the ServiceNow platform.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 13:18:39 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:28:19 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/servicenow.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Getint adds status hooks to its ServiceNow connector</title>
+      <link>https://gist.github.com/getintio/4c34c3a23975a41fcd414e93b541be00</link>
+      <description>Getint’s December 10 release adds status hooks for custom scripts, giving teams more control over how state transitions are handled when records sync between ServiceNow and tools such as Jira. Version 1.118 also fixes synchronization of merged fields when an existing record changes.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://gist.github.com/getintio/4c34c3a23975a41fcd414e93b541be00</guid>
+      <source url="https://www.getint.io/">Getint</source>
+    </item>
+    <item>
+      <title>ServiceNow SDK 4.15 improves conversion of existing applications</title>
+      <link>https://github.com/ServiceNow/sdk/releases/tag/v4.15.0</link>
+      <description>The latest SDK release improves how existing application records survive a round trip through Fluent source and back into a build. It adds a command for assigning existing instance records to a global app and makes searches in the command-line documentation more forgiving.</description>
+      <pubDate>Thu, 10 Dec 2026 07:36:00 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/ServiceNow/sdk/releases/tag/v4.15.0</guid>
+      <source url="https://github.com/ServiceNow/sdk">ServiceNow</source>
+    </item>
+    <item>
+      <title>Sectigo updates certificate synchronization and renewals in ServiceNow</title>
+      <link>https://docs.sectigo.com/scm/scm-enterprise-release-notes/snow-connector-release-notes</link>
+      <description>Sectigo connector 2.2.1 brings comments from Certificate Manager into the corresponding ServiceNow records, fixes a renewal regression, and keeps fields such as department and external requestor synchronized when certificate details change.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://docs.sectigo.com/scm/scm-enterprise-release-notes/snow-connector-release-notes</guid>
+      <source url="https://docs.sectigo.com/">Sectigo Certificate Manager Documentation</source>
+    </item>
     <item>
       <title>EmployeeWorks changes its Store plugins and adds reusable topic microsites</title>
       <link>https://www.servicenow.com/community/sn-employeeworks-blog/what-s-new-in-servicenow-employeeworks-web-app-december-2026/ba-p/3630823</link>

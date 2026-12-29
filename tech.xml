@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/tech.xml</link>
     <description>Articles about software, publishing and the open web.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 13:26:55 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:21:05 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/tech.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Alex Chan moves public Git repositories onto a static website</title>
+      <link>https://alexwlchan.net/2026/static-git/</link>
+      <description>Chan built a site where readers can browse source files and commit history, download snapshots or clone a repository over ordinary HTTP. It trades GitHub’s collaboration tools for plain files on a server the author controls, a useful model for small projects meant to be read and reused.</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://alexwlchan.net/2026/static-git/</guid>
+      <source url="https://alexwlchan.net/">Alex Chan</source>
+    </item>
+    <item>
+      <title>Health portal tracking faces scrutiny in four federal lawsuits</title>
+      <link>https://kffhealthnews.org/health-industry/insurers-privacy-personal-sensitive-data-sharing-lawsuits-member-portals/</link>
+      <description>Michael Scaturro reports on lawsuits alleging that tracking tools on four insurers’ member portals captured sensitive activity and potentially shared it with advertisers. The insurers dispute the allegations and have asked the courts to dismiss the cases.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://kffhealthnews.org/health-industry/insurers-privacy-personal-sensitive-data-sharing-lawsuits-member-portals/</guid>
+      <source url="https://kffhealthnews.org/">KFF Health News</source>
+    </item>
+    <item>
+      <title>Celebrini takes sole possession of a Sharks record in Winnipeg</title>
+      <link>https://www.cbssports.com/nhl/news/macklin-celebrini-breaks-franchise-record-as-sharks-blank-jets-5-0/</link>
+      <description>Two days after tying Erik Karlsson’s mark, Macklin Celebrini broke it with a first-period assist that extended his point streak to 15 games. He also scored as San Jose beat Winnipeg 5–0, the Sharks’ seventh consecutive win.</description>
+      <pubDate>Tue, 29 Dec 2026 03:31:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.cbssports.com/nhl/news/macklin-celebrini-breaks-franchise-record-as-sharks-blank-jets-5-0/</guid>
+      <source url="https://www.cbssports.com/">Associated Press via CBS Sports</source>
+    </item>
     <item>
       <title>Hot in OP3 finds podcasts that punch above their weight locally</title>
       <link>https://podnews.net/update/hot-in-op3</link>
@@ -103,30 +127,6 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://www.niemanlab.org/2026/12/the-year-journalism-builds-its-own-tech-stack/</guid>
       <source url="https://www.niemanlab.org/">Nieman Journalism Lab</source>
-    </item>
-    <item>
-      <title>NetNewsWire tries a custom Mac toolbar after 24 years</title>
-      <link>https://inessential.com/2026/12/22/netnewswire-7-5-beta-and-custom.html</link>
-      <description>Brent Simmons explains why the NetNewsWire 7.5 beta replaces the standard Mac toolbar: the feed reader’s developer wanted fewer translucent effects and more control over how the interface looks. The beta also refreshes the default article theme and keeps the old one as an option.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://inessential.com/2026/12/22/netnewswire-7-5-beta-and-custom.html</guid>
-      <source url="https://inessential.com/">inessential</source>
-    </item>
-    <item>
-      <title>Ben Werdmuller makes the case for letting newsrooms experiment</title>
-      <link>https://werd.io/predictions-for-journalism/</link>
-      <description>Writing about Nieman Lab’s annual predictions, Ben Werdmuller argues that newsrooms cannot rebuild trust by guessing what communities want. He calls for trying new services and business models, and highlights colleagues who argue for funding experiments even when many are likely to fail.</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://werd.io/predictions-for-journalism/</guid>
-      <source url="https://werd.io/">Ben Werdmuller</source>
-    </item>
-    <item>
-      <title>Why Kodak is bringing back microfilm</title>
-      <link>https://www.thenationalnews.com/future/technology/2026/12/15/is-kodak-bringing-back-microfilm/</link>
-      <description>Kodak is returning to microfilm manufacturing, with a new range due in 2027. The National explains why archivists still want a copy that can be read with light and magnification: digital copies are convenient to search and share, but film can stay readable without the hardware or software used to make it.</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.thenationalnews.com/future/technology/2026/12/15/is-kodak-bringing-back-microfilm/</guid>
-      <source url="https://www.thenationalnews.com/">The National</source>
     </item>
   </channel>
 </rss>

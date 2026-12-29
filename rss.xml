@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>Three noteworthy sports stories.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 13:25:16 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:20:00 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/rss.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Lions beat Giants to set up a division-title game against Chicago</title>
+      <link>https://amp.nfl.com/news/giants-lions-on-monday-night-football-what-we-learned-from-detroit-s-17-10-win</link>
+      <description>Jahmyr Gibbs scored twice as Detroit beat the Giants 17–10 on Monday night. The win sets up a Week 17 meeting with Chicago for the NFC North title. New York heads into the final two weeks with a one-game lead in the NFC East.</description>
+      <pubDate>Tue, 29 Dec 2026 04:23:00 GMT</pubDate>
+      <guid isPermaLink="true">https://amp.nfl.com/news/giants-lions-on-monday-night-football-what-we-learned-from-detroit-s-17-10-win</guid>
+      <source url="https://www.nfl.com/">NFL.com</source>
+    </item>
+    <item>
+      <title>Pritchard hits seven threes as Boston wins its 12th straight</title>
+      <link>https://www.nba.com/game/0022600459-cavaliers-vs-celtics-boston-ma-12-28-2026?watch=</link>
+      <description>Payton Pritchard scored 28 points and Boston pulled away in the fourth quarter to beat Cleveland 134–120. The Celtics have the NBA’s longest active winning streak and their own longest run since winning 16 straight in 2017–18.</description>
+      <pubDate>Tue, 29 Dec 2026 04:18:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.nba.com/game/0022600459-cavaliers-vs-celtics-boston-ma-12-28-2026?watch=</guid>
+      <source url="https://www.nba.com/">Associated Press via NBA.com</source>
+    </item>
+    <item>
+      <title>Wyatt Cullen’s late goal keeps the U.S. unbeaten at the World Juniors</title>
+      <link>https://teamusa.usahockey.com/news_article/show/1372710</link>
+      <description>Cullen broke a third-period tie with 1:20 left on the power play, giving the United States a 4–3 win over Slovakia in Red Deer, Alberta. The Americans improved to 2–0 and face unbeaten Finland next in group play.</description>
+      <pubDate>Tue, 29 Dec 2026 00:15:00 GMT</pubDate>
+      <guid isPermaLink="true">https://teamusa.usahockey.com/news_article/show/1372710</guid>
+      <source url="https://teamusa.usahockey.com/">USA Hockey</source>
+    </item>
     <item>
       <title>Jaguars rally past Cowboys to stay in the AFC’s top-seed race</title>
       <link>https://www.jaguars.com/news/game-report-2026-week-16-jaguars-30-cowboys-24</link>
@@ -103,30 +127,6 @@
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://ijf.org/news/the-judo-family-mourns-anis-lounifi-africa-s-first-world-champion</guid>
       <source url="https://ijf.org/">International Judo Federation</source>
-    </item>
-    <item>
-      <title>MLB tells Congress it has lost money for seven straight seasons</title>
-      <link>https://apnews.com/article/mlb-lockout-8be4ccb9c1f3d5640628f6dce1890853</link>
-      <description>In a new letter to Congress, Rob Manfred defended MLB’s push for a salary cap and said the league has posted seven straight years of operating losses. MLB did not supply figures to back up that claim, and the players’ union disputes the league’s accounting of players’ revenue share.</description>
-      <pubDate>Wed, 23 Dec 2026 17:13:23 GMT</pubDate>
-      <guid isPermaLink="true">https://apnews.com/article/mlb-lockout-8be4ccb9c1f3d5640628f6dce1890853</guid>
-      <source url="https://apnews.com/">Associated Press</source>
-    </item>
-    <item>
-      <title>NBA awards Las Vegas its 31st franchise</title>
-      <link>https://www.nba.com/news/nba-board-of-governors-awards-las-vegas-expansion-team-to-nancy-and-bill-laurie</link>
-      <description>NBA owners unanimously approved an expansion team led by Nancy and Bill Laurie. Las Vegas will begin play in 2029–30, and the ownership group will build a new arena. It is the league’s first expansion award since Charlotte in 2002.</description>
-      <pubDate>Tue, 22 Dec 2026 22:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.nba.com/news/nba-board-of-governors-awards-las-vegas-expansion-team-to-nancy-and-bill-laurie</guid>
-      <source url="https://www.nba.com/">NBA</source>
-    </item>
-    <item>
-      <title>Manchester City’s appeal hearing ends in Premier League financial case</title>
-      <link>https://www.skysports.com/football/news/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches</link>
-      <description>Sky Sports’ Kaveh Solhekol reports that Manchester City’s appeal hearing has concluded. The club denies wrongdoing and is seeking to overturn a commission’s finding that it broke 114 Premier League financial rules. The appeal panel is expected to deliver its decision in January.</description>
-      <pubDate>Tue, 22 Dec 2026 08:13:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.skysports.com/football/news/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches</guid>
-      <source url="https://www.skysports.com/">Sky Sports</source>
     </item>
   </channel>
 </rss>

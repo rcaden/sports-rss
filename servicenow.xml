@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>News about startups and companies building applications for the ServiceNow platform.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 13:28:19 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:23:25 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/servicenow.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>MuleSoft updates its ServiceNow connector to 7.0.1</title>
+      <link>https://docs.mulesoft.com/release-notes/connector/servicenow-connector-release-notes-mule-4</link>
+      <description>MuleSoft’s December 17 release updates the connector’s bundled Apache CXF and JAXB libraries to address reported security issues and includes internal performance improvements. The connector links Mule applications to ServiceNow records and custom tables. Version 7.0.1 requires Mule 4.9.0 or later and OpenJDK 17.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://docs.mulesoft.com/release-notes/connector/servicenow-connector-release-notes-mule-4</guid>
+      <source url="https://docs.mulesoft.com/">MuleSoft Documentation</source>
+    </item>
+    <item>
+      <title>Infoblox brings its asset inventory into the ServiceNow Store</title>
+      <link>https://www.infoblox.com/blog/company/2026/12/service-graph-connector-for-infoblox-universal-asset-insights</link>
+      <description>Infoblox’s Service Graph Connector for Universal Asset Insights is generally available in the ServiceNow Store. It compares discovered devices and cloud resources with ServiceNow’s configuration database, fills gaps and updates existing records through ServiceNow’s reconciliation engine. Teams can schedule full or incremental imports and choose which classes of assets to include.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoblox.com/blog/company/2026/12/service-graph-connector-for-infoblox-universal-asset-insights</guid>
+      <source url="https://www.infoblox.com/">Infoblox</source>
+    </item>
+    <item>
+      <title>Kyndryl adds its Bridge incident analysis to the ServiceNow Store</title>
+      <link>https://www.kyndryl.com/us/en/about-us/news/2026/11/servicenow-partnership-autonomous-operations</link>
+      <description>Kyndryl and ServiceNow co-developed a Store app that brings Kyndryl Bridge data on assets, dependencies and past fixes into ServiceNow incident handling. The app uses that context to spot recurring failure patterns, suggest likely causes and recommend steps operators can take to resolve incidents.</description>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.kyndryl.com/us/en/about-us/news/2026/11/servicenow-partnership-autonomous-operations</guid>
+      <source url="https://www.kyndryl.com/us/en/about-us/news">Kyndryl Newsroom</source>
+    </item>
     <item>
       <title>Getint adds status hooks to its ServiceNow connector</title>
       <link>https://gist.github.com/getintio/4c34c3a23975a41fcd414e93b541be00</link>
@@ -103,30 +127,6 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://www.iru.com/updates/servicenow-connector-version-1.3.4-now-available</guid>
       <source url="https://www.iru.com/">Iru</source>
-    </item>
-    <item>
-      <title>Onyx Security joins the ServiceNow Build Partner Program</title>
-      <link>https://www.onyx.security/blog/onyx-partners-with-servicenow-to-map-trace-and-flag-agent-risk</link>
-      <description>Onyx Security announced integrations that let security teams examine ServiceNow agents’ permissions, conversations and tool usage, detect policy violations and create ServiceNow incidents from findings. The company’s new Build Partner status connects its security product to the ServiceNow ecosystem.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.onyx.security/blog/onyx-partners-with-servicenow-to-map-trace-and-flag-agent-risk</guid>
-      <source url="https://www.onyx.security/">Onyx Security</source>
-    </item>
-    <item>
-      <title>Sweep acquisition helps ServiceNow accelerate CRM migrations</title>
-      <link>https://www.calcalistech.com/ctechnews/article/izijwug09</link>
-      <description>CTech reports that ServiceNow is using technology from acquired Israeli startup Sweep to map incumbent CRM systems and plan migrations. CFO Gina Mastantuono said the technology helped land a seven-figure customer deal in eight weeks; the projected deployment would take three to four months.</description>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.calcalistech.com/ctechnews/article/izijwug09</guid>
-      <source url="https://www.calcalistech.com/">CTech</source>
-    </item>
-    <item>
-      <title>Syndio launches pay transparency compliance app for ServiceNow</title>
-      <link>https://synd.io/press-release/syndio-partners-with-servicenow-to-turn-pay-transparency-requests-into-a-routine-hr-ticket/</link>
-      <description>Syndio’s Right to Information app is now available in the ServiceNow Store. It brings employee pay-information requests into HR Service Delivery, where employer-designated approvers can review cases and disclosures generated by Syndio. The product is designed to support evolving pay transparency requirements in Europe.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://synd.io/press-release/syndio-partners-with-servicenow-to-turn-pay-transparency-requests-into-a-routine-hr-ticket/</guid>
-      <source url="https://synd.io/">Syndio</source>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/personal.xml</link>
     <description>Noteworthy articles from across the web.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 13:26:14 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:20:42 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/personal.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Bobbie Wygant recalls the early years of Dallas–Fort Worth television</title>
+      <link>https://emuseum.jfk.org/objects/45017/bobbie-wygant-oral-history</link>
+      <description>In a 2015 oral history for the Sixth Floor Museum, the longtime television interviewer talks with curator Stephen Fagin. The catalog points to her digitized celebrity interviews as well, including the conversations she taped with the cast of Oliver Stone’s JFK in 1991.</description>
+      <pubDate>Mon, 31 Aug 2015 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://emuseum.jfk.org/objects/45017/bobbie-wygant-oral-history</guid>
+      <source url="https://www.jfk.org/">The Sixth Floor Museum at Dealey Plaza</source>
+    </item>
+    <item>
+      <title>Building fantasy football projections from team volume up</title>
+      <link>https://www.draftsharks.com/article/things-i-learned-doing-fantasy-football-projections</link>
+      <description>Jared Smola’s notes on his 2026 projections illustrate what goes into a player line: team play volume, the pass/run split, how much work a player gets and what he does with it. His examples are a useful check on which assumptions to revisit when the season’s actual numbers are in.</description>
+      <pubDate>Mon, 29 Jun 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.draftsharks.com/article/things-i-learned-doing-fantasy-football-projections</guid>
+      <source url="https://www.draftsharks.com/">Draft Sharks</source>
+    </item>
+    <item>
+      <title>How the 1991 X-Force card set retold the early comics</title>
+      <link>https://www.tradercracks.com/1991-comic-images-x-force-trading-cards-checklist</link>
+      <description>Ryan Cracknell’s checklist puts the 90-card Comic Images release in context, including its use of Rob Liefeld’s comic art and its early appearances by Mystique and Deadpool. It distinguishes Deadpool’s card No. 60 from the earlier promo packed with X-Force No. 1.</description>
+      <pubDate>Sun, 20 Nov 2022 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tradercracks.com/1991-comic-images-x-force-trading-cards-checklist</guid>
+      <source url="https://www.tradercracks.com/">TraderCracks</source>
+    </item>
     <item>
       <title>The St. Augustine waterfront site where diners used to feed fish</title>
       <link>https://www.jaxdailyrecord.com/news/2026/oct/06/the-wharf-to-feature-seafood-focused-menu-oyster-bar/</link>
@@ -103,30 +127,6 @@
       <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://inside.java/newscast/118/</guid>
       <source url="https://inside.java/">Inside.java</source>
-    </item>
-    <item>
-      <title>The lumberyard that helped build Jacksonville for a century</title>
-      <link>https://jaxtoday.org/2026/12/23/the-jaxson-carolina-lumber-co/</link>
-      <description>Ennis Davis traces Carolina Lumber from the opening of its Jacksonville lumberyard in 1910 to the company’s closure in 2018. The surviving Phelps Street warehouse and the archival photos tell the story of an industrial business that supplied generations of local builders.</description>
-      <pubDate>Wed, 23 Dec 2026 19:50:00 GMT</pubDate>
-      <guid isPermaLink="true">https://jaxtoday.org/2026/12/23/the-jaxson-carolina-lumber-co/</guid>
-      <source url="https://jaxtoday.org/">Jacksonville Today</source>
-    </item>
-    <item>
-      <title>What a full WordPress migration moves—and what it overwrites</title>
-      <link>https://wordpress.com/support/import/import-using-all-in-one-migration/</link>
-      <description>WordPress.com’s guide, reviewed Dec. 23, walks through moving a site with its plugins, theme and users intact. It explains how to prepare the old site, check account and encoding settings, and avoid a nasty surprise: importing the backup replaces the entire destination site.</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://wordpress.com/support/import/import-using-all-in-one-migration/</guid>
-      <source url="https://wordpress.com/support/">WordPress.com Support</source>
-    </item>
-    <item>
-      <title>What it takes to publish a scoped application in the ServiceNow Store</title>
-      <link>https://www.servicenow.com/docs/r/application-development/t_PublishAppsToTheServiceNowStore.html</link>
-      <description>ServiceNow’s publishing checklist separates Store requirements from the mechanics of pushing a build: the application must be privately scoped and certified, the publisher must be in the partner program, and a delegated developer needs the appropriate publishing permission. Global-scope apps are not eligible.</description>
-      <pubDate>Thu, 12 Mar 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.servicenow.com/docs/r/application-development/t_PublishAppsToTheServiceNowStore.html</guid>
-      <source url="https://www.servicenow.com/docs/">ServiceNow Documentation</source>
     </item>
   </channel>
 </rss>

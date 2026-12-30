@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>Three noteworthy sports stories.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 13:20:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:43:58 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/rss.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Leeds puts five past Hull as Manchester City drops points at Everton</title>
+      <link>https://www.reuters.com/sports/soccer/leeds-go-fourth-with-big-win-hull-brighton-draw-spurs-2026-12-29/</link>
+      <description>Leeds climbed to fourth with a 5–0 win that ended Hull City’s unbeaten home run. Manchester City missed a chance to put pressure on Premier League leader Arsenal, drawing 0–0 at Everton after starting Gerónimo Rulli in goal in place of Gianluigi Donnarumma.</description>
+      <pubDate>Tue, 29 Dec 2026 21:40:45 GMT</pubDate>
+      <guid isPermaLink="true">https://www.reuters.com/sports/soccer/leeds-go-fourth-with-big-win-hull-brighton-draw-spurs-2026-12-29/</guid>
+      <source url="https://www.reuters.com/">Reuters</source>
+    </item>
+    <item>
+      <title>Oklahoma State caps its turnaround with a 44–21 bowl win over Clemson</title>
+      <link>https://okstate.com/news/2026/12/29/cowboy-football-cowboys-dominate-clemson-in-pop-tarts-bowl-44-21</link>
+      <description>The Cowboys won the Pop-Tarts Bowl without All-America quarterback Drew Mestemaker and finished 9–4. First-year coach Eric Morris assembled a roster with 91 newcomers; Oklahoma State says the resulting turnaround was the biggest in program history.</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://okstate.com/news/2026/12/29/cowboy-football-cowboys-dominate-clemson-in-pop-tarts-bowl-44-21</guid>
+      <source url="https://okstate.com/">Oklahoma State Athletics</source>
+    </item>
+    <item>
+      <title>Alex Ovechkin becomes the 10th NHL player to reach 1,700 points</title>
+      <link>https://www.nhl.com/capitals/news/caps-overcome-oilers-ovechkin-makes-more-history</link>
+      <description>Ovechkin reached 1,700 points by assisting on Jakob Chychrun’s third-period winner in a 4–2 Washington victory over Edmonton. Connor McDavid had a goal and an assist to extend his point streak to 17 games.</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.nhl.com/capitals/news/caps-overcome-oilers-ovechkin-makes-more-history</guid>
+      <source url="https://www.nhl.com/capitals/">Washington Capitals</source>
+    </item>
     <item>
       <title>Lions beat Giants to set up a division-title game against Chicago</title>
       <link>https://amp.nfl.com/news/giants-lions-on-monday-night-football-what-we-learned-from-detroit-s-17-10-win</link>
@@ -103,30 +127,6 @@
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://www.beinsports.com/en-us/soccer/premier-league/articles/the-2026-premier-league-boxing-day-schedule-2026-12-25</guid>
       <source url="https://www.beinsports.com/en-us/">beIN SPORTS</source>
-    </item>
-    <item>
-      <title>Knicks and Karl-Anthony Towns agree to a reported $220 million extension</title>
-      <link>https://www.nba.com/news/knicks-extend-karl-anthony-towns</link>
-      <description>ESPN’s Shams Charania reported that Karl-Anthony Towns agreed to a four-year extension through 2030–31, citing his agent Jessica Holtz. The All-Star center helped end the Knicks’ 53-year championship drought and has opened this season with double-doubles in all 28 games he has played.</description>
-      <pubDate>Fri, 25 Dec 2026 00:29:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.nba.com/news/knicks-extend-karl-anthony-towns</guid>
-      <source url="https://www.nba.com/">NBA</source>
-    </item>
-    <item>
-      <title>NFL playoff stakes share the Christmas stage with the NBA</title>
-      <link>https://www.reuters.com/sports/nba-nfl-pack-christmas-day-with-eight-game-feast-2026-12-24/</link>
-      <description>The Christmas schedule pairs five NBA games with three NFL matchups. The Bears can clinch a playoff berth against Green Bay, and the Buffalo–Denver winner will hold the AFC’s top seed entering the final week. In basketball, LeBron James faces the Lakers in Los Angeles for the first time as a 76er.</description>
-      <pubDate>Thu, 24 Dec 2026 17:37:31 GMT</pubDate>
-      <guid isPermaLink="true">https://www.reuters.com/sports/nba-nfl-pack-christmas-day-with-eight-game-feast-2026-12-24/</guid>
-      <source url="https://www.reuters.com/">Reuters</source>
-    </item>
-    <item>
-      <title>Anis Lounifi, Africa’s first world judo champion, dies at 48</title>
-      <link>https://ijf.org/news/the-judo-family-mourns-anis-lounifi-africa-s-first-world-champion</link>
-      <description>The International Judo Federation announced the death of Tunisian judoka Anis Lounifi, who won the under-60-kilogram world title in Munich in 2001. The two-time Olympian later coached Tunisia’s national team and was inducted into the federation’s Hall of Fame.</description>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://ijf.org/news/the-judo-family-mourns-anis-lounifi-africa-s-first-world-champion</guid>
-      <source url="https://ijf.org/">International Judo Federation</source>
     </item>
   </channel>
 </rss>

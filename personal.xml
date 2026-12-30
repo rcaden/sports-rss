@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/personal.xml</link>
     <description>Noteworthy articles from across the web.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 13:20:42 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:44:36 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/personal.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Copyright termination and rights reversion are two different routes to getting a book back</title>
+      <link>https://www.authorsalliance.org/2017/09/22/termination-of-transfer-faqs/</link>
+      <description>Authors Alliance explains the difference between asking a publisher to return rights under a contract and ending an eligible copyright grant under federal law. Its FAQ points writers to a calculator for the notice window and templates for preparing the notice.</description>
+      <pubDate>Fri, 22 Sep 2017 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.authorsalliance.org/2017/09/22/termination-of-transfer-faqs/</guid>
+      <source url="https://www.authorsalliance.org/">Authors Alliance</source>
+    </item>
+    <item>
+      <title>Jacksonville’s newspaper archive puts old ads and sports pages back within reach</title>
+      <link>https://jaxpubliclibrary.org/blog/bring-local-history-life-search-historical-newspapers-online</link>
+      <description>Jacksonville Public Library’s guide explains how to browse full newspaper pages from the Florida Times-Union, Jacksonville Journal and Beaches Leader. The scans preserve ads, photographs and cartoons in their original layouts. A library card gives readers access from home.</description>
+      <pubDate>Fri, 07 Aug 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://jaxpubliclibrary.org/blog/bring-local-history-life-search-historical-newspapers-online</guid>
+      <source url="https://jaxpubliclibrary.org/">Jacksonville Public Library</source>
+    </item>
+    <item>
+      <title>Bill Bragg’s other microphone: the broadcaster who founded Yesterday USA</title>
+      <link>https://www.wbap.com/2019/06/30/the-long-time-voice-of-big-tex-has-died/</link>
+      <description>WBAP remembers the broadcaster who voiced the Texas State Fair’s Big Tex for more than a decade. Away from the fairgrounds, Bragg worked behind the scenes in North Texas broadcasting and founded Yesterday USA, the network devoted to keeping old radio shows on the air.</description>
+      <pubDate>Sun, 30 Jun 2019 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.wbap.com/2019/06/30/the-long-time-voice-of-big-tex-has-died/</guid>
+      <source url="https://www.wbap.com/">WBAP</source>
+    </item>
     <item>
       <title>Bobbie Wygant recalls the early years of Dallas–Fort Worth television</title>
       <link>https://emuseum.jfk.org/objects/45017/bobbie-wygant-oral-history</link>
@@ -103,30 +127,6 @@
       <pubDate>Wed, 23 Dec 2026 16:39:00 GMT</pubDate>
       <guid isPermaLink="true">https://jaxtoday.org/2026/12/23/laura-street-trio-open-house/</guid>
       <source url="https://jaxtoday.org/">Jacksonville Today</source>
-    </item>
-    <item>
-      <title>Multispectral photos identify a stolen first edition of Copernicus</title>
-      <link>https://mnk.pl/en/experts-from-the-national-museum-in-krakow-helped-to-recover-copernicuss-work/</link>
-      <description>A 1543 first edition stolen from a Kraków library in 1998 is returning to Poland. Museum specialists examined the volume in London and recovered traces of ownership marks and old annotations, identifying the specific copy rather than merely confirming the edition.</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://mnk.pl/en/experts-from-the-national-museum-in-krakow-helped-to-recover-copernicuss-work/</guid>
-      <source url="https://mnk.pl/en/">National Museum in Kraków</source>
-    </item>
-    <item>
-      <title>Symfony releases maintenance updates for its HTML sanitizer</title>
-      <link>https://symfony.com/blog/a-week-of-symfony-1042-december-14-20-2026</link>
-      <description>Symfony’s weekly roundup links to maintenance releases for five branches, including updates to the HTML Sanitizer in the 6.4, 7.4, 8.1 and 8.2 lines. It’s a handy starting point for checking whether a deployed sanitizer is on a patched version without changing framework branches.</description>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://symfony.com/blog/a-week-of-symfony-1042-december-14-20-2026</guid>
-      <source url="https://symfony.com/blog/">Symfony Blog</source>
-    </item>
-    <item>
-      <title>A tour of the frozen feature list for JDK 28</title>
-      <link>https://inside.java/newscast/118/</link>
-      <description>Nicolai Parlog sorts the JDK 28 feature freeze into changes ready to use and features still in preview or incubation. Highlights include finalized structured concurrency, improvements to ZGC, and an incubating JSON API for developers deciding what to try in their own code.</description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://inside.java/newscast/118/</guid>
-      <source url="https://inside.java/">Inside.java</source>
     </item>
   </channel>
 </rss>

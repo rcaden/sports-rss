@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/light-news.xml</link>
     <description>Positive, lighthearted and unusual current news.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 13:20:20 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:44:18 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/light-news.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>A chow chow named Max joins the papal household</title>
+      <link>https://apnews.com/article/a80099b39cb2798825d1251988865d35</link>
+      <description>The Vatican confirmed that a six-month-old white chow chow given to Pope Leo XIV now lives with the papal household. Staff will share responsibility for Max, whose name nods to Pontifex Maximus. The Vatican says he is the household’s dog, not the pope’s personal pet.</description>
+      <pubDate>Tue, 29 Dec 2026 10:38:43 GMT</pubDate>
+      <guid isPermaLink="true">https://apnews.com/article/a80099b39cb2798825d1251988865d35</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
+    <item>
+      <title>Romania’s dancing bears take to the streets for New Year</title>
+      <link>https://apnews.com/article/77b2cdf1e9791443acd477a28df6fafa</link>
+      <description>In northeastern Romania, dancers in heavy bearskins trimmed with red tassels move to drums, whistles and flutes in a winter tradition passed down through families. The December 30 finale in Comănești typically brings together hundreds of dancers from about 30 groups.</description>
+      <pubDate>Mon, 28 Dec 2026 20:05:22 GMT</pubDate>
+      <guid isPermaLink="true">https://apnews.com/article/77b2cdf1e9791443acd477a28df6fafa</guid>
+      <source url="https://apnews.com/">Associated Press</source>
+    </item>
+    <item>
+      <title>A letter mailed in 1967 finally reaches a Toronto storefront</title>
+      <link>https://www.upi.com/amp/Odd_News/2026/12/28/canada-toronto-letter-1967-late-delivery/6101798474691/</link>
+      <description>A Toronto linen shop received a letter addressed to the president of the furniture business that occupied the building in 1967. The shop traced it to the recipient’s family, but the signature remains uncertain, and Canada Post doesn’t know where the letter spent the intervening decades.</description>
+      <pubDate>Mon, 28 Dec 2026 16:22:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.upi.com/amp/Odd_News/2026/12/28/canada-toronto-letter-1967-late-delivery/6101798474691/</guid>
+      <source url="https://www.upi.com/">UPI</source>
+    </item>
     <item>
       <title>Volunteers give a South African butterfly dome a second life</title>
       <link>https://www.citizen.co.za/zululand-observer/news-headlines/local-news/2026/12/28/restored-butterfly-haven-takes-flight/</link>
@@ -103,30 +127,6 @@
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/</guid>
       <source url="https://www.goodnewsnetwork.org/">Good News Network</source>
-    </item>
-    <item>
-      <title>Lagos turns December homecomings into a citywide music season</title>
-      <link>https://apnews.com/article/efe88e69af7aad7d0ba737003d8dbdf7</link>
-      <description>December in Lagos brings diaspora visitors home for Afrobeats concerts, listening parties and late-night sets. The AP follows DJ Axara between gigs and explains how a season of family visits became a monthlong fixture on the city’s music calendar.</description>
-      <pubDate>Wed, 23 Dec 2026 19:24:25 GMT</pubDate>
-      <guid isPermaLink="true">https://apnews.com/article/efe88e69af7aad7d0ba737003d8dbdf7</guid>
-      <source url="https://apnews.com/">Associated Press</source>
-    </item>
-    <item>
-      <title>Orphaned Florida panther finds a companion at Sanford zoo</title>
-      <link>https://www.upi.com/Odd_News/2026/12/23/florida-panther-zoo/1161798052654/</link>
-      <description>The Central Florida Zoo introduced Miccochoobe, a five-month-old Florida panther rescued in Collier County. Micco lost a front leg after a vehicle strike and is now getting to know Peppercorn, another orphaned panther in the zoo’s care.</description>
-      <pubDate>Wed, 23 Dec 2026 19:24:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.upi.com/Odd_News/2026/12/23/florida-panther-zoo/1161798052654/</guid>
-      <source url="https://www.upi.com/">UPI</source>
-    </item>
-    <item>
-      <title>An Ojibwe storyteller explains what a dreamcatcher carries</title>
-      <link>https://apnews.com/article/ebd6ca5ebff48feccd616133e7ea5d0d</link>
-      <description>For the AP’s American Objects series, Red Cliff Band storyteller and maker Michael Charette traces the dreamcatcher to Ojibwe traditions of comforting children at night. He explains how the web, hoop and feathers carry stories even when he makes one from modern materials.</description>
-      <pubDate>Wed, 23 Dec 2026 17:08:34 GMT</pubDate>
-      <guid isPermaLink="true">https://apnews.com/article/ebd6ca5ebff48feccd616133e7ea5d0d</guid>
-      <source url="https://apnews.com/">Associated Press</source>
     </item>
   </channel>
 </rss>

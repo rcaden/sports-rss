@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/tech.xml</link>
     <description>Articles about software, publishing and the open web.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 13:21:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:45:02 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/tech.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Podnews looks at the rules and economics facing podcasters in 2027</title>
+      <link>https://podnews.net/update/podcast-laws-jan1</link>
+      <description>Podnews examines California’s new limit on loud ads from streaming services and the unanswered question of how to compare ad volume with a quietly recorded show. It also reads the Podcast Academy’s latest accounts: membership revenue rose, but the organization posted a loss of about $69,000 for 2025.</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://podnews.net/update/podcast-laws-jan1</guid>
+      <source url="https://podnews.net/">Podnews</source>
+    </item>
+    <item>
+      <title>Micro.blog’s native Mac notebook keeps notes in editable Markdown files</title>
+      <link>https://www.manton.org/2026/12/28/strata-for-mac-brand-new.html</link>
+      <description>Manton Reece released Strata for Mac, a native app for private and shared notes that sync with Micro.blog. It stores notes in SQLite as well as separate Markdown files. Edit one of those files in another app and Strata picks up the change and syncs it.</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.manton.org/2026/12/28/strata-for-mac-brand-new.html</guid>
+      <source url="https://www.manton.org/">Manton Reece</source>
+    </item>
+    <item>
+      <title>HamsterOS fits a new desktop on an old PC floppy</title>
+      <link>https://www.colecovisionadam.com/Coleco/adam/NEWS_Updates_2026.php</link>
+      <description>John Swiderski built HamsterOS to give his children a feel for the computers he grew up with. The ColecoVision and ADAM Museum notes that the free PC version boots from a 1.44 MB floppy image on a 386 with VGA and 2 MB of RAM, or in an emulator.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.colecovisionadam.com/Coleco/adam/NEWS_Updates_2026.php</guid>
+      <source url="https://www.colecovisionadam.com/">ColecoVision &amp; ADAM Museum</source>
+    </item>
     <item>
       <title>Alex Chan moves public Git repositories onto a static website</title>
       <link>https://alexwlchan.net/2026/static-git/</link>
@@ -103,30 +127,6 @@
       <pubDate>Thu, 24 Dec 2026 16:15:00 GMT</pubDate>
       <guid isPermaLink="true">https://www.paloaltoonline.com/palo-alto-news/2026/12/24/year-in-review-palo-altos-burning-questions-2/</guid>
       <source url="https://www.paloaltoonline.com/">Palo Alto Online</source>
-    </item>
-    <item>
-      <title>Hachette acquires the music-book catalog of Omnibus Press</title>
-      <link>https://www.hachette.co.uk/huk-news/2026/12/22/hachette-uk-acquires-omnibus-press/</link>
-      <description>The music publisher founded in 1972 is moving from Wise Music Group to Orion’s White Rabbit imprint. The deal includes the backlist and already contracted new titles, bringing decades of books on artists including Freddie Mercury, Kate Bush and Keith Moon into Hachette’s distribution network.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.hachette.co.uk/huk-news/2026/12/22/hachette-uk-acquires-omnibus-press/</guid>
-      <source url="https://www.hachette.co.uk/">Hachette UK</source>
-    </item>
-    <item>
-      <title>Floorp explains how a small team pays to ship a browser</title>
-      <link>https://blog.floorp.app/en/development/261220-economics-of-an-open-source-browser/</link>
-      <description>A Floorp developer traces the cost of an urgent browser update through builds, code signing and testing on three operating systems. The post explains what release-note ads and recurring donations pay for, and why opening the notes and allowing ads should be separate choices.</description>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.floorp.app/en/development/261220-economics-of-an-open-source-browser/</guid>
-      <source url="https://blog.floorp.app/en/">Floorp Blog</source>
-    </item>
-    <item>
-      <title>How newsrooms could take back control of their hosting</title>
-      <link>https://www.niemanlab.org/2026/12/the-year-journalism-builds-its-own-tech-stack/</link>
-      <description>Courtney Radsch argues that newsrooms can reduce dependence on the same tech companies they cover by sharing infrastructure. She points to the Journalism Cloud Alliance’s shared hosting work and explains how steep fees for moving data can make it hard for outlets to switch providers.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.niemanlab.org/2026/12/the-year-journalism-builds-its-own-tech-stack/</guid>
-      <source url="https://www.niemanlab.org/">Nieman Journalism Lab</source>
     </item>
   </channel>
 </rss>

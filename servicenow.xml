@@ -5,9 +5,31 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>News about startups and companies building applications for the ServiceNow platform.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 13:23:25 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:46:57 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/servicenow.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>ServiceNow’s Brazil guide explains how app developers now work in Studio</title>
+      <link>https://www.servicenow.com/community/servicenow-otto-for-creator/build-agent-in-servicenow-getting-started-guide-brazil-ga/ta-p/3629643</link>
+      <description>The December Store release brings the former separate IDE into Studio’s Explorer view and lets teams use Build Agent inside a Developer Sandbox. ServiceNow’s revised guide covers how developers can work on metadata or source code in the same Studio and why teams should choose between update sets and Application Repository before building an app.</description>
+      <guid isPermaLink="true">https://www.servicenow.com/community/servicenow-otto-for-creator/build-agent-in-servicenow-getting-started-guide-brazil-ga/ta-p/3629643</guid>
+      <source url="https://www.servicenow.com/community/">ServiceNow Community</source>
+    </item>
+    <item>
+      <title>ServiceNow and AWS test shared runtime policies for Bedrock AgentCore</title>
+      <link>https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-brings-real-time-governance-and-management-to-AI-agents-built-on-AWS/default.aspx</link>
+      <description>ServiceNow and AWS are testing an integration between Control Tower and Amazon Bedrock AgentCore. It is designed to apply the same access and spending policies across both products, check context before tools are used and flag activity outside approved limits. The companies have not announced general availability.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-brings-real-time-governance-and-management-to-AI-agents-built-on-AWS/default.aspx</guid>
+      <source url="https://newsroom.servicenow.com/">ServiceNow Newsroom</source>
+    </item>
+    <item>
+      <title>BigPanda expands how its incident tools write ServiceNow problem records</title>
+      <link>https://docs.bigpanda.io/en/release-notes</link>
+      <description>BigPanda’s November release lets its major-incident tools copy fields from a ServiceNow incident into a problem record, map choice values and resolve references such as the affected service or configuration item. A separate workflow step finds the owners of ServiceNow change tasks and contacts them by email or Microsoft Teams.</description>
+      <guid isPermaLink="true">https://docs.bigpanda.io/en/release-notes</guid>
+      <source url="https://docs.bigpanda.io/">BigPanda Documentation</source>
+    </item>
     <item>
       <title>MuleSoft updates its ServiceNow connector to 7.0.1</title>
       <link>https://docs.mulesoft.com/release-notes/connector/servicenow-connector-release-notes-mule-4</link>
@@ -103,30 +125,6 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://docs.citrix.com/us/en/citrix-itsm-adapter-service/whats-new.html</guid>
       <source url="https://docs.citrix.com/">Citrix Product Documentation</source>
-    </item>
-    <item>
-      <title>BT to operate ServiceNow’s first UK Sovereign Partner Cloud</title>
-      <link>https://investor.servicenow.com/news/news-details/2026/BT-announced-as-the-UKs-first-Sovereign-Partner-Cloud-provider-of-ServiceNow/default.aspx</link>
-      <description>BT will run ServiceNow on British infrastructure as the platform’s first UK Sovereign Partner Cloud provider. The offering is expected in 2027 and is aimed at regulated customers, including government, healthcare and financial services. It gives vendors serving those customers a new deployment environment to track.</description>
-      <pubDate>Wed, 16 Dec 2026 11:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://investor.servicenow.com/news/news-details/2026/BT-announced-as-the-UKs-first-Sovereign-Partner-Cloud-provider-of-ServiceNow/default.aspx</guid>
-      <source url="https://investor.servicenow.com/">ServiceNow Investor Relations</source>
-    </item>
-    <item>
-      <title>KeenStack launches project estimation app in the ServiceNow Store</title>
-      <link>https://keenstack.com/news/ai-powered-project-resource-estimation-servicenow/</link>
-      <description>KeenStack’s new Strategic Portfolio Management app turns demand records into estimates of effort, duration and required skills. Teams can compare the recommendations with staff availability; estimates remain advisory, and a user must explicitly create any assignments.</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://keenstack.com/news/ai-powered-project-resource-estimation-servicenow/</guid>
-      <source url="https://keenstack.com/">KeenStack</source>
-    </item>
-    <item>
-      <title>Iru expands Apple device inventory in its ServiceNow connector</title>
-      <link>https://www.iru.com/updates/servicenow-connector-version-1.3.4-now-available</link>
-      <description>Iru’s Store connector now syncs Apple devices’ processor and core counts, memory and last check-in. Version 1.3.4 can also write the check-in time to the corresponding configuration item. Customers upgrading from earlier versions need to grant an additional app-specific role to the integration account.</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.iru.com/updates/servicenow-connector-version-1.3.4-now-available</guid>
-      <source url="https://www.iru.com/">Iru</source>
     </item>
   </channel>
 </rss>

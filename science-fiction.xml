@@ -5,9 +5,34 @@
     <link>https://rcaden.github.io/sports-rss/science-fiction.xml</link>
     <description>Science fiction and fantasy fandom news, publishing, conventions, and history.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:46:02 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:57:01 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/science-fiction.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Passing Judgement takes Frank Gullo’s Only Human universe into a five-part audio drama</title>
+      <link>https://onlyhumanthebook.com/passingjudgement/</link>
+      <description>A December 26, 2026 announcement introduced the cast and teaser for Passing Judgement, a five-part audio drama set in Frank Gullo’s Only Human universe and planned for spring 2027. Cami Clune plays Dr. Gianna Chen, who disobeys orders to investigate after a rescue mission encounters an alien people in decline. David Ault plays Zayer, Claudia Hoyser plays Alliea, and David Autovino plays the Adjudicator. Gullo has been developing the setting in prose and sound; the earlier audio serial Only Human: BOUND began in July 2026. The new production gives listeners a separate story to follow, with its own full cast and a rescue mission that turns on what its crew owes the people it finds.</description>
+      <guid isPermaLink="true">https://onlyhumanthebook.com/passingjudgement/</guid>
+      <category>Media</category>
+      <source url="https://onlyhumanthebook.com/">Only Human</source>
+    </item>
+    <item>
+      <title>Le Guin, Willis and a Rush song share a Prometheus Hall of Fame shortlist</title>
+      <link>https://www.lfs.org/blog/the-2027-hall-of-fame-finalists-how-do-the-le-guin-lindskold-schmitz-and-willis-stories-and-the-rush-song-fit-the-libertarian-focus-of-the-prometheus-awards/</link>
+      <description>In a December 19, 2026 follow-up to its December 10 announcement, the Libertarian Futurist Society explained how it reads the five finalists for its 2027 Prometheus Hall of Fame award. Ursula K. Le Guin’s The Ones Who Walk Away from Omelas and Connie Willis’s Even the Queen join stories by Jane Lindskold and James H. Schmitz, plus Rush’s The Trees. The shortlist spans 1951 to 2004 and contains no novels. The award considers speculative works at least twenty years old, and its broad eligibility lets a song compete with familiar print fiction. The society’s reading of Omelas emphasizes conscientious refusal; its discussion of Willis centers on bodily autonomy. Both offer starting points for readers who may interpret the same stories differently.</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.lfs.org/blog/the-2027-hall-of-fame-finalists-how-do-the-le-guin-lindskold-schmitz-and-willis-stories-and-the-rush-song-fit-the-libertarian-focus-of-the-prometheus-awards/</guid>
+      <category>Awards</category>
+      <source url="https://www.lfs.org/blog/">Prometheus Blog</source>
+    </item>
+    <item>
+      <title>Fifty years ago in Analog: Alison Tellure, Jack Williamson and a trip to Barsoom</title>
+      <link>https://www.unz.com/print/AnalogSF-1977jan/</link>
+      <description>January 2027 marks fifty years since the cover date of Ben Bova’s January 1977 Analog. The scanned issue makes an instructive snapshot of what fit between the magazine’s covers. Alison Tellure’s brief Yes, Virginia appeared alongside much longer fiction by Stephen Robinett and Jack Williamson. Lester del Rey’s book column ranged from Reginald Bretnor’s The Craft of Science Fiction to a guide to Edgar Rice Burroughs’s Barsoom and novels by Roger Zelazny and Clifford D. Simak. Vincent Di Fate supplied the cover. The anniversary is tied to the issue’s printed month, not an asserted sale date or the date it was digitized. The scan lets readers see not only the fiction but also the reviews, letters and convention listings that served its community.</description>
+      <guid isPermaLink="true">https://www.unz.com/print/AnalogSF-1977jan/</guid>
+      <category>History</category>
+      <source url="https://www.unz.com/print/AnalogSF/">Analog, digitized by The Unz Review</source>
+    </item>
     <item>
       <title>Three new fanzine issues close out December at eFanzines</title>
       <link>https://efanzines.com/index.htm</link>
@@ -113,33 +138,6 @@
       <guid isPermaLink="true">https://www.comicsbeat.com/lance-henriksen-dead/</guid>
       <category>People</category>
       <source url="https://www.comicsbeat.com/">The Beat</source>
-    </item>
-    <item>
-      <title>Carrie Fisher’s Leia, ten years after her death</title>
-      <link>https://www.starwars.com/news/carrie-fisher-our-princess-passes-away</link>
-      <description>December 27, 2026 marks ten years since Carrie Fisher died. In its tribute published on December 27, 2016, Lucasfilm remembered the actress who made Princess Leia Organa a Rebel leader, not just someone for the heroes to rescue. Fisher was nineteen when cast for the 1977 Star Wars and returned decades later to play Leia as a general in The Force Awakens. The tribute also revisits the work she did away from the franchise: the 1987 novel Postcards from the Edge, the stage show and book Wishful Drinking, and often uncredited work repairing other people’s screenplays. A decade on, it’s a reminder that Fisher shaped popular storytelling with her pen as well as her performances.</description>
-      <pubDate>Tue, 27 Dec 2016 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.starwars.com/news/carrie-fisher-our-princess-passes-away</guid>
-      <category>People</category>
-      <source url="https://www.starwars.com/">StarWars.com</source>
-    </item>
-    <item>
-      <title>Harry Turtledove takes alternate history into the pandemic year</title>
-      <link>https://www.publishersweekly.com/9781647101688</link>
-      <description>Caezik SF &amp; Fantasy’s hardcover of Harry Turtledove’s Don’t Breathe reached booksellers on December 22, 2026. The book imagines a more lethal outbreak in 2020 and follows historical novelist Ishmael Weinberg in Los Angeles and his daughter Sarah, a CNN reporter in Japan when a cruise ship becomes part of the unfolding crisis. For a writer whose alternate timelines have often turned on wars and empires, this one sets its divergence inside events that readers remember firsthand. Much of the tension comes from watching a household and a working reporter make choices before they know how bad things will get. The linked Publishers Weekly review appeared on October 13, ahead of the December release.</description>
-      <pubDate>Tue, 13 Oct 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.publishersweekly.com/9781647101688</guid>
-      <category>Publishing</category>
-      <source url="https://www.publishersweekly.com/">Publishers Weekly</source>
-    </item>
-    <item>
-      <title>A Cairo Batman novel makes the Arabic Fiction Prize longlist</title>
-      <link>https://arablit.org/2026/12/15/the-international-prize-for-arabic-fictions-2027-longlist-whos-who/</link>
-      <description>The International Prize for Arabic Fiction announced its 2027 longlist on December 15, 2026, naming sixteen novels from 141 submissions. One of its more unusual selections is Egyptian writer Tareq Imam’s #Batman_Helwan, inspired by a 2022 social-media joke about costumed contenders gathering at a Cairo metro station. Imam picks up the story in 2032, in a city where ordinary people find themselves drafted into superhero roles. ArabLit’s guide also profiles Iraqi novelist Ahmed Saadawi, who won the prize in 2014 for Frankenstein in Baghdad and returns with The Cellar. With the shortlist due February 4, 2027 in Baghdad, the longlist offers readers a chance to follow speculative work that may not yet be available in their own language.</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://arablit.org/2026/12/15/the-international-prize-for-arabic-fictions-2027-longlist-whos-who/</guid>
-      <category>Awards</category>
-      <source url="https://arablit.org/">ArabLit</source>
     </item>
   </channel>
 </rss>

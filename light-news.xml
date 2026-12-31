@@ -5,9 +5,32 @@
     <link>https://rcaden.github.io/sports-rss/light-news.xml</link>
     <description>Positive, lighthearted and unusual current news.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:44:18 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:54:53 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/light-news.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Mount Olive will ring in 2027 with a pickle drop at 7 p.m.</title>
+      <link>https://www.mtolivepickles.com/mt-olive-pickle-drop/</link>
+      <description>Mount Olive, North Carolina, is marking the pickle company’s centennial with its New Year’s Eve drop. The town’s fire department will lower the pickle from a ladder truck at 7 p.m., when it’s midnight in Greenwich, England. The company plans to hand out free pickles.</description>
+      <guid isPermaLink="true">https://www.mtolivepickles.com/mt-olive-pickle-drop/</guid>
+      <source url="https://www.mtolivepickles.com/">Mt. Olive Pickle Company</source>
+    </item>
+    <item>
+      <title>A sea lion pup takes a wrong turn into a Ventura parking lot</title>
+      <link>https://www.upi.com/Odd_News/2026/12/30/sea-lion-pup-seal-Ventura-california/5191798636912/</link>
+      <description>Ventura police found a young California sea lion wandering near traffic before dawn. With a dog leash and a small jacket, officers coaxed it away from the road and back toward the beach.</description>
+      <pubDate>Wed, 30 Dec 2026 13:26:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.upi.com/Odd_News/2026/12/30/sea-lion-pup-seal-Ventura-california/5191798636912/</guid>
+      <source url="https://www.upi.com/">UPI</source>
+    </item>
+    <item>
+      <title>Seven years of camera-trap images follow a rare white panda into adulthood</title>
+      <link>https://www.smithsonianmag.com/smart-news/its-amazing-meet-chinas-rare-all-white-panda-which-wildlife-researchers-tracked-for-seven-years-as-he-grew-into-an-adult-180990119/</link>
+      <description>Researchers in Sichuan tracked an unusually pale giant panda with cameras as it matured in the wild. Recent images show darkening around its ears and legs. The scientists suspect albinism but haven’t confirmed what caused the coloring.</description>
+      <pubDate>Tue, 29 Dec 2026 20:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.smithsonianmag.com/smart-news/its-amazing-meet-chinas-rare-all-white-panda-which-wildlife-researchers-tracked-for-seven-years-as-he-grew-into-an-adult-180990119/</guid>
+      <source url="https://www.smithsonianmag.com/">Smithsonian Magazine</source>
+    </item>
     <item>
       <title>A chow chow named Max joins the papal household</title>
       <link>https://apnews.com/article/a80099b39cb2798825d1251988865d35</link>
@@ -103,30 +126,6 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://www.rainforesttrust.org/our-impact/rainforest-news/rainforest-trust-helps-secure-vital-jaguar-conservation-corridor-in-brazil/</guid>
       <source url="https://www.rainforesttrust.org/">Rainforest Trust</source>
-    </item>
-    <item>
-      <title>A retired ambulance becomes a sleigh for a community toy drive</title>
-      <link>https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/</link>
-      <description>A crew at Lease End turned a 1990 Ford ambulance into a rolling Christmas display, complete with lights and a snow machine. Local businesses helped fill it with gifts for families served by a United Way holiday program.</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/</guid>
-      <source url="https://www.goodnewsnetwork.org/">Good News Network</source>
-    </item>
-    <item>
-      <title>A Japanese robot solves a puzzle cube in 81 milliseconds</title>
-      <link>https://www.upi.com/Odd_News/2026/12/24/japan-guinness-world-records-robot-puzzle-cube/9321798117045/</link>
-      <description>Mitsubishi Electric reclaimed the Guinness robot speed record for solving a 3×3 cube. Its machine took 0.081 seconds, shaving 22 milliseconds off the mark set by a Purdue University team in 2025.</description>
-      <pubDate>Thu, 24 Dec 2026 13:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.upi.com/Odd_News/2026/12/24/japan-guinness-world-records-robot-puzzle-cube/9321798117045/</guid>
-      <source url="https://www.upi.com/">UPI</source>
-    </item>
-    <item>
-      <title>Sunken forests off Mozambique shelter reef communities</title>
-      <link>https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/</link>
-      <description>Remnants of ancient coastal forests have become underwater peat reefs off Mozambique. Surveys found juvenile fish, lobsters and other marine life around the submerged deposits, highlighting a habitat that can be easy to overlook on a sandy coastline.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/</guid>
-      <source url="https://www.goodnewsnetwork.org/">Good News Network</source>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,32 @@
     <link>https://rcaden.github.io/sports-rss/tech.xml</link>
     <description>Articles about software, publishing and the open web.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:45:02 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:56:10 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/tech.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>A checked directory of feeds from independent bloggers and cartoonists</title>
+      <link>https://checkrss.com/rss-feeds/blogs/</link>
+      <description>CheckRSS tested the listed addresses on December 28 and reports which feeds parsed, what format they use and how recently each one posted. That makes the directory a practical starting point for finding independently published writing and comics to follow in a reader.</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://checkrss.com/rss-feeds/blogs/</guid>
+      <source url="https://checkrss.com/">CheckRSS</source>
+    </item>
+    <item>
+      <title>WordPress contributors discuss an April release target for 7.3</title>
+      <link>https://make.wordpress.org/core/2026/12/29/dev-chat-agenda-dec-30-2026/</link>
+      <description>The December 30 core development agenda lists April 20 as the proposed release date for WordPress 7.3. The public agenda lets site owners and plugin developers follow the discussion while the dates are still proposals.</description>
+      <pubDate>Tue, 29 Dec 2026 20:20:16 GMT</pubDate>
+      <guid isPermaLink="true">https://make.wordpress.org/core/2026/12/29/dev-chat-agenda-dec-30-2026/</guid>
+      <source url="https://make.wordpress.org/core/">Make WordPress Core</source>
+    </item>
+    <item>
+      <title>Sarah Marshall makes the case for leaving more doors open to news readers</title>
+      <link>https://www.niemanlab.org/2026/12/the-year-to-build-a-connected-audience/</link>
+      <description>Writing for Nieman Lab’s 2027 predictions, Marshall argues that a first visit from search or a shared link is too early to ask most readers to pay. She proposes using open articles to build a relationship first, then inviting readers to take a step such as subscribing to a newsletter.</description>
+      <guid isPermaLink="true">https://www.niemanlab.org/2026/12/the-year-to-build-a-connected-audience/</guid>
+      <source url="https://www.niemanlab.org/">Nieman Journalism Lab</source>
+    </item>
     <item>
       <title>Podnews looks at the rules and economics facing podcasters in 2027</title>
       <link>https://podnews.net/update/podcast-laws-jan1</link>
@@ -103,30 +126,6 @@
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://atproto.com/blog/atproto-roadmap-2027</guid>
       <source url="https://atproto.com/">AT Protocol</source>
-    </item>
-    <item>
-      <title>FreshRSS can now follow changes to plain-text files</title>
-      <link>https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.1</link>
-      <description>The self-hosted reader can compare successive versions of a plain-text file and show what changed, even when the publisher offers no feed. Version 1.31.1 also improves keyboard navigation, lets readers mute a whole category at once, and fixes problems with the GReader and Fever interfaces.</description>
-      <pubDate>Thu, 24 Dec 2026 13:58:00 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.1</guid>
-      <source url="https://freshrss.org/">FreshRSS</source>
-    </item>
-    <item>
-      <title>Harry Duran traces podcasting’s independent roots</title>
-      <link>https://www.thepodosphere.com/blog/podcasting-pioneers</link>
-      <description>Duran answers a Hollywood power list with a history of the people who built podcasting outside the studios. He starts with Dave Winer and Adam Curry, then widens the lens to toolmakers, teachers and hosts such as Ginger Campbell, who spent 17 years making neuroscience accessible through Brain Science.</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.thepodosphere.com/blog/podcasting-pioneers</guid>
-      <source url="https://www.thepodosphere.com/">The Podosphere</source>
-    </item>
-    <item>
-      <title>The local decisions Palo Alto will live with in 2027</title>
-      <link>https://www.paloaltoonline.com/palo-alto-news/2026/12/24/year-in-review-palo-altos-burning-questions-2/</link>
-      <description>The Palo Alto Weekly revisits school budget cuts, housing near Caltrain and the city’s decision to replace its license-plate camera vendor. Its own reporting found that outside agencies had queried the cameras thousands of times without the local police department being notified.</description>
-      <pubDate>Thu, 24 Dec 2026 16:15:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.paloaltoonline.com/palo-alto-news/2026/12/24/year-in-review-palo-altos-burning-questions-2/</guid>
-      <source url="https://www.paloaltoonline.com/">Palo Alto Online</source>
     </item>
   </channel>
 </rss>

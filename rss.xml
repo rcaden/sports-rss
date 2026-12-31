@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>Three noteworthy sports stories.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:43:58 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:54:20 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/rss.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Utah pulls away from Miami to reach the College Football Playoff semifinals</title>
+      <link>https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl</link>
+      <description>Utah turned a 10–7 halftime deficit into a 35–18 Fiesta Bowl win, extending its winning streak to 20 games. Devon Dampier threw two touchdown passes for the Utes, who advance to the Sugar Bowl against Notre Dame or Iowa.</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl</guid>
+      <source url="https://miamihurricanes.com/">Miami Hurricanes Athletics</source>
+    </item>
+    <item>
+      <title>Arsenal comes from behind at Fulham to restore its six-point lead</title>
+      <link>https://www.reuters.com/sports/soccer/arsenal-go-six-points-clear-with-win-fulham-man-utd-rise-2026-12-30/</link>
+      <description>Defending champion Arsenal recovered from conceding an early goal to win 2–1 at Fulham and restore its six-point Premier League lead. Liverpool also rallied, turning a two-goal deficit against ten-man Aston Villa into a 5–2 win that lifted it to fourth.</description>
+      <pubDate>Wed, 30 Dec 2026 21:42:14 GMT</pubDate>
+      <guid isPermaLink="true">https://www.reuters.com/sports/soccer/arsenal-go-six-points-clear-with-win-fulham-man-utd-rise-2026-12-30/</guid>
+      <source url="https://www.reuters.com/">Reuters</source>
+    </item>
+    <item>
+      <title>Vegas scores twice on the same Chicago power play to break a third-period tie</title>
+      <link>https://www.nhl.com/news/vegas-golden-knights-chicago-blackhawks-game-recap-december-29-2026</link>
+      <description>Mark Stone and Jonas Rondbjerg scored shorthanded 54 seconds apart late in the third period to put the Golden Knights ahead for good in a 5–2 win. Rondbjerg later added his second goal for the first multigoal game of his NHL career.</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.nhl.com/news/vegas-golden-knights-chicago-blackhawks-game-recap-december-29-2026</guid>
+      <source url="https://www.nhl.com/">NHL.com</source>
+    </item>
     <item>
       <title>Leeds puts five past Hull as Manchester City drops points at Everton</title>
       <link>https://www.reuters.com/sports/soccer/leeds-go-fourth-with-big-win-hull-brighton-draw-spurs-2026-12-29/</link>
@@ -103,30 +127,6 @@
       <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://frontend.d3.nhle.com/news/vegas-golden-knights-san-jose-sharks-game-recap-december-26-2026</guid>
       <source url="https://www.nhl.com/">NHL.com</source>
-    </item>
-    <item>
-      <title>LeBron and Bronny James become the NBA’s first father-son opponents</title>
-      <link>https://www.reuters.com/sports/lebron-wins-game-bronny-wins-moment-christmas-family-feud-2026-12-26/</link>
-      <description>In his first game back in Los Angeles as a 76er, LeBron James had 24 points and 12 rebounds in a 126–104 win. The Christmas matchup made NBA history when Lakers guard Bronny James defended his father late in the fourth quarter and forced a miss.</description>
-      <pubDate>Sat, 26 Dec 2026 01:38:46 GMT</pubDate>
-      <guid isPermaLink="true">https://www.reuters.com/sports/lebron-wins-game-bronny-wins-moment-christmas-family-feud-2026-12-26/</guid>
-      <source url="https://www.reuters.com/">Reuters</source>
-    </item>
-    <item>
-      <title>Late Josh Allen touchdown puts Buffalo in command of the AFC race</title>
-      <link>https://www.reuters.com/sports/nfl/bills-beat-broncos-dramatic-fashion-close-afcs-no1-seed--flm-2026-12-26/</link>
-      <description>Josh Allen found DJ Moore for a 46-yard touchdown with 1:10 left to give Buffalo a 24–20 win at Denver. The Bills can clinch the AFC’s top seed if Jacksonville loses Sunday; the Broncos’ NFL-record run of 18 straight one-score wins is over.</description>
-      <pubDate>Sat, 26 Dec 2026 01:06:03 GMT</pubDate>
-      <guid isPermaLink="true">https://www.reuters.com/sports/nfl/bills-beat-broncos-dramatic-fashion-close-afcs-no1-seed--flm-2026-12-26/</guid>
-      <source url="https://www.reuters.com/">Reuters</source>
-    </item>
-    <item>
-      <title>Manchester United enters the festive fixtures bottom at Christmas</title>
-      <link>https://www.beinsports.com/en-us/soccer/premier-league/articles/the-2026-premier-league-boxing-day-schedule-2026-12-25</link>
-      <description>Manchester United sat last in the top flight on Christmas for the first time in 90 years. United host Nottingham Forest on Sunday after a seven-game Boxing Day slate, with first-place Arsenal due to face Crystal Palace later in the round.</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.beinsports.com/en-us/soccer/premier-league/articles/the-2026-premier-league-boxing-day-schedule-2026-12-25</guid>
-      <source url="https://www.beinsports.com/en-us/">beIN SPORTS</source>
     </item>
   </channel>
 </rss>

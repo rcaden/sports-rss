@@ -5,9 +5,32 @@
     <link>https://rcaden.github.io/sports-rss/personal.xml</link>
     <description>Noteworthy articles from across the web.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:44:36 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:55:22 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/personal.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Blanche Wolf’s role in building the Knopf list</title>
+      <link>https://www.newyorker.com/magazine/2016/04/11/blanche-knopfs-literary-influence</link>
+      <description>Reviewing Laura Claridge’s biography, Charles McGrath traces Blanche Knopf’s work from the publisher’s first office through its rise as a literary institution. He separates her eye for writers and books from Alfred’s salesmanship and asks why one partner’s name came to stand for the work of both.</description>
+      <pubDate>Mon, 04 Apr 2016 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.newyorker.com/magazine/2016/04/11/blanche-knopfs-literary-influence</guid>
+      <source url="https://www.newyorker.com/">The New Yorker</source>
+    </item>
+    <item>
+      <title>What Marvel said readers could move out of Marvel Unlimited</title>
+      <link>https://help.marvel.com/article/marvel-whats-happening-to-marvel-unlimited</link>
+      <description>Marvel’s transition FAQ gives the December 7 shutdown date for Marvel Unlimited and identifies its successor, Marvel Comics powered by WEBTOON. It says members can import their libraries and reading history, a separate question from which issues the new service carries.</description>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://help.marvel.com/article/marvel-whats-happening-to-marvel-unlimited</guid>
+      <source url="https://help.marvel.com/">Marvel Help Center</source>
+    </item>
+    <item>
+      <title>The Black List’s 2026 survey offers a guide to unproduced screenplays</title>
+      <link>https://blcklst.com/lists</link>
+      <description>The Black List collects the titles, writers and premises that drew support in its annual survey of film executives. The 2026 entries offer a way to see which loglines caught attention. The list is an index to the scripts, not a public repository of the full screenplays.</description>
+      <guid isPermaLink="true">https://blcklst.com/lists</guid>
+      <source url="https://blcklst.com/">The Black List</source>
+    </item>
     <item>
       <title>Copyright termination and rights reversion are two different routes to getting a book back</title>
       <link>https://www.authorsalliance.org/2017/09/22/termination-of-transfer-faqs/</link>
@@ -103,30 +126,6 @@
       <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://www.php.net/releases/8.6/en.php</guid>
       <source url="https://www.php.net/">PHP.net</source>
-    </item>
-    <item>
-      <title>When 1931 newspaper comics enter the public domain</title>
-      <link>https://www.dailycartoonist.com/index.php/2026/12/16/wayback-whensday-1931-goes-public-domain-in-2027/</link>
-      <description>D.D. Degg looks past the familiar names to see what the 1931 newspaper comics pages will yield on January 1. His examples include Popeye-era Thimble Theatre and an important wrinkle for researchers: he notes that the earliest Dick Tracy strips were never renewed, so they did not have to wait for 2027.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.dailycartoonist.com/index.php/2026/12/16/wayback-whensday-1931-goes-public-domain-in-2027/</guid>
-      <source url="https://www.dailycartoonist.com/">The Daily Cartoonist</source>
-    </item>
-    <item>
-      <title>Library of Congress adds 25 titles to the National Film Registry</title>
-      <link>https://blogs.loc.gov/now-see-hear/2026/12/announcing-the-2026-national-film-registry/</link>
-      <description>The 2026 class pairs Ray Harryhausen’s Jason and the Argonauts with discoveries from much earlier film history, including the 1906 stencil-colored Three American Beauties. The Library of Congress explains what it selected for preservation and why, offering a viewing list that stretches well beyond the familiar Hollywood titles.</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://blogs.loc.gov/now-see-hear/2026/12/announcing-the-2026-national-film-registry/</guid>
-      <source url="https://blogs.loc.gov/now-see-hear/">Library of Congress</source>
-    </item>
-    <item>
-      <title>Jacksonville opens the Laura Street Trio for a public look inside</title>
-      <link>https://jaxtoday.org/2026/12/23/laura-street-trio-open-house/</link>
-      <description>Jacksonville Today reports that the December 28 open house at the Laura Street Trio will go ahead despite vandalism. It’s a chance to see inside a cluster of historic downtown buildings that have figured in years of redevelopment debate, and to get a better sense of what preservation would involve.</description>
-      <pubDate>Wed, 23 Dec 2026 16:39:00 GMT</pubDate>
-      <guid isPermaLink="true">https://jaxtoday.org/2026/12/23/laura-street-trio-open-house/</guid>
-      <source url="https://jaxtoday.org/">Jacksonville Today</source>
     </item>
   </channel>
 </rss>

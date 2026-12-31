@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>News about startups and companies building applications for the ServiceNow platform.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:46:57 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:57:55 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/servicenow.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Exalate opens the way to restart ServiceNow sync after its cloud incident</title>
+      <link>https://exalate.statuspage.io/incidents/l5vdzxzzg0pr</link>
+      <description>Exalate says it cleared queued sync work and customers can now reactivate eligible connections, including ServiceNow, after a precautionary shutdown. Sync will not resume on its own. The company published a recovery guide and says customers told by support to wait should leave their connections disabled.</description>
+      <pubDate>Thu, 31 Dec 2026 01:20:00 GMT</pubDate>
+      <guid isPermaLink="true">https://exalate.statuspage.io/incidents/l5vdzxzzg0pr</guid>
+      <source url="https://exalate.statuspage.io/">Exalate Status</source>
+    </item>
+    <item>
+      <title>Wiz exposure routing moves from opt-in to default for eligible ServiceNow customers</title>
+      <link>https://www.servicenow.com/community/secops-articles/wiz-ai-security-findings-now-available-in-usem/ta-p/3600572</link>
+      <description>ServiceNow’s December release changes the default for eligible Wiz customers using Unified Security Exposure Management. Relevant configuration checks now route directly to the dedicated posture findings queue instead of requiring an opt-in. ServiceNow’s September announcement documents the original setting and the December change.</description>
+      <pubDate>Mon, 21 Sep 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.servicenow.com/community/secops-articles/wiz-ai-security-findings-now-available-in-usem/ta-p/3600572</guid>
+      <source url="https://www.servicenow.com/community/">ServiceNow Community</source>
+    </item>
+    <item>
+      <title>S3NS sets a second-quarter target for hosting ServiceNow in France</title>
+      <link>https://www.s3ns.io/en/news/en-service-now-thales-s3ns</link>
+      <description>S3NS, Thales and ServiceNow plan to make the platform available on the French SecNumCloud-qualified PREMI3NS service in the second quarter of 2027. Thales will handle operations and customer contracts. The deployment gives application vendors serving French public institutions and critical industries a new environment to plan for.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.s3ns.io/en/news/en-service-now-thales-s3ns</guid>
+      <source url="https://www.s3ns.io/">S3NS</source>
+    </item>
     <item>
       <title>ServiceNow’s Brazil guide explains how app developers now work in Studio</title>
       <link>https://www.servicenow.com/community/servicenow-otto-for-creator/build-agent-in-servicenow-getting-started-guide-brazil-ga/ta-p/3629643</link>
@@ -101,30 +125,6 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://www.servicenow.com/uk/blogs/2026/announcing-craft-sharing-protocol-csp</guid>
       <source url="https://www.servicenow.com/">ServiceNow Blog</source>
-    </item>
-    <item>
-      <title>Moveworks starts limited rollout of its ServiceNow Catalog Interpreter</title>
-      <link>https://community.moveworks.com/tool-studio-6/catalog-interpreter-faq-4031</link>
-      <description>Moveworks set December 17 for the first customer cohort. The app converts ServiceNow catalog forms into chat-based requests that are filed back in ServiceNow. Administrators review and test each conversion; if the original form changes later, the tool flags it for review instead of silently replacing the live version.</description>
-      <pubDate>Wed, 18 Nov 2026 22:02:00 GMT</pubDate>
-      <guid isPermaLink="true">https://community.moveworks.com/tool-studio-6/catalog-interpreter-faq-4031</guid>
-      <source url="https://community.moveworks.com/">Moveworks Community</source>
-    </item>
-    <item>
-      <title>Tanium makes Exposure Management generally available for ServiceNow</title>
-      <link>https://docs.tanium.com/en/release-notes/servicenow/tanium-exposure-management</link>
-      <description>Tanium moved its Exposure Management integration out of private preview on December 16 with version 1.0.35. The release adds support for ServiceNow Brazil. The integration brings Tanium endpoint data into ServiceNow’s configuration records and can use the National Vulnerability Database to populate vulnerability information.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://docs.tanium.com/en/release-notes/servicenow/tanium-exposure-management</guid>
-      <source url="https://docs.tanium.com/">Tanium Documentation</source>
-    </item>
-    <item>
-      <title>Citrix adds Brazil support to its ServiceNow ITSM Adapter</title>
-      <link>https://docs.citrix.com/us/en/citrix-itsm-adapter-service/whats-new.html</link>
-      <description>Citrix added ServiceNow Brazil compatibility to its ITSM Adapter in December. The update has two parts for customers planning an upgrade: Citrix rolls out the cloud service in waves, while ServiceNow administrators upgrade the Citrix connector on their own instances.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://docs.citrix.com/us/en/citrix-itsm-adapter-service/whats-new.html</guid>
-      <source url="https://docs.citrix.com/">Citrix Product Documentation</source>
     </item>
   </channel>
 </rss>

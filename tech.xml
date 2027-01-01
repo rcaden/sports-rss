@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/tech.xml</link>
     <description>Articles about software, publishing and the open web.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 13:56:10 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:45:03 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/tech.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Ladybird’s independent browser engine gets a native Windows build</title>
+      <link>https://ladybird.org/posts/windows-alpha/</link>
+      <description>Andreas Kling announced a Windows alpha of Ladybird, starting with version 2026.53.0. The x64 build runs the same browser engine as the Mac and Linux versions and adds Windows integrations such as Direct3D rendering and system spell checking.</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://ladybird.org/posts/windows-alpha/</guid>
+      <source url="https://ladybird.org/">Ladybird</source>
+    </item>
+    <item>
+      <title>Podcast Index data show fewer new RSS podcast feeds in 2026</title>
+      <link>https://podnews.net/update/2026-by-the-numbers</link>
+      <description>Podnews counted 358,821 new RSS feeds in Podcast Index for 2026, down about 12 percent from 2025. More than 708,000 shows published at least one episode. The figures distinguish new feeds from new shows, since some shows start on feeds that already exist.</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://podnews.net/update/2026-by-the-numbers</guid>
+      <source url="https://podnews.net/">Podnews</source>
+    </item>
+    <item>
+      <title>Calgary ends San Jose’s seven-game winning streak</title>
+      <link>https://www.reuters.com/sports/nhl/flames-extinguish-sharks-7-game-run-make-nhl-history-5-1-win--flm-2026-12-30/</link>
+      <description>Matt Coronato scored twice as Calgary beat San Jose 5–1. The result ended the Sharks’ seven-game run and gave the Flames an NHL record: 66 straight victories in games in which they scored at least four goals.</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.reuters.com/sports/nhl/flames-extinguish-sharks-7-game-run-make-nhl-history-5-1-win--flm-2026-12-30/</guid>
+      <source url="https://www.reuters.com/">Reuters</source>
+    </item>
     <item>
       <title>A checked directory of feeds from independent bloggers and cartoonists</title>
       <link>https://checkrss.com/rss-feeds/blogs/</link>
@@ -102,30 +126,6 @@
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://www.techdirt.com/2026/12/24/support-techdirt-we-dont-make-you-fight-the-site-to-read-it/</guid>
       <source url="https://www.techdirt.com/">Techdirt</source>
-    </item>
-    <item>
-      <title>An independent blogger builds an RSS feed for his reading list</title>
-      <link>https://www.newsonaut.com/articles/my-linked-list-is-ready-for-your-perusal</link>
-      <description>Mark Rogers wanted a public linkblog with his own commentary, hosted on his own site. He built one with the iPad share sheet, a PHP endpoint and Textpattern’s link-list feature. It lets him edit the headline and add a note before publishing to a dedicated RSS feed.</description>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.newsonaut.com/articles/my-linked-list-is-ready-for-your-perusal</guid>
-      <source url="https://www.newsonaut.com/">Newsonaut</source>
-    </item>
-    <item>
-      <title>A 1960s computer sings from paper tape, twenty years into a museum tradition</title>
-      <link>https://computerhistory.org/blog/celebrating-20-years-of-pdp-1-holiday-singalongs/</link>
-      <description>Computer History Museum docent Peter Samson wrote the Harmony Compiler as an MIT student in 1961. Surviving tapes and a printout found at home allowed him to restore the music software. The museum’s PDP-1 holiday singalong, now in its twentieth year, is one way visitors can hear the result.</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://computerhistory.org/blog/celebrating-20-years-of-pdp-1-holiday-singalongs/</guid>
-      <source url="https://computerhistory.org/">Computer History Museum</source>
-    </item>
-    <item>
-      <title>AT Protocol team puts compatibility ahead of new core features</title>
-      <link>https://atproto.com/blog/atproto-roadmap-2027</link>
-      <description>Bluesky’s protocol team wants independent personal data servers to behave consistently with the written spec. Its spring roadmap calls for defining the baseline clients can count on, building compliance tests and removing legacy behaviors on which some apps still depend.</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://atproto.com/blog/atproto-roadmap-2027</guid>
-      <source url="https://atproto.com/">AT Protocol</source>
     </item>
   </channel>
 </rss>

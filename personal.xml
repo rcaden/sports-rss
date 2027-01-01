@@ -5,9 +5,31 @@
     <link>https://rcaden.github.io/sports-rss/personal.xml</link>
     <description>Noteworthy articles from across the web.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 13:55:22 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:44:34 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/personal.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>A first English edition of The Glass Key, down to its blue cloth binding</title>
+      <link>https://www.themorgan.org/printed-books/91314</link>
+      <description>The Morgan’s catalog identifies its copy of Dashiell Hammett’s 1931 Knopf edition as the first English edition. The record gives the pagination, describes the blue cloth and white decoration, and notes a 1931 owner’s signature—useful details when distinguishing early editions.</description>
+      <guid isPermaLink="true">https://www.themorgan.org/printed-books/91314</guid>
+      <source url="https://www.themorgan.org/">The Morgan Library &amp; Museum</source>
+    </item>
+    <item>
+      <title>Pandoc walks through building an EPUB from Markdown</title>
+      <link>https://pandoc.org/epub.html</link>
+      <description>Pandoc’s guide starts with a one-file ebook and then builds a real book, Pro Git, from a set of Markdown chapters. It shows how to supply title and author metadata, include artwork and arrange source files for a book-length conversion.</description>
+      <guid isPermaLink="true">https://pandoc.org/epub.html</guid>
+      <source url="https://pandoc.org/">Pandoc</source>
+    </item>
+    <item>
+      <title>Steve Jackson Games’ UltraCorps FAQ preserves the project’s original ambitions</title>
+      <link>https://ultracorps.sjgames.com/faq.html</link>
+      <description>The publisher’s FAQ describes the planned subscription strategy game, its approach to professional moderation and its proposed scenario and balance changes. The page was updated in June 2025, but still gives no launch date.</description>
+      <pubDate>Mon, 16 Jun 2025 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://ultracorps.sjgames.com/faq.html</guid>
+      <source url="https://www.sjgames.com/">Steve Jackson Games</source>
+    </item>
     <item>
       <title>Blanche Wolf’s role in building the Knopf list</title>
       <link>https://www.newyorker.com/magazine/2016/04/11/blanche-knopfs-literary-influence</link>
@@ -102,30 +124,6 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://wordpress.org/news/2026/12/vince/</guid>
       <source url="https://wordpress.org/news/">WordPress News</source>
-    </item>
-    <item>
-      <title>Before podcast apps, an MP3 player carried its own downloader</title>
-      <link>https://www.wired.com/2006/05/exclusive-info-</link>
-      <description>A 2006 report from Wired’s Listening Post traces an early attempt to sell podcast-ready hardware at Target. Two MobiBlu players carried a Java-based copy of myPodder that ran when the device was plugged into a computer and fetched new episodes from the listener’s subscriptions.</description>
-      <pubDate>Tue, 02 May 2006 23:46:16 GMT</pubDate>
-      <guid isPermaLink="true">https://www.wired.com/2006/05/exclusive-info-</guid>
-      <source url="https://www.wired.com/">Wired</source>
-    </item>
-    <item>
-      <title>C.C. Beck’s other captain sold candy bars</title>
-      <link>https://13thdimension.com/a-marvelous-13-comic-ad-birthday-salute-to-c-c-beck-starring-his-other-captain-captain-tootsie/</link>
-      <description>Walt Grogan revisits Captain Tootsie, the advertising hero created by Captain Marvel artist C.C. Beck and writer Rod Reed in 1943. The gallery of thirteen comic-strip ads shows how familiar superhero storytelling could fit into a single page and end with a pitch for a Tootsie Roll.</description>
-      <pubDate>Sat, 08 Jun 2024 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://13thdimension.com/a-marvelous-13-comic-ad-birthday-salute-to-c-c-beck-starring-his-other-captain-captain-tootsie/</guid>
-      <source url="https://13thdimension.com/">13th Dimension</source>
-    </item>
-    <item>
-      <title>What’s new in PHP 8.6, and where to start an upgrade</title>
-      <link>https://www.php.net/releases/8.6/en.php</link>
-      <description>The PHP project’s release guide illustrates partial function application, the new Duration class and the Polling API. It also links to the migration notes, a better starting point than the highlights for anyone bringing an older PHP application forward.</description>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.php.net/releases/8.6/en.php</guid>
-      <source url="https://www.php.net/">PHP.net</source>
     </item>
   </channel>
 </rss>

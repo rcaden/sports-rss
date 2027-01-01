@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/</link>
     <description>News about startups and companies building applications for the ServiceNow platform.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 13:57:55 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:46:30 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/servicenow.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>ServiceNow publishes a December build of its Zero Copy Connector for ERP</title>
+      <link>https://wiki.licenseware.io/products/servicenow/zero-copy-connector-for-erp/</link>
+      <description>LICENSEWARE’s release tracker lists version 10.8.1 of ServiceNow’s Zero Copy Connector for ERP on December 22. The Store app lets teams query remote ERP tables and use the results in ServiceNow without making a separate copy. The tracker does not describe what changed in this build.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wiki.licenseware.io/products/servicenow/zero-copy-connector-for-erp/</guid>
+      <source url="https://wiki.licenseware.io/">LICENSEWARE Wiki</source>
+    </item>
+    <item>
+      <title>Project Elevate puts risk-app fixes on the January Store release track</title>
+      <link>https://www.servicenow.com/community/grc-articles/project-elevate-what-we-prioritized-and-where-we-focused-in-q4/ta-p/3629452</link>
+      <description>ServiceNow’s governance, risk and compliance team says January Store releases or later will deliver most of its Q4 improvements. The update describes work on scoring, approval workflows and preserving configuration through upgrades across products including Risk Management and Third-party Risk Management.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.servicenow.com/community/grc-articles/project-elevate-what-we-prioritized-and-where-we-focused-in-q4/ta-p/3629452</guid>
+      <source url="https://www.servicenow.com/community/">ServiceNow Community</source>
+    </item>
+    <item>
+      <title>BayOne replaces its legacy service desk with ServiceNow’s usage-priced Flow</title>
+      <link>https://investor.servicenow.com/news/news-details/2026/BayOne-Solutions-moves-to-Flow-by-ServiceNow-to-replace-its-service-desk-in-less-than-a-day/default.aspx</link>
+      <description>BayOne, a first-time ServiceNow customer, deployed Flow to take employee requests in Microsoft Teams. ServiceNow says the self-guided setup replaced the legacy service desk in less than a day without upfront platform costs. BayOne started with IT and finance and plans to expand to other departments.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://investor.servicenow.com/news/news-details/2026/BayOne-Solutions-moves-to-Flow-by-ServiceNow-to-replace-its-service-desk-in-less-than-a-day/default.aspx</guid>
+      <source url="https://investor.servicenow.com/">ServiceNow Investor Relations</source>
+    </item>
     <item>
       <title>Exalate opens the way to restart ServiceNow sync after its cloud incident</title>
       <link>https://exalate.statuspage.io/incidents/l5vdzxzzg0pr</link>
@@ -101,30 +125,6 @@
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://docs.sectigo.com/scm/scm-enterprise-release-notes/snow-connector-release-notes</guid>
       <source url="https://docs.sectigo.com/">Sectigo Certificate Manager Documentation</source>
-    </item>
-    <item>
-      <title>EmployeeWorks changes its Store plugins and adds reusable topic microsites</title>
-      <link>https://www.servicenow.com/community/sn-employeeworks-blog/what-s-new-in-servicenow-employeeworks-web-app-december-2026/ba-p/3630823</link>
-      <description>The December web app release lets content teams republish Employee Center Pro microsites on EmployeeWorks topic pages. The Extended web app now uses plugin ID sn_ex_emp_hub_mw_adv; its former Store entry has become a shared backend dependency. The release also adds advance delegation and a dedicated Favorites page.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.servicenow.com/community/sn-employeeworks-blog/what-s-new-in-servicenow-employeeworks-web-app-december-2026/ba-p/3630823</guid>
-      <source url="https://www.servicenow.com/community/">ServiceNow Community</source>
-    </item>
-    <item>
-      <title>Microsoft adds a live connector for ServiceNow incidents and requests</title>
-      <link>https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/microsoft-copilot-connectors-update-november-2026/4580344</link>
-      <description>Microsoft’s new admin-published connector can retrieve live ServiceNow incident and request details and let users act on them, including adding work notes. It connects to the customer’s ServiceNow ITSM server, unlike earlier connectors that index content into Microsoft Graph.</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/microsoft-copilot-connectors-update-november-2026/4580344</guid>
-      <source url="https://techcommunity.microsoft.com/">Microsoft Community Hub</source>
-    </item>
-    <item>
-      <title>ServiceNow opens its Craft Sharing Protocol to partner developers</title>
-      <link>https://www.servicenow.com/uk/blogs/2026/announcing-craft-sharing-protocol-csp</link>
-      <description>ServiceNow released an early specification and reference implementation for sharing reusable fixes, rules and procedures between compatible tools. Teams can host their own repositories and control what gets shared. Box, Chargebee and Replit are among 29 design partners named for the rollout.</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.servicenow.com/uk/blogs/2026/announcing-craft-sharing-protocol-csp</guid>
-      <source url="https://www.servicenow.com/">ServiceNow Blog</source>
     </item>
   </channel>
 </rss>

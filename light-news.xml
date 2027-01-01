@@ -5,9 +5,33 @@
     <link>https://rcaden.github.io/sports-rss/light-news.xml</link>
     <description>Positive, lighthearted and unusual current news.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 13:54:53 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:44:22 GMT</lastBuildDate>
     <atom:link href="https://rcaden.github.io/sports-rss/light-news.xml" rel="self" type="application/rss+xml" />
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>A two-story houseboat washes ashore beside a Boston Logan runway</title>
+      <link>https://www.upi.com/Odd_News/2026/12/31/boston-logan-international-airport-houseboat/8291798729409/</link>
+      <description>A nor’easter pulled an unoccupied houseboat loose from a marina in Winthrop, Massachusetts. It washed up a few feet from a runway at Boston Logan. The airport shared a photo of the unlikely arrival, and Massport said flights were unaffected.</description>
+      <pubDate>Thu, 31 Dec 2026 15:07:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.upi.com/Odd_News/2026/12/31/boston-logan-international-airport-houseboat/8291798729409/</guid>
+      <source url="https://www.upi.com/">UPI</source>
+    </item>
+    <item>
+      <title>A mystery kingbird draws birders to a Rhode Island campus</title>
+      <link>https://www.smithsonianmag.com/smart-news/a-yellow-bellied-bird-with-a-strange-call-appeared-in-rhode-island-birders-are-flocking-to-see-it-but-still-cant-identify-its-species-180990120/</link>
+      <description>A University of Rhode Island student spotted a yellow-bellied bird whose call puzzled him. Birders have been visiting the Kingston campus to help identify it. Their leading theory is a hybrid involving a western kingbird, but the identification remains open.</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.smithsonianmag.com/smart-news/a-yellow-bellied-bird-with-a-strange-call-appeared-in-rhode-island-birders-are-flocking-to-see-it-but-still-cant-identify-its-species-180990120/</guid>
+      <source url="https://www.smithsonianmag.com/">Smithsonian Magazine</source>
+    </item>
+    <item>
+      <title>A Virginia zoo asks the public to name its baby pygmy hippo</title>
+      <link>https://metrorichmondzoo.com/newsroom/help-name-poppys-baby-brother/</link>
+      <description>The Metro Richmond Zoo is collecting name suggestions for a male pygmy hippo born December 21. Staff will choose finalists and put those names to a public vote. Optional donations will support conservation of wild pygmy hippos in Liberia and Guinea.</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://metrorichmondzoo.com/newsroom/help-name-poppys-baby-brother/</guid>
+      <source url="https://metrorichmondzoo.com/">Metro Richmond Zoo</source>
+    </item>
     <item>
       <title>Mount Olive will ring in 2027 with a pickle drop at 7 p.m.</title>
       <link>https://www.mtolivepickles.com/mt-olive-pickle-drop/</link>
@@ -102,30 +126,6 @@
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://www.horseandhound.co.uk/industry-news/little-donkey-newborn-foal-safe-home-christmas</guid>
       <source url="https://www.horseandhound.co.uk/">Horse &amp; Hound</source>
-    </item>
-    <item>
-      <title>Scotland’s stargazers make a case for protecting the Highlands’ dark skies</title>
-      <link>https://www.theguardian.com/uk-news/2026/dec/26/astronomers-stargazers-dark-sky-reserve-scottish-highlands</link>
-      <description>Amateur and professional astronomers are backing what would be Britain’s largest dark-sky reserve. The proposed reserve would span several areas in the northwestern Highlands, where the Milky Way is visible without a telescope. Organizers are talking with local communities before seeking formal designation.</description>
-      <pubDate>Sat, 26 Dec 2026 10:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.theguardian.com/uk-news/2026/dec/26/astronomers-stargazers-dark-sky-reserve-scottish-highlands</guid>
-      <source url="https://www.theguardian.com/">The Guardian</source>
-    </item>
-    <item>
-      <title>Wham! takes Britain’s Christmas number one for a third time</title>
-      <link>https://www.officialcharts.com/chart-news/wham-last-christmas-number-1-2026/</link>
-      <description>More than four decades after its release, Last Christmas has topped the UK singles chart at Christmas for the third time, following wins in 2023 and 2024. The Official Charts Company says no other recording has taken the holiday top spot three times.</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.officialcharts.com/chart-news/wham-last-christmas-number-1-2026/</guid>
-      <source url="https://www.officialcharts.com/">Official Charts Company</source>
-    </item>
-    <item>
-      <title>A new Pantanal refuge connects protected jaguar habitat</title>
-      <link>https://www.rainforesttrust.org/our-impact/rainforest-news/rainforest-trust-helps-secure-vital-jaguar-conservation-corridor-in-brazil/</link>
-      <description>Brazil’s Mato Grosso state established a roughly 111,000-acre refuge linking two protected areas in the Pantanal wetlands. Conservation partners say closing that gap helps connect a much larger wildlife corridor that stretches into Bolivia, giving jaguars more room to roam.</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.rainforesttrust.org/our-impact/rainforest-news/rainforest-trust-helps-secure-vital-jaguar-conservation-corridor-in-brazil/</guid>
-      <source url="https://www.rainforesttrust.org/">Rainforest Trust</source>
     </item>
   </channel>
 </rss>
